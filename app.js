@@ -88,8 +88,11 @@ function render(){
   renderTrend();
   const active=jobs.filter(j=>state(j)!=='closed');
   $('#lastChecked').textContent=fmt(base.asOf);$('#aboutChecked').textContent=fmt(base.asOf);
-  $('#updateMode').textContent=base.automation?.enabled?'매일 10시 갱신 예약':'수동 갱신';
-  $('#updateInfo').textContent=base.automation?.enabled?'한국시간 매일 오전 10시에 검색·갱신 작업을 시작합니다. 실제 확인일과 범위는 공고별 확인 기록에서 볼 수 있습니다.':'확인한 공개 자료를 수동으로 갱신합니다.';
+  const scheduledTime=base.automation?.scheduledTime;
+  const scheduleLabel=base.automation?.enabled&&scheduledTime?`매일 ${scheduledTime} 갱신 예약`:'';
+  $('#updateMode').textContent=scheduleLabel||'수동 갱신';
+  $('#footerSchedule').textContent=scheduleLabel?` · ${scheduleLabel}`:'';
+  $('#updateInfo').textContent=scheduleLabel?`한국시간 매일 ${scheduledTime}에 검색·갱신 작업을 시작합니다. 실제 확인일과 범위는 공고별 확인 기록에서 볼 수 있습니다.`:'확인한 공개 자료를 수동으로 갱신합니다.';
   for(const [key,config] of Object.entries(workspaceViews))$('#nav-'+key).textContent=active.filter(config.match).length;
   $('#navTotal').textContent=active.length;$('#navSaved').textContent=saved.size;$('#navTracking').textContent=Object.values(tracking).filter(t=>t.stage).length;
   $('#statAll').textContent=jobs.length;$('#statPrivate').textContent=active.filter(j=>j.category==='private').length;$('#statPublic').textContent=active.filter(j=>j.category==='public').length;$('#statSaved').textContent=saved.size;$('#allCount').textContent=filtered({category:'all'}).length;$('#countBasis').textContent=`진행·확인 대상 ${active.length}건 · 마감 이력 ${jobs.length-active.length}건`;
