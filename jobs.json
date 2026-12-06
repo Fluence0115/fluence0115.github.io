@@ -1,9 +1,515 @@
 {
   "version": 10,
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "scope": "전국 방사선·원자력·가속기·의료영상 관련 채용. 의원·지역병원·단기·계약·임상지원 포함. 탭 건수는 확인해 수록한 공고이며 플랫폼 전체 검색 결과와 다릅니다.",
   "updateMode": "scheduled-research-github-pages",
   "jobs": [
+    {
+      "id": "sr-55754364",
+      "vacancyKey": "sr-55754364",
+      "company": "서현엔지니어링",
+      "title": "방사선취급감독자(SRI)",
+      "topics": [
+        "safety"
+      ],
+      "fields": [
+        "safety"
+      ],
+      "category": "private",
+      "organisationType": "민간기업",
+      "regions": [
+        "경기"
+      ],
+      "location": "경기 안산시 상록구",
+      "education": "고졸 이상",
+      "experience": "경력무관(신입 포함)",
+      "employment": "정규직",
+      "grade": "미공개",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "SRI",
+          "level": "필수(공고 제목의 모집 자격)"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-04T11:00:00+09:00",
+      "end": null,
+      "duties": "방사선취급감독자(SRI)",
+      "qualifications": "공고 제목에 방사선취급감독자(SRI) 명시. 세부 선임 요건 미확인.",
+      "detail": [],
+      "notes": "고용주 상시채용.",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "사람인 고용주 원문·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55754364&referNonce=&t_category=ind_recruit&t_content=generic"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": null,
+      "openingsNote": "공개 자료에서 해당 직무의 모집인원 미확인.",
+      "verification": "기관 또는 고용주 공개 원문에 표시된 조건과 접수 일정 확인."
+    },
+    {
+      "id": "work24-KJKP002612030011",
+      "vacancyKey": "work24-KJKP002612030011",
+      "company": "지티에스",
+      "title": "현장 비파괴검사원",
+      "topics": [
+        "ndt"
+      ],
+      "fields": [
+        "ndt"
+      ],
+      "category": "private",
+      "organisationType": "민간기업",
+      "regions": [
+        "경기"
+      ],
+      "location": "경기 안산시 단원구 또는 평택시 포승읍",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "grade": "미공개",
+      "salary": "연봉 2,800만~3,100만원",
+      "licenses": [
+        {
+          "name": "RI",
+          "level": "우대"
+        },
+        {
+          "name": "PAUT 관련 자격",
+          "level": "우대"
+        }
+      ],
+      "posted": "2026-12-03",
+      "start": null,
+      "end": "2026-12-17",
+      "duties": "산업 구조물·부품의 결함 검사와 검사 결과 기록",
+      "qualifications": "관련 전공, 운전 가능자, RI·PAUT 등 관련 자격 우대.",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "고용24 고용주 원문·지원",
+          "url": "https://m.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KJKP002612030011"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": 5,
+      "openingsNote": "고용24 일반현장직 5명.",
+      "verification": "기관 또는 고용주 공개 원문에 표시된 조건과 접수 일정 확인."
+    },
+    {
+      "id": "cmcseoul-551331-rad",
+      "vacancyKey": "cmcseoul-551331-rad",
+      "company": "서울성모병원",
+      "title": "영상의학팀 방사선직",
+      "topics": [
+        "radiographer"
+      ],
+      "fields": [
+        "radiographer"
+      ],
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 서초구",
+      "education": "전문학사 이상",
+      "experience": "미공개",
+      "employment": "1년 단위 시용평가 후 정규직 임용 검토",
+      "grade": "미공개",
+      "salary": "미공개",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-12-01",
+      "start": "2026-12-01",
+      "end": "2026-12-09T14:00:00+09:00",
+      "duties": "영상의학팀 방사선직",
+      "qualifications": "방사선사 면허·전문학사 이상 필수. 보훈대상 우대.",
+      "detail": [],
+      "notes": "기존 방사선종양학팀과 분리된 별도 모집.",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "병원 공식 채용 공고·지원 안내",
+          "url": "https://www.cmcseoul.or.kr/page/board/recruit/551331?p=1&q=%7B%7D&s=12"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": null,
+      "openingsNote": "공고 ‘O명’은 미확인.",
+      "verification": "기관 또는 고용주 공개 원문에 표시된 조건과 접수 일정 확인."
+    },
+    {
+      "id": "hyumc-135911-rad",
+      "vacancyKey": "hyumc-135911-rad",
+      "company": "한양대학교병원",
+      "title": "백남심장센터 방사선사",
+      "topics": [
+        "radiographer"
+      ],
+      "fields": [
+        "radiographer"
+      ],
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 성동구",
+      "education": "미공개",
+      "experience": "미공개",
+      "employment": "정규직 · 수습평가",
+      "grade": "미공개",
+      "salary": "병원 급여 규정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": null,
+      "start": "2026-11-27",
+      "end": "2026-12-10T23:59:00+09:00",
+      "duties": "백남심장센터 방사선사",
+      "qualifications": "방사선사 면허 필수. 취업지원대상자 우대.",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "병원 공식 공고·지원",
+          "url": "https://hyumc.recruiter.co.kr/career/jobs/135911"
+        },
+        {
+          "label": "메디컬잡 모집 본문",
+          "url": "https://www.medicaljob.co.kr/job/view.asp?jobid=&jsn=593916"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": null,
+      "openingsNote": "공고 ‘O명’은 미확인.",
+      "verification": "병원 공식 공고의 공개 색인과 메디컬잡 모집 본문 대조."
+    },
+    {
+      "id": "work24-K131212611300004",
+      "vacancyKey": "work24-K131212611300004",
+      "company": "인구보건복지협회 울산지회",
+      "title": "가족보건의원 방사선사",
+      "topics": [
+        "radiographer"
+      ],
+      "fields": [
+        "radiographer"
+      ],
+      "category": "private",
+      "organisationType": "비영리 의료기관",
+      "regions": [
+        "울산"
+      ],
+      "location": "울산 남구",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "2개월 계약직 · 만료 후 상용직 전환 검토",
+      "grade": "미공개",
+      "salary": "월 280만원 · 출장여비 별도",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-11-30",
+      "start": null,
+      "end": "2026-12-08",
+      "duties": "흉부 X선 촬영과 출장·원내 검진",
+      "qualifications": "방사선사 면허 필수.",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "고용24 고용주 원문·지원",
+          "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K131212611300004"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": 1,
+      "openingsNote": "고용24 원문 모집인원 1명.",
+      "verification": "기관 또는 고용주 공개 원문에 표시된 조건과 접수 일정 확인."
+    },
+    {
+      "id": "wmcsb-271-rad",
+      "vacancyKey": "wmcsb-271-rad",
+      "company": "원광대학교 산본병원",
+      "title": "영상의학실 방사선사 · 휴직대체",
+      "topics": [
+        "radiographer"
+      ],
+      "fields": [
+        "radiographer"
+      ],
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "regions": [
+        "경기"
+      ],
+      "location": "경기 군포시",
+      "education": "미공개",
+      "experience": "관련 업무 경력 우대",
+      "employment": "휴직대체 계약직 · 채용일부터 2027년 10월 31일까지",
+      "grade": "미공개",
+      "salary": "병원 내규(금액 미공개)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-11-27",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "duties": "영상의학실 방사선사 · 휴직대체",
+      "qualifications": "방사선사 면허 필수. 관련 업무 경력자·인근 거주자 우대.",
+      "detail": [],
+      "notes": "공식 목록은 모집중. 병원 본문은 12월 6일 마감, 사람인은 12월 15일 마감 표기. 이른 날짜를 적용하고 접수 확인 필요로 안내.",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "병원 공식 공고",
+          "url": "https://wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01&wr_id=271"
+        },
+        {
+          "label": "병원 채용 목록",
+          "url": "https://www.wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01"
+        },
+        {
+          "label": "사람인 공고 비교",
+          "url": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55688632&referNonce=&t_category=ind_recruit&t_content=generic"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "check",
+      "openings": 1,
+      "openingsNote": "해당 휴직대체 직무 1명.",
+      "verification": "병원 공식 목록과 공식 공고 색인, 고용주 사람인 등록 대조. 공식 개별 URL 재열람 제한."
+    },
+    {
+      "id": "kofons-307711-pr",
+      "vacancyKey": "kofons-307711-pr",
+      "company": "한국원자력안전재단",
+      "title": "기관장 보좌 및 홍보",
+      "topics": [
+        "other"
+      ],
+      "fields": [
+        "other"
+      ],
+      "category": "public",
+      "organisationType": "공공기관",
+      "regions": [
+        "경기"
+      ],
+      "location": "경기 성남시 분당구",
+      "education": "학력무관",
+      "experience": "신입·경력 지원(관련 경험 우대)",
+      "employment": "계약직",
+      "grade": "미공개",
+      "salary": "기관 내규(금액 미공개)",
+      "licenses": [],
+      "posted": "2026-12-02",
+      "start": "2026-12-02T11:00:00+09:00",
+      "end": "2026-12-17T17:00:00+09:00",
+      "duties": "기관장 보좌 및 홍보",
+      "qualifications": "언론·홍보·공보 업무 유경험자 우대.",
+      "detail": [],
+      "notes": "통합 공채에서 두 직무를 분리했습니다. 전체 4명은 분야별 인원으로 배분하지 않았습니다.",
+      "relationType": "원자력·방사선 안전 분야 기관의 지원 직무",
+      "links": [
+        {
+          "label": "재단 공식 채용 게시판",
+          "url": "https://www.kofons.or.kr/web/cop/bbsWeb/selectBoardList.do?bbsId=BBSMSTR_000000000441"
+        },
+        {
+          "label": "JOB-ALIO 공고·첨부",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=307711"
+        },
+        {
+          "label": "인크루트 공고·지원 안내",
+          "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000107"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": null,
+      "openingsNote": "공개 자료에서 해당 직무의 모집인원 미확인.",
+      "verification": "재단 공식 목록과 기관 JOB-ALIO 본문, 고용주 등록 자료 대조. 공고문·직무기술서 PDF 열람 제한."
+    },
+    {
+      "id": "kofons-307711-admin",
+      "vacancyKey": "kofons-307711-admin",
+      "company": "한국원자력안전재단",
+      "title": "행정지원",
+      "topics": [
+        "other"
+      ],
+      "fields": [
+        "other"
+      ],
+      "category": "public",
+      "organisationType": "공공기관",
+      "regions": [
+        "경기"
+      ],
+      "location": "경기 성남시 분당구",
+      "education": "전문대졸 이상(고용주 요약)",
+      "experience": "신입·경력 지원(관련 경험 우대)",
+      "employment": "계약직",
+      "grade": "미공개",
+      "salary": "기관 내규(금액 미공개)",
+      "licenses": [],
+      "posted": "2026-12-02",
+      "start": "2026-12-02T11:00:00+09:00",
+      "end": "2026-12-17T17:00:00+09:00",
+      "duties": "행정지원",
+      "qualifications": "국가연구개발사업 연구관리 경력자 우대.",
+      "detail": [],
+      "notes": "통합 공채에서 두 직무를 분리했습니다. 전체 4명은 분야별 인원으로 배분하지 않았습니다.",
+      "relationType": "원자력·방사선 안전 분야 기관의 지원 직무",
+      "links": [
+        {
+          "label": "재단 공식 채용 게시판",
+          "url": "https://www.kofons.or.kr/web/cop/bbsWeb/selectBoardList.do?bbsId=BBSMSTR_000000000441"
+        },
+        {
+          "label": "JOB-ALIO 공고·첨부",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=307711"
+        },
+        {
+          "label": "인크루트 공고·지원 안내",
+          "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000107"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": null,
+      "openingsNote": "공개 자료에서 해당 직무의 모집인원 미확인.",
+      "verification": "재단 공식 목록과 기관 JOB-ALIO 본문, 고용주 등록 자료 대조. 공고문·직무기술서 PDF 열람 제한."
+    },
+    {
+      "id": "yonsei-wj-944716-dosimetry",
+      "vacancyKey": "yonsei-wj-944716-dosimetry",
+      "company": "연세대학교 미래캠퍼스",
+      "title": "방사선학과 방사선선량학 연구교수",
+      "topics": [
+        "faculty"
+      ],
+      "fields": [
+        "faculty"
+      ],
+      "category": "private",
+      "organisationType": "사립대학교",
+      "regions": [
+        "강원"
+      ],
+      "location": "강원 원주시",
+      "education": "관련 분야 박사",
+      "experience": "박사 취득 후 교육·연구 경력 합산 1년 이상. 방사선계측·선량평가 전산모사 경험 우대.",
+      "employment": "비전임 · 2027년 3월 1일부터 1년 단위 임용",
+      "grade": "연구교수",
+      "salary": "미공개",
+      "licenses": [],
+      "posted": "2026-11-24",
+      "start": "2026-11-24",
+      "end": "2026-12-11T17:00:00+09:00",
+      "duties": "방사선학과 방사선선량학 연구교수",
+      "qualifications": "방사선선량학 전문성 및 연구교수 공통 자격.",
+      "detail": [],
+      "notes": "대학 공식 목록에는 ‘마감’ 표시가 있고, 본문과 진학프로는 12월 11일 17:00까지로 안내합니다. 접수 확인 필요.",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "대학 공식 공고·지원 안내",
+          "url": "https://www.yonsei.ac.kr/bbs/wj/112/944716/artclView.do"
+        },
+        {
+          "label": "대학 공식 모집표 PDF",
+          "url": "https://mirae.yonsei.ac.kr/bbs/wj/112/1015683/download.do#page=1"
+        },
+        {
+          "label": "진학프로 비교 공고",
+          "url": "https://www.jinhakpro.com/recruit/50449"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "check",
+      "openings": 1,
+      "openingsNote": "대학 첨부 모집표의 방사선선량학 연구교수 1명.",
+      "verification": "대학 공식 공고·첨부 모집표 PDF 및 진학프로 대조. 하이브레인 원문 접근 제한."
+    },
+    {
+      "id": "nisp-62-sunkwang-incheon",
+      "vacancyKey": "nisp-62-sunkwang-incheon",
+      "company": "선광티앤에스",
+      "title": "방사능시험분석센터 · 감마분광 계측·분석",
+      "topics": [
+        "ic"
+      ],
+      "fields": [
+        "ic",
+        "radiation",
+        "research"
+      ],
+      "category": "private",
+      "organisationType": "민간기업",
+      "regions": [
+        "인천"
+      ],
+      "location": "인천 연수구",
+      "education": "전문대졸 이상(사람인); NISP 전문학사·학사·석사",
+      "experience": "경력무관",
+      "employment": "정규직 · 사람인 수습 3개월",
+      "grade": "미공개",
+      "salary": "면접 후 결정·회사 내규(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "duties": "감마분광분석기 관리, 시료 전처리·핵종 계측, 스펙트럼 평가 및 교정 보고",
+      "qualifications": "전문대졸 이상. 개별 면허 미확인.",
+      "detail": [],
+      "notes": "서울 제염·방폐물과 별도 모집. NISP는 12월 1~31일, 사람인은 12월 3일 11시~1월 2일 23:59. 통합 목록은 이른 마감일을 사용합니다.",
+      "relationType": "관련 분야 직접 직무",
+      "links": [
+        {
+          "label": "사람인 고용주 원문·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55742756&referNonce=&t_category=ind_recruit&t_content=generic"
+        },
+        {
+          "label": "NISP 고용주 공고",
+          "url": "https://nisp.kr/rcrutPbanc/dtl.do?rcrutPbancIdx=62&rcrutPbancPrgrsHstryIdx=61"
+        }
+      ],
+      "checked": "2026-12-06",
+      "status": "open",
+      "openings": 1,
+      "openingsNote": "NISP 기관 상세 색인에서 인천 근무지 1명.",
+      "verification": "사람인 고용주 원문 직접 열람 및 NISP 공식 상세 색인 대조. NISP 직접 상세 열람 제한."
+    },
     {
       "id": "sr-55729715",
       "company": "효산의료재단/지샘병원",
@@ -3188,8 +3694,12 @@
       "duties": "영상의학팀 방사선사.",
       "qualifications": "고용주 공개 요약에 방사선사 면허 우대라고 표기. 실제 면허 요건은 채용 본문 확인.",
       "start": "2026-11-23",
-      "end": "2026-12-23",
+      "end": "2026-12-31",
       "links": [
+        {
+          "label": "잡코리아 최신 고용주 공고·지원",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463552"
+        },
         {
           "label": "잡코리아 고용주 모집 원문·지원",
           "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50416351?PageGbn=MST&sc=226"
@@ -3206,12 +3716,12 @@
         }
       ],
       "posted": null,
-      "checked": "2026-11-30",
+      "checked": "2026-12-06",
       "status": "open",
       "openings": 1,
       "detail": [],
-      "notes": "",
-      "verification": "고용주 등록 공고 본문 확인.",
+      "notes": "동일 병원·영상의학팀 신규 게재를 병합. 기존 12/23, 후속 잡코리아 공고 12/31 마감. 기존 고유 ID와 시작일 및 기존 공개 인원 보존.",
+      "verification": "잡코리아의 고용주 후속 본문과 기존 공고 대조.",
       "relationType": "관련 분야 직접 직무",
       "openingsNote": "해당 직무 공고문 또는 기관 등록 필드에 명시된 모집인원."
     },
@@ -9143,6 +9653,10 @@
         {
           "label": "사람인 · 공고·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55548252"
+        },
+        {
+          "label": "잡코리아 고용주 공고 비교",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50350407?Oem_Code=C1&listno=5&logpath=1&sc=630&stext=%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0+ra+%EC%8B%A0%EC%9E%85"
         }
       ],
       "licenses": [
@@ -9155,8 +9669,8 @@
       "grade": "사원·대리·과장",
       "status": "open",
       "detail": [],
-      "checked": "2026-11-17",
-      "verification": "기업 등록 공고 · 접수기간·상세 확인",
+      "checked": "2026-12-06",
+      "verification": "잡코리아 공개 상세 RI 관련 직무와 12/11 마감일을 기존 원문과 대조. 기존 사람인 공고에 23:59까지 표시.",
       "fields": [
         "radiation",
         "safety"
@@ -9796,7 +10310,7 @@
       "licenses": [],
       "notes": "",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [
         "소프트웨어 QA: V&V·SIL 체계·품질절차",
         "전기·전자 QA: 전장품·EQ·EMC 시험 대응",
@@ -11346,7 +11860,7 @@
       ],
       "notes": "",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-17",
       "verification": "기업 등록 공고·접수기간·상세 확인",
@@ -13313,42 +13827,50 @@
       "regions": [
         "경기"
       ],
-      "location": "경기 양평군",
+      "location": "경기 양평군 양평읍",
       "education": "고졸 이상",
       "experience": "경력 1년 ↑",
       "employment": "정규직 (수습기간) 2개월",
       "grade": "미공개",
-      "salary": "연봉 4,000 만원 (주 34시간)",
+      "salary": "연봉 4,000만원부터(촬영 기준, 초음파 별도 협의)",
       "posted": null,
       "start": "2026-11-12T19:00:00+09:00",
       "end": null,
-      "duties": "[양평역 양평세브란스내과] 방사선/초음파사 선생님을 모십니다",
-      "qualifications": "필수·우대 면허 및 검사·개발 경험의 세부 조건은 원문을 확인하세요.",
-      "licenses": [],
+      "duties": "검진 일반촬영·유방촬영·골밀도 검사 및 초음파 지원",
+      "qualifications": "방사선사 면허 필수. 초음파·유방초음파 가능자 우대.",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
       "detail": [],
-      "notes": "",
+      "notes": "병원잡 본문의 주업무에 따라 방사선사로 분류를 보완했습니다.",
       "links": [
         {
           "label": "사람인 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55559628"
+        },
+        {
+          "label": "병원잡 고용주 상세",
+          "url": "https://www.byeongwonjob.com/cms/s01_v.php?idx=961046"
         }
       ],
-      "checked": "2026-11-17",
-      "verification": "기업 등록 공고의 접수기간·공개 요약조건 확인 · 상세 본문 확인",
+      "checked": "2026-12-06",
+      "verification": "병원잡 고용주 본문과 기존 사람인 공개 자료 대조.",
       "fields": [
-        "sonographer",
-        "radiographer"
+        "radiographer",
+        "sonographer"
       ],
       "topics": [
-        "sonographer"
+        "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
       "status": "open",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개",
       "relatedTopics": [
-        "sonographer",
-        "radiographer"
+        "sonographer"
       ]
     },
     {
@@ -16460,23 +16982,31 @@
       "experience": "경력무관 (신입포함)",
       "employment": "계약직 (정규직 전환가능) 11개월",
       "grade": "팀원",
-      "salary": "면접 후 결정",
+      "salary": "사람인 면접 후 결정 · 병원잡(맘모/X선) 월 290만~330만원",
       "posted": null,
       "start": "2026-11-17T14:00:00+09:00",
       "end": "2026-12-17T23:59:00+09:00",
-      "duties": "루가의료재단 검단나은의원 방사선사 모집",
+      "duties": "방사선사. 병원잡·잡코리아 후속 게재에서는 유방촬영과 X선 촬영 명시.",
       "qualifications": "필수·우대 면허 및 검사·개발 경험의 세부 조건은 원문을 확인하세요.",
       "licenses": [],
       "detail": [],
-      "notes": "",
+      "notes": "사람인은 11개월 계약·12/17 마감, 잡코리아 맘모는 12/23, 병원잡 맘모는 12/31 마감으로 표기. 근로조건과 접수 상태 확인 필요.",
       "links": [
         {
           "label": "사람인 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55597180"
+        },
+        {
+          "label": "병원잡 맘모·X선 고용주 공고",
+          "url": "https://m.byeongwonjob.com/recruit/view.php?area1=Array&area2=Array&idx=963342&page=2&srsahpe=&srsphere="
+        },
+        {
+          "label": "잡코리아 맘모 고용주 공고",
+          "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50410924?sc=621"
         }
       ],
-      "checked": "2026-11-17",
-      "verification": "기업 등록 공고의 접수기간·공개 요약조건 확인 · 이미지 등 상세 본문 일부 확인 제한",
+      "checked": "2026-12-06",
+      "verification": "동일 의원의 사람인·잡코리아·병원잡 공고 공개 정보 대조.",
       "fields": [
         "radiographer"
       ],
@@ -16484,7 +17014,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "check",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -18806,7 +19336,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -18978,7 +19508,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -19519,7 +20049,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -20140,7 +20670,7 @@
         "sonographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -20509,7 +21039,7 @@
         "sonographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -22106,7 +22636,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -26699,7 +27229,7 @@
       ],
       "checked": "2026-11-18",
       "verification": "고용주 등록 원문 모집요강·접수기간 확인; 상세 이미지/첨부 미확인",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "id": "jk-50286891",
       "company": "세명검사기술㈜",
@@ -27044,7 +27574,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국원자력안전기술원",
@@ -27052,7 +27582,7 @@
       "state": "일부",
       "note": "기관 JOB-ALIO 상세·협회 공지를 대조하여 12/4 마감 확인.",
       "checked": "2026-11-20",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국원자력통제기술원",
@@ -27060,7 +27590,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국기초과학지원연구원",
@@ -27068,7 +27598,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-11-28",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국핵융합에너지연구원",
@@ -27076,7 +27606,7 @@
       "state": "확인 제한",
       "note": "공식 목록 본문 접근 제한.",
       "checked": "2026-11-20",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "기초과학연구원",
@@ -27084,7 +27614,7 @@
       "state": "확인 제한",
       "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "포항가속기연구소",
@@ -27092,7 +27622,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국원자력의학원",
@@ -27108,7 +27638,7 @@
       "state": "일부",
       "note": "공식 채용 사이트 접속. 동적 개별 공고 확인 범위 제한.",
       "checked": "2026-11-28",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국수력원자력",
@@ -27116,7 +27646,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국전력기술",
@@ -27124,7 +27654,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한전원자력연료 공식 채용",
@@ -27132,7 +27662,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국원자력환경공단",
@@ -27140,15 +27670,15 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국원자력안전재단",
       "url": "https://www.kofons.or.kr/web/cop/bbsWeb/selectBoardList.do?bbsId=BBSMSTR_000000000441",
-      "state": "일부",
-      "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "state": "확인",
+      "note": "공식 목록에서 12/17 17:00까지 모집 확인. JOB-ALIO 기관 본문 대조. 첨부 열람 제한.",
+      "checked": "2026-12-06",
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한전KPS",
@@ -27164,7 +27694,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-01",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "원자력안전위원회",
@@ -27180,7 +27710,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-11-28",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "국가공무원 채용시스템",
@@ -27188,7 +27718,7 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-11-20",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "클린아이 잡플러스",
@@ -27204,7 +27734,7 @@
       "state": "확인 제한",
       "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
       "checked": "2026-11-18",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "육군취업지원센터",
@@ -27220,7 +27750,7 @@
       "state": "확인 제한",
       "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
       "checked": "2026-11-30",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한국방사선진흥협회",
@@ -27228,15 +27758,15 @@
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "원전산업 통합지원 플랫폼",
       "url": "https://nisp.kr/rcrutPbanc/list.do",
-      "state": "일부",
-      "note": "선광티앤에스 서울 상세를 고용주 원문에서 확인. 인천 색인은 보였으나 상세 재열람 제한.",
+      "state": "확인 제한",
+      "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
       "checked": "2026-12-03",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "사람인",
@@ -27306,9 +27836,9 @@
       "name": "하이브레인",
       "url": "https://www.hibrain.net/recruitment",
       "state": "확인 제한",
-      "note": "공식 목록 직접 접근 제한. JOBS 초빙 자료 일부 교차 확인.",
+      "note": "공식 목록 직접 열람 제한. 대학 공식 모집표·진학프로·JOBS 교차 확인.",
       "checked": "2026-11-18",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "대한방사선방어학회",
@@ -27402,16 +27932,16 @@
       "name": "한국원자력환경복원연구원(KRID)",
       "url": "https://krid.re.kr/board/recruit_list.asp",
       "state": "확인",
-      "checked": "2026-12-05",
-      "lastAttempted": "2026-12-05",
-      "note": "공식 채용 목록의 하반기 정정공고는 12/1 마감. 이 목록에 다른 진행 채용 미표시."
+      "checked": "2026-12-06",
+      "lastAttempted": "2026-12-06",
+      "note": "공식 목록에서 하반기 정정공고 12/1 마감 대조. 해당 목록에 신규 진행 표시 없음."
     },
     {
       "name": "한국원자력의학원",
       "url": "https://www.kirams.re.kr/kirams/board/generalBoardList7.do",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
@@ -27419,14 +27949,14 @@
       "url": "https://www.dirams.re.kr/m/Recruit/list.do?mCode=MN0157",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "한전원자력연료",
       "url": "https://www.knfc.co.kr/board?menuId=MENU00382",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
@@ -27434,7 +27964,7 @@
       "url": "https://krid.re.kr/",
       "state": "확인",
       "note": "공식 홈 인재채용 영역과 공식 채용 목록 대조.",
-      "lastAttempted": "2026-12-05",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-05"
     },
     {
@@ -27442,22 +27972,22 @@
       "url": "https://job.cleaneye.go.kr/user/ypRecruitment.do",
       "state": "확인 제한",
       "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "원전산업 통합지원 플랫폼 2쪽",
       "url": "https://nisp.kr/rcrutPbanc/list.do?pageIndex=2",
       "state": "확인 제한",
-      "note": "목록 2쪽 접속 실패.",
-      "lastAttempted": "2026-12-05",
+      "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
       "name": "원전산업 통합지원 플랫폼 3쪽",
       "url": "https://nisp.kr/rcrutPbanc/list.do?pageIndex=3",
       "state": "확인 제한",
-      "note": "목록 3쪽 접속 실패.",
-      "lastAttempted": "2026-12-05",
+      "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
@@ -27465,7 +27995,7 @@
       "url": "https://risp.ibs.re.kr/_prog/_board/?code=risp_kr_job&menu_dvs_cd=0503&site_dvs_cd=risp_kr",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
@@ -27473,7 +28003,7 @@
       "url": "https://matchingbank.career.co.kr/",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
@@ -27481,7 +28011,7 @@
       "url": "https://www.cmcism.or.kr/center/recruit_list",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05",
+      "lastAttempted": "2026-12-06",
       "checked": "2026-12-03"
     },
     {
@@ -27489,28 +28019,27 @@
       "url": "https://kls.kbsi.re.kr/sub0406/index/page/1",
       "state": "일부",
       "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     },
     {
       "name": "해군 군무원",
       "url": "https://www.navy.mil.kr/Recruit/main.jsp",
       "state": "확인 제한",
       "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-      "lastAttempted": "2026-12-05"
+      "lastAttempted": "2026-12-06"
     }
   ],
   "addedThisUpdate": [
-    "knuch-307846-rad",
-    "gbohun-307848-rad",
-    "nmc-307785-rad",
-    "comwel-307770-rad",
-    "ulsanjoongang-284-rad",
-    "cmcseoul-551345-rad",
-    "amc-nuclearmedicine-20261203-rad",
-    "sr-55758728",
-    "sr-55732019",
-    "jk-50177576",
-    "nisp-61-sunkwang-seoul"
+    "sr-55754364",
+    "work24-KJKP002612030011",
+    "cmcseoul-551331-rad",
+    "hyumc-135911-rad",
+    "work24-K131212611300004",
+    "wmcsb-271-rad",
+    "kofons-307711-pr",
+    "kofons-307711-admin",
+    "yonsei-wj-944716-dosimetry",
+    "nisp-62-sunkwang-incheon"
   ],
   "exclusions": [
     {
@@ -27565,8 +28094,8 @@
     "enabled": true,
     "timezone": "Asia/Seoul",
     "scheduledTime": "09:00",
-    "nextRunAt": "2026-12-06T09:00:00+09:00",
-    "lastScheduledRunAt": "2026-12-01T08:56:27+09:00",
+    "nextRunAt": "2026-12-07T09:00:00+09:00",
+    "lastScheduledRunAt": "2026-12-06T08:59:21+09:00",
     "note": "매일 오전 9시(한국시간) 예약. 2026-12-05 예약 재개와 수동 보충 갱신. 예약 시각은 갱신 작업 시작 기준입니다."
   },
   "updateHistory": [
@@ -27694,11 +28223,22 @@
       "reposts": 2,
       "historyAdded": 0,
       "note": "12/3 배포 후 변경분. 공공·민간 의료, 선광티앤에스 원전·방폐물 분야 보완. 레이메드와 지샘병원 후속 공고는 기존 모집과 연결. 일부 첨부·후속 페이지 접근 제한."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "nationwide-review",
+      "added": 10,
+      "changed": 4,
+      "closed": 9,
+      "merged": 4,
+      "reposts": 1,
+      "historyAdded": 0,
+      "note": "서현엔지니어링 SRI, 선광티앤에스 인천 감마분광, 지티에스 비파괴, 한국원자력안전재단 및 연세대 방사선학과 등 반영. 원문 접근 제한 기록."
     }
   ],
   "trendStart": "2026-10-01",
   "searchAudit": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "type": "nationwide-review",
     "keywordDictionarySize": 200,
     "independentKeywordsSearched": 200,
@@ -27707,1247 +28247,1244 @@
       {
         "topic": "safety",
         "keyword": "방사선안전",
-        "query": "\"방사선안전\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사선안전\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사성",
-        "query": "\"방사성\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사성\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사성동위원소",
-        "query": "\"방사성동위원소\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사성동위원소\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사선취급감독자",
-        "query": "\"방사선취급감독자\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사선취급감독자\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "동위원소",
-        "query": "\"동위원소\" 방사선 채용 after:2026-12-02"
+        "query": "\"동위원소\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "삼중수소",
-        "query": "\"삼중수소\" 방사선 채용 after:2026-12-02"
+        "query": "\"삼중수소\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "차폐해석",
-        "query": "\"차폐해석\" 방사선 채용 after:2026-12-02"
+        "query": "\"차폐해석\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사선방호",
-        "query": "\"방사선방호\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사선방호\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "선량평가",
-        "query": "\"선량평가\" 방사선 채용 after:2026-12-02"
+        "query": "\"선량평가\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "피폭관리",
-        "query": "\"피폭관리\" 방사선 채용 after:2026-12-02"
+        "query": "\"피폭관리\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "보건물리",
-        "query": "\"보건물리\" 방사선 채용 after:2026-12-02"
+        "query": "\"보건물리\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사선관리기술사",
-        "query": "\"방사선관리기술사\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사선관리기술사\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "SRI",
-        "query": "\"SRI\" 방사선 채용 after:2026-12-02"
+        "query": "\"SRI\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "RI",
-        "query": "\"RI\" 방사선 채용 after:2026-12-02"
+        "query": "\"RI\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "누설점검",
-        "query": "\"누설점검\" 방사선 채용 after:2026-12-02"
+        "query": "\"누설점검\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사선 계측",
-        "query": "\"방사선 계측\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사선 계측\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "방사선 발생장치",
-        "query": "\"방사선 발생장치\" 방사선 채용 after:2026-12-02"
+        "query": "\"방사선 발생장치\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "안전관리 업무대행",
-        "query": "\"안전관리 업무대행\" 방사선 채용 after:2026-12-02"
+        "query": "\"안전관리 업무대행\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "MCNP",
-        "query": "\"MCNP\" 방사선 채용 after:2026-12-02"
+        "query": "\"MCNP\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "PHITS",
-        "query": "\"PHITS\" 방사선 채용 after:2026-12-02"
+        "query": "\"PHITS\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "safety",
         "keyword": "Geant4",
-        "query": "\"Geant4\" 방사선 채용 after:2026-12-02"
+        "query": "\"Geant4\" 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "원자력안전",
-        "query": "\"원자력안전\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"원자력안전\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "원전",
-        "query": "\"원전\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"원전\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "원자로",
-        "query": "\"원자로\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"원자로\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "SMR",
-        "query": "\"SMR\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"SMR\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "인허가",
-        "query": "\"인허가\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"인허가\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "안전해석",
-        "query": "\"안전해석\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"안전해석\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "열수력",
-        "query": "\"열수력\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"열수력\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "PSA",
-        "query": "\"PSA\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"PSA\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "핵연료",
-        "query": "\"핵연료\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"핵연료\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "노심설계",
-        "query": "\"노심설계\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"노심설계\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "규제",
-        "query": "\"규제\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"규제\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "안전성평가",
-        "query": "\"안전성평가\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"안전성평가\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "확률론적안전성평가",
-        "query": "\"확률론적안전성평가\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"확률론적안전성평가\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "중대사고",
-        "query": "\"중대사고\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"중대사고\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "KEPIC",
-        "query": "\"KEPIC\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"KEPIC\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "기기검증",
-        "query": "\"기기검증\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"기기검증\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "CGID",
-        "query": "\"CGID\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"CGID\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "품질보증",
-        "query": "\"품질보증\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"품질보증\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "QA",
-        "query": "\"QA\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"QA\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "제염",
-        "query": "\"제염\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"제염\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "해체",
-        "query": "\"해체\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"해체\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "방사성폐기물",
-        "query": "\"방사성폐기물\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"방사성폐기물\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "방폐물",
-        "query": "\"방폐물\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"방폐물\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "nuclear_safety",
         "keyword": "사용후핵연료",
-        "query": "\"사용후핵연료\" 원자력 원전 채용 after:2026-12-02"
+        "query": "\"사용후핵연료\" 원전 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "가속기",
-        "query": "\"가속기\" 가속기 채용 after:2026-12-02"
+        "query": "\"가속기\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "입자가속기",
-        "query": "\"입자가속기\" 가속기 채용 after:2026-12-02"
+        "query": "\"입자가속기\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "사이클로트론",
-        "query": "\"사이클로트론\" 가속기 채용 after:2026-12-02"
+        "query": "\"사이클로트론\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "선형가속기",
-        "query": "\"선형가속기\" 가속기 채용 after:2026-12-02"
+        "query": "\"선형가속기\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "LINAC",
-        "query": "\"LINAC\" 가속기 채용 after:2026-12-02"
+        "query": "\"LINAC\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "cyclotron",
-        "query": "\"cyclotron\" 가속기 채용 after:2026-12-02"
+        "query": "\"cyclotron\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "synchrotron",
-        "query": "\"synchrotron\" 가속기 채용 after:2026-12-02"
+        "query": "\"synchrotron\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "방사광가속기",
-        "query": "\"방사광가속기\" 가속기 채용 after:2026-12-02"
+        "query": "\"방사광가속기\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "중이온가속기",
-        "query": "\"중이온가속기\" 가속기 채용 after:2026-12-02"
+        "query": "\"중이온가속기\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "양성자가속기",
-        "query": "\"양성자가속기\" 가속기 채용 after:2026-12-02"
+        "query": "\"양성자가속기\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "빔라인",
-        "query": "\"빔라인\" 가속기 채용 after:2026-12-02"
+        "query": "\"빔라인\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "빔 진단",
-        "query": "\"빔 진단\" 가속기 채용 after:2026-12-02"
+        "query": "\"빔 진단\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "빔 광학",
-        "query": "\"빔 광학\" 가속기 채용 after:2026-12-02"
+        "query": "\"빔 광학\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "가속관",
-        "query": "\"가속관\" 가속기 채용 after:2026-12-02"
+        "query": "\"가속관\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "RF",
-        "query": "\"RF\" 가속기 채용 after:2026-12-02"
+        "query": "\"RF\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "고주파",
-        "query": "\"고주파\" 가속기 채용 after:2026-12-02"
+        "query": "\"고주파\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "진공",
-        "query": "\"진공\" 가속기 채용 after:2026-12-02"
+        "query": "\"진공\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "가속기 마그네트",
-        "query": "\"가속기 마그네트\" 가속기 채용 after:2026-12-02"
+        "query": "\"가속기 마그네트\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "초전도자석",
-        "query": "\"초전도자석\" 가속기 채용 after:2026-12-02"
+        "query": "\"초전도자석\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "EPICS",
-        "query": "\"EPICS\" 가속기 채용 after:2026-12-02"
+        "query": "\"EPICS\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "인터록",
-        "query": "\"인터록\" 가속기 채용 after:2026-12-02"
+        "query": "\"인터록\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "accelerator",
         "keyword": "가속기 제어",
-        "query": "\"가속기 제어\" 가속기 채용 after:2026-12-02"
+        "query": "\"가속기 제어\" 가속기 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "연구개발",
-        "query": "\"연구개발\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"연구개발\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "R&D",
-        "query": "\"R&D\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"R&D\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "연구원",
-        "query": "\"연구원\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"연구원\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "박사후연구원",
-        "query": "\"박사후연구원\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"박사후연구원\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "Postdoc",
-        "query": "\"Postdoc\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"Postdoc\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "방사화학",
-        "query": "\"방사화학\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"방사화학\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "방사성의약품",
-        "query": "\"방사성의약품\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"방사성의약품\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "동위원소",
-        "query": "\"동위원소\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"동위원소\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "중성자",
-        "query": "\"중성자\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"중성자\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "가속기",
-        "query": "\"가속기\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"가속기\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "사이클로트론",
-        "query": "\"사이클로트론\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"사이클로트론\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "핵융합",
-        "query": "\"핵융합\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"핵융합\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "플라즈마",
-        "query": "\"플라즈마\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"플라즈마\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "초전도자석",
-        "query": "\"초전도자석\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"초전도자석\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "검출기",
-        "query": "\"검출기\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"검출기\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "의학물리",
-        "query": "\"의학물리\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"의학물리\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "방사선 계측",
-        "query": "\"방사선 계측\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"방사선 계측\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "방사선 차폐소재",
-        "query": "\"방사선 차폐소재\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"방사선 차폐소재\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "X-ray 개발",
-        "query": "\"X-ray 개발\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"X-ray 개발\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "방사선치료",
-        "query": "\"방사선치료\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"방사선치료\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "방사성 표지",
-        "query": "\"방사성 표지\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"방사성 표지\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "research",
         "keyword": "핵의학 연구",
-        "query": "\"핵의학 연구\" 원자력 방사선 채용 after:2026-12-02"
+        "query": "\"핵의학 연구\" 방사선 원자력 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "계측제어",
-        "query": "\"계측제어\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"계측제어\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "I&C",
-        "query": "\"I&C\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"I&C\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "제어계측",
-        "query": "\"제어계측\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"제어계측\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "방사선 계측",
-        "query": "\"방사선 계측\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"방사선 계측\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "방사선검출기",
-        "query": "\"방사선검출기\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"방사선검출기\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "원전 SW",
-        "query": "\"원전 SW\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원전 SW\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "원전 제어",
-        "query": "\"원전 제어\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원전 제어\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "V&V",
-        "query": "\"V&V\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"V&V\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "SQA",
-        "query": "\"SQA\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"SQA\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "소프트웨어 검증",
-        "query": "\"소프트웨어 검증\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"소프트웨어 검증\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "펌웨어",
-        "query": "\"펌웨어\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"펌웨어\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "임베디드",
-        "query": "\"임베디드\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"임베디드\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "FPGA",
-        "query": "\"FPGA\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"FPGA\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "PLC",
-        "query": "\"PLC\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"PLC\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "DCS",
-        "query": "\"DCS\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"DCS\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "EPICS",
-        "query": "\"EPICS\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"EPICS\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "DAQ",
-        "query": "\"DAQ\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"DAQ\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "데이터 수집",
-        "query": "\"데이터 수집\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"데이터 수집\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "인터록",
-        "query": "\"인터록\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"인터록\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "원전 사이버보안",
-        "query": "\"원전 사이버보안\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원전 사이버보안\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "LINAC RF",
-        "query": "\"LINAC RF\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"LINAC RF\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ic",
         "keyword": "빔 진단",
-        "query": "\"빔 진단\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"빔 진단\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "비파괴",
-        "query": "\"비파괴\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"비파괴\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "비파괴검사",
-        "query": "\"비파괴검사\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"비파괴검사\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "NDT",
-        "query": "\"NDT\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"NDT\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "NDE",
-        "query": "\"NDE\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"NDE\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "RT",
-        "query": "\"RT\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"RT\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "방사선투과검사",
-        "query": "\"방사선투과검사\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"방사선투과검사\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "산업방사선",
-        "query": "\"산업방사선\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"산업방사선\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "UT",
-        "query": "\"UT\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"UT\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "PAUT",
-        "query": "\"PAUT\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"PAUT\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "TOFD",
-        "query": "\"TOFD\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"TOFD\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "초음파탐상",
-        "query": "\"초음파탐상\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"초음파탐상\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "위상배열",
-        "query": "\"위상배열\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"위상배열\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "MT",
-        "query": "\"MT\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"MT\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "PT",
-        "query": "\"PT\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"PT\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "ET",
-        "query": "\"ET\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"ET\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "자분탐상",
-        "query": "\"자분탐상\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"자분탐상\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "침투탐상",
-        "query": "\"침투탐상\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"침투탐상\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "와전류",
-        "query": "\"와전류\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"와전류\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "용접검사",
-        "query": "\"용접검사\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"용접검사\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "검사원",
-        "query": "\"검사원\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"검사원\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "ndt",
         "keyword": "비파괴검사기사",
-        "query": "\"비파괴검사기사\" 비파괴검사 채용 after:2026-12-02"
+        "query": "\"비파괴검사기사\" 비파괴검사 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "방사선사",
-        "query": "\"방사선사\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"방사선사\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "영상의학",
-        "query": "\"영상의학\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"영상의학\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "일반촬영",
-        "query": "\"일반촬영\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"일반촬영\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "X-ray",
-        "query": "\"X-ray\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"X-ray\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "엑스레이",
-        "query": "\"엑스레이\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"엑스레이\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "CT",
-        "query": "\"CT\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"CT\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "MRI",
-        "query": "\"MRI\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"MRI\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "C-arm",
-        "query": "\"C-arm\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"C-arm\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "씨암",
-        "query": "\"씨암\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"씨암\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "유방촬영",
-        "query": "\"유방촬영\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"유방촬영\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "Mammo",
-        "query": "\"Mammo\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"Mammo\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "핵의학",
-        "query": "\"핵의학\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"핵의학\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "PET-CT",
-        "query": "\"PET-CT\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"PET-CT\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "PET/CT",
-        "query": "\"PET/CT\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"PET/CT\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "감마카메라",
-        "query": "\"감마카메라\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"감마카메라\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "방사선치료",
-        "query": "\"방사선치료\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"방사선치료\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "선형가속기",
-        "query": "\"선형가속기\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"선형가속기\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "혈관조영",
-        "query": "\"혈관조영\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"혈관조영\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "Angio",
-        "query": "\"Angio\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"Angio\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "건강검진",
-        "query": "\"건강검진\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"건강검진\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "검진센터",
-        "query": "\"검진센터\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"검진센터\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "radiographer",
         "keyword": "어플리케이터",
-        "query": "\"어플리케이터\" 병원 의원 채용 after:2026-12-02"
+        "query": "\"어플리케이터\" 병원 의원 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "초음파",
-        "query": "\"초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "초음파사",
-        "query": "\"초음파사\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"초음파사\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "소노그래퍼",
-        "query": "\"소노그래퍼\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"소노그래퍼\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "소노그레퍼",
-        "query": "\"소노그레퍼\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"소노그레퍼\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "심초음파",
-        "query": "\"심초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"심초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "심장초음파",
-        "query": "\"심장초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"심장초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "혈관초음파",
-        "query": "\"혈관초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"혈관초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "복부초음파",
-        "query": "\"복부초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"복부초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "유방초음파",
-        "query": "\"유방초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"유방초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "산모초음파",
-        "query": "\"산모초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"산모초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "산부인과 초음파",
-        "query": "\"산부인과 초음파\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"산부인과 초음파\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "경동맥",
-        "query": "\"경동맥\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"경동맥\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "심장생리",
-        "query": "\"심장생리\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"심장생리\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "sonographer",
-        "query": "\"sonographer\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"sonographer\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "sonography",
-        "query": "\"sonography\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"sonography\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "ultrasound",
-        "query": "\"ultrasound\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"ultrasound\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "ultrasonography",
-        "query": "\"ultrasonography\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"ultrasonography\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "초음파 임상",
-        "query": "\"초음파 임상\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"초음파 임상\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "clinical application",
-        "query": "\"clinical application\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"clinical application\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "sonographer",
         "keyword": "초음파 어시스트",
-        "query": "\"초음파 어시스트\" 의료 초음파 채용 after:2026-12-02"
+        "query": "\"초음파 어시스트\" 병원 의료 초음파 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "원자력 영업",
-        "query": "\"원자력 영업\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원자력 영업\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "방사선 장비 영업",
-        "query": "\"방사선 장비 영업\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"방사선 장비 영업\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "원전 시공",
-        "query": "\"원전 시공\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원전 시공\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "원전 정비",
-        "query": "\"원전 정비\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원전 정비\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "방사성의약품 인사",
-        "query": "\"방사성의약품 인사\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"방사성의약품 인사\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "연구행정",
-        "query": "\"연구행정\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"연구행정\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "other",
         "keyword": "원전 사업관리",
-        "query": "\"원전 사업관리\" 원전 방사선 채용 after:2026-12-02"
+        "query": "\"원전 사업관리\" 원전 방사선 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "원자력공학과",
-        "query": "\"원자력공학과\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"원자력공학과\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "원자핵공학과",
-        "query": "\"원자핵공학과\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"원자핵공학과\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "방사선학과",
-        "query": "\"방사선학과\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"방사선학과\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "방사선의과학",
-        "query": "\"방사선의과학\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"방사선의과학\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "원자력시스템",
-        "query": "\"원자력시스템\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"원자력시스템\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "핵융합",
-        "query": "\"핵융합\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"핵융합\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "의학물리",
-        "query": "\"의학물리\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"의학물리\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "원자로",
-        "query": "\"원자로\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"원자로\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "방사화학",
-        "query": "\"방사화학\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"방사화학\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "방사성의약품",
-        "query": "\"방사성의약품\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"방사성의약품\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "교수 초빙",
-        "query": "\"교수 초빙\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"교수 초빙\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "전임교원",
-        "query": "\"전임교원\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"전임교원\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "비전임교원",
-        "query": "\"비전임교원\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"비전임교원\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "연구교수",
-        "query": "\"연구교수\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"연구교수\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "초빙교수",
-        "query": "\"초빙교수\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"초빙교수\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "겸임교수",
-        "query": "\"겸임교수\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"겸임교수\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "강의전담",
-        "query": "\"강의전담\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"강의전담\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "방사선 교수",
-        "query": "\"방사선 교수\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"방사선 교수\" 대학 교수 초빙 채용 after:2026-12-03"
       },
       {
         "topic": "faculty",
         "keyword": "원자력 교수",
-        "query": "\"원자력 교수\" 대학 교수 초빙 채용 after:2026-12-02"
+        "query": "\"원자력 교수\" 대학 교수 초빙 채용 after:2026-12-03"
       }
     ],
-    "supplementalNotes": "별도로 플랫폼·기관 교차 검색, 개별 원문 및 공식 자료 확인. queryCount는 추적한 키워드 기본 질의만 집계.",
-    "queryBatches": 40,
-    "supplementalFirstBatches": 3,
     "sourceObservations": [
       {
         "name": "한국원자력연구원",
         "url": "https://www.kaeri.re.kr/board?menuId=MENU00428",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국원자력안전기술원",
         "url": "https://kins.recruiter.co.kr/app/jobnotice/list",
-        "state": "일부",
-        "note": "기관 JOB-ALIO 상세·협회 공지를 대조하여 12/4 마감 확인.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국원자력통제기술원",
         "url": "https://www.kinac.re.kr/menu?menuId=MN0000000498",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국기초과학지원연구원",
         "url": "https://www.kbsi.re.kr/board?menuId=MENU002051102000000&boardId=BOARD00086",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국핵융합에너지연구원",
         "url": "https://www.kfe.re.kr/board.es?mid=a10304010000&bid=0013",
-        "state": "확인 제한",
-        "note": "공식 목록 본문 접근 제한.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "기초과학연구원",
         "url": "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
-        "state": "확인 제한",
-        "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "포항가속기연구소",
         "url": "https://pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국원자력의학원",
         "url": "https://www.kirams.re.kr/kirams/board/generalBoardList7.do",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "동남권원자력의학원",
         "url": "https://www.dirams.re.kr/m/Recruit/list.do?mCode=MN0157",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국수력원자력",
         "url": "https://www.khnp.co.kr/trecruit/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국전력기술",
         "url": "https://www.kepco-enc.com/board.es?mid=a10106020100&bid=0002",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한전원자력연료",
         "url": "https://www.knfc.co.kr/board?menuId=MENU00382",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국원자력환경공단",
         "url": "https://www.korad.or.kr/korad/board/index.do?manage_idx=26&menu_idx=438",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국원자력안전재단",
         "url": "https://www.kofons.or.kr/web/cop/bbsWeb/selectBoardList.do?bbsId=BBSMSTR_000000000441",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "확인",
+        "note": "공식 목록에서 12/17 17:00까지 모집 확인. JOB-ALIO 기관 본문 대조. 첨부 열람 제한.",
+        "lastAttempted": "2026-12-06",
+        "checked": "2026-12-06"
       },
       {
         "name": "한국원자력환경복원연구원(KRID)",
         "url": "https://krid.re.kr/board/recruit_list.asp",
         "state": "확인",
-        "note": "공식 채용 목록의 하반기 정정공고는 12/1 마감. 이 목록에 다른 진행 채용 미표시.",
-        "lastAttempted": "2026-12-05",
-        "checked": "2026-12-05"
+        "note": "공식 목록에서 하반기 정정공고 12/1 마감 대조. 해당 목록에 신규 진행 표시 없음.",
+        "lastAttempted": "2026-12-06",
+        "checked": "2026-12-06"
       },
       {
         "name": "한국원자력환경복원연구원 홈페이지",
         "url": "https://krid.re.kr/",
-        "state": "확인",
-        "note": "공식 홈 인재채용 영역과 공식 채용 목록 대조.",
-        "lastAttempted": "2026-12-05",
-        "checked": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "JOB-ALIO",
         "url": "https://job.alio.go.kr/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "클린아이 잡플러스",
         "url": "https://job.cleaneye.go.kr/user/ypRecruitment.do",
-        "state": "확인 제한",
-        "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "나라일터",
         "url": "https://www.gojobs.go.kr/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "국가공무원 채용시스템",
         "url": "https://gongmuwon.gosi.kr/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "국방부",
         "url": "https://www.mnd.go.kr/",
-        "state": "확인 제한",
-        "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국방사선안전협회",
         "url": "https://www.kans.re.kr/bbs/board.php?bo_table=s2_4",
-        "state": "확인 제한",
-        "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국방사선진흥협회",
         "url": "https://www.koara.or.kr/hoiwon/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "하이브레인",
         "url": "https://www.hibrain.net/recruitment",
         "state": "확인 제한",
-        "note": "공식 목록 직접 접근 제한. JOBS 초빙 자료 일부 교차 확인.",
-        "lastAttempted": "2026-12-05"
+        "note": "공식 목록 직접 열람 제한. 대학 공식 모집표·진학프로·JOBS 교차 확인.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "원전산업 통합지원 플랫폼",
         "url": "https://nisp.kr/rcrutPbanc/list.do",
-        "state": "일부",
-        "note": "선광티앤에스 서울 상세를 고용주 원문에서 확인. 인천 색인은 보였으나 상세 재열람 제한.",
-        "lastAttempted": "2026-12-05"
+        "state": "확인 제한",
+        "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "원전산업 통합지원 플랫폼 2쪽",
         "url": "https://nisp.kr/rcrutPbanc/list.do?pageIndex=2",
         "state": "확인 제한",
-        "note": "목록 2쪽 접속 실패.",
-        "lastAttempted": "2026-12-05"
+        "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "원전산업 통합지원 플랫폼 3쪽",
         "url": "https://nisp.kr/rcrutPbanc/list.do?pageIndex=3",
         "state": "확인 제한",
-        "note": "목록 3쪽 접속 실패.",
-        "lastAttempted": "2026-12-05"
+        "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "동남권원자력의학원 공식 채용",
         "url": "https://diramsjob.recruiter.co.kr/career/home",
-        "state": "일부",
-        "note": "공식 채용 사이트 접속. 동적 개별 공고 확인 범위 제한.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "중이온가속기연구소 공식 채용",
         "url": "https://risp.ibs.re.kr/_prog/_board/?code=risp_kr_job&menu_dvs_cd=0503&site_dvs_cd=risp_kr",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한전원자력연료 공식 채용",
         "url": "https://recruit.incruit.com/knfcinsa/job/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "인재채움뱅크",
         "url": "https://matchingbank.career.co.kr/",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "인천성모병원 공식 채용",
         "url": "https://www.cmcism.or.kr/center/recruit_list",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "한국새빛가속기",
         "url": "https://kls.kbsi.re.kr/sub0406/index/page/1",
-        "state": "일부",
-        "note": "공식 페이지 또는 목록 일부 열람. 전체 개별 공고·첨부 확인 범위는 아님.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       },
       {
         "name": "해군 군무원",
         "url": "https://www.navy.mil.kr/Recruit/main.jsp",
-        "state": "확인 제한",
-        "note": "공식 경로 본문 열람 실패 또는 확인 가능한 본문 미표시.",
-        "lastAttempted": "2026-12-05"
+        "state": "조회 시도",
+        "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+        "lastAttempted": "2026-12-06"
       }
     ],
     "sourceUrlsAttempted": [
@@ -28993,81 +29530,67 @@
           "61",
           "62"
         ],
-        "note": "해당 후보 2개 ID 검토. 61번 본문 확인·수록, 62번 직접 상세 접속 실패로 보류."
+        "note": "최근 후보 61·62 공식 색인과 62 사람인 확인"
+      },
+      {
+        "page": 2,
+        "ids": [],
+        "note": "직접 접근 제한"
+      },
+      {
+        "page": 3,
+        "ids": [],
+        "note": "직접 접근 제한"
+      },
+      {
+        "page": 4,
+        "ids": [],
+        "note": "직접 접근 제한"
       }
     ],
     "verifiedNewIds": [
-      "knuch-307846-rad",
-      "gbohun-307848-rad",
-      "nmc-307785-rad",
-      "comwel-307770-rad",
-      "ulsanjoongang-284-rad",
-      "cmcseoul-551345-rad",
-      "amc-nuclearmedicine-20261203-rad",
-      "sr-55758728",
-      "sr-55732019",
-      "jk-50177576",
-      "nisp-61-sunkwang-seoul"
-    ],
-    "repostedIds": [
-      "jk-50476703",
-      "sr-55729715"
+      "sr-55754364",
+      "work24-KJKP002612030011",
+      "cmcseoul-551331-rad",
+      "hyumc-135911-rad",
+      "work24-K131212611300004",
+      "wmcsb-271-rad",
+      "kofons-307711-pr",
+      "kofons-307711-admin",
+      "yonsei-wj-944716-dosimetry",
+      "nisp-62-sunkwang-incheon"
     ],
     "mergedIds": [
-      "sr-55541870"
+      "sr-55559628",
+      "jk-50416351",
+      "sr-55597180",
+      "drgem-55548252"
     ],
     "recheckedExistingIds": [
-      "sr-55541870"
+      "sr-55559628",
+      "jk-50416351",
+      "sr-55597180",
+      "drgem-55548252"
     ],
     "closedByRecordedDeadlineIds": [
-      "sr-55707491",
-      "kaeri-13202-a1",
-      "kaeri-13202-a2",
-      "dirams-307317",
-      "kins-307238-1",
-      "kins-307238-2",
-      "kins-307238-3",
-      "kins-307238-4",
-      "kins-307238-5",
-      "kins-307238-6",
-      "kins-307238-7",
-      "kins-307238-8",
-      "kins-307238-9",
-      "kins-307238-10",
-      "kins-307238-11",
-      "kins-307238-12",
-      "kins-307238-13",
-      "kins-307238-14",
-      "kins-307238-15",
-      "kins-307238-16",
-      "kins-307238-17",
-      "kins-307240-18",
-      "kins-307240-19",
-      "dongnam-48678-radiation",
-      "sr-55480084",
-      "enviro-55469210",
-      "sr-55482021",
-      "sr-55474036",
-      "jk-50293232",
-      "jk-50305125",
-      "jk-50294445",
-      "sr-55466917",
-      "sr-55465822",
-      "sr-55465944",
-      "sr-55472619",
-      "sr-55465459",
-      "sr-55467913",
-      "sr-55478679",
-      "sr-55201557",
-      "sr-55481813",
-      "sr-55480788",
-      "sr-55472635"
+      "sr-55210091",
+      "sr-55209716",
+      "sr-55495885",
+      "sr-55493969",
+      "sr-55496001",
+      "sr-55208627",
+      "sr-55209259",
+      "sr-55497386",
+      "jk-50286891"
     ],
-    "coverage": "10개 탭 200개 키워드 개별 질의, 기본 기관·공공/민간 포털과 의료 플랫폼 공개 자료를 교차 검색. 실제 게재와 접근 확인 범위로 제한.",
+    "coverage": "10개 탭 200개 기본 키워드 질의, 민간·의료·공공 사이트 및 공식 공고 교차 확인. queryCount는 기본 키워드만 집계.",
     "limits": [
-      "NISP 목록 2·3쪽, 사람인 초음파·소노그래퍼 검색 2쪽 요청, 하이브레인 및 일부 기관·협회·공무원/군무원 공식 페이지의 직접 열람 제한.",
-      "칠곡경북대학교병원·광주보훈병원·국립중앙의료원·근로복지공단 대전병원 첨부 열람 제한. 공개 기관 본문으로 확인된 항목만 반영.",
-      "추가로 확인한 분야별 교수 초빙 자리는 없었으며 과거 이력을 유지. 플랫폼 전체 공고의 전수 확인이 아님."
+      "일부 공무원·군무원·협회 공식 페이지와 하이브레인 접근 제한.",
+      "잡코리아 2쪽 열람. 사람인 초음파·소노그래퍼 2쪽과 NISP 후속 페이지 직접 열람 제한. 모든 포털 페이지 전수 확인 아님.",
+      "한국원자력안전재단 공고문 및 직무기술서 PDF 열람 제한. 분야별 TO 미확인. 연세대학교 공식 모집표 PDF 확인."
+    ],
+    "excludedExamples": [
+      "원광대학교 산본병원 별도 270번 공고 공식 목록에서 종료 확인"
     ]
   },
   "searchStrategy": "search-strategy.json",
@@ -43940,6 +44463,1362 @@
         "NISP 목록 2·3쪽, 사람인 초음파·소노그래퍼 검색 2쪽 요청, 하이브레인 및 일부 기관·협회·공무원/군무원 공식 페이지의 직접 열람 제한.",
         "칠곡경북대학교병원·광주보훈병원·국립중앙의료원·근로복지공단 대전병원 첨부 열람 제한. 공개 기관 본문으로 확인된 항목만 반영.",
         "추가로 확인한 분야별 교수 초빙 자리는 없었으며 과거 이력을 유지. 플랫폼 전체 공고의 전수 확인이 아님."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "type": "nationwide-review",
+      "keywordDictionarySize": 200,
+      "independentKeywordsSearched": 200,
+      "queryCount": 200,
+      "queries": [
+        {
+          "topic": "safety",
+          "keyword": "방사선안전",
+          "query": "\"방사선안전\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사성",
+          "query": "\"방사성\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사성동위원소",
+          "query": "\"방사성동위원소\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사선취급감독자",
+          "query": "\"방사선취급감독자\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "동위원소",
+          "query": "\"동위원소\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "삼중수소",
+          "query": "\"삼중수소\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "차폐해석",
+          "query": "\"차폐해석\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사선방호",
+          "query": "\"방사선방호\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "선량평가",
+          "query": "\"선량평가\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "피폭관리",
+          "query": "\"피폭관리\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "보건물리",
+          "query": "\"보건물리\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사선관리기술사",
+          "query": "\"방사선관리기술사\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "SRI",
+          "query": "\"SRI\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "RI",
+          "query": "\"RI\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "누설점검",
+          "query": "\"누설점검\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사선 계측",
+          "query": "\"방사선 계측\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "방사선 발생장치",
+          "query": "\"방사선 발생장치\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "안전관리 업무대행",
+          "query": "\"안전관리 업무대행\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "MCNP",
+          "query": "\"MCNP\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "PHITS",
+          "query": "\"PHITS\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "safety",
+          "keyword": "Geant4",
+          "query": "\"Geant4\" 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "원자력안전",
+          "query": "\"원자력안전\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "원전",
+          "query": "\"원전\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "원자로",
+          "query": "\"원자로\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "SMR",
+          "query": "\"SMR\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "인허가",
+          "query": "\"인허가\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "안전해석",
+          "query": "\"안전해석\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "열수력",
+          "query": "\"열수력\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "PSA",
+          "query": "\"PSA\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "핵연료",
+          "query": "\"핵연료\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "노심설계",
+          "query": "\"노심설계\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "규제",
+          "query": "\"규제\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "안전성평가",
+          "query": "\"안전성평가\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "확률론적안전성평가",
+          "query": "\"확률론적안전성평가\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "중대사고",
+          "query": "\"중대사고\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "KEPIC",
+          "query": "\"KEPIC\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "기기검증",
+          "query": "\"기기검증\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "CGID",
+          "query": "\"CGID\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "품질보증",
+          "query": "\"품질보증\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "QA",
+          "query": "\"QA\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "제염",
+          "query": "\"제염\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "해체",
+          "query": "\"해체\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "방사성폐기물",
+          "query": "\"방사성폐기물\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "방폐물",
+          "query": "\"방폐물\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "nuclear_safety",
+          "keyword": "사용후핵연료",
+          "query": "\"사용후핵연료\" 원전 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "가속기",
+          "query": "\"가속기\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "입자가속기",
+          "query": "\"입자가속기\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "사이클로트론",
+          "query": "\"사이클로트론\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "선형가속기",
+          "query": "\"선형가속기\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "LINAC",
+          "query": "\"LINAC\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "cyclotron",
+          "query": "\"cyclotron\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "synchrotron",
+          "query": "\"synchrotron\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "방사광가속기",
+          "query": "\"방사광가속기\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "중이온가속기",
+          "query": "\"중이온가속기\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "양성자가속기",
+          "query": "\"양성자가속기\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "빔라인",
+          "query": "\"빔라인\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "빔 진단",
+          "query": "\"빔 진단\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "빔 광학",
+          "query": "\"빔 광학\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "가속관",
+          "query": "\"가속관\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "RF",
+          "query": "\"RF\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "고주파",
+          "query": "\"고주파\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "진공",
+          "query": "\"진공\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "가속기 마그네트",
+          "query": "\"가속기 마그네트\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "초전도자석",
+          "query": "\"초전도자석\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "EPICS",
+          "query": "\"EPICS\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "인터록",
+          "query": "\"인터록\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "accelerator",
+          "keyword": "가속기 제어",
+          "query": "\"가속기 제어\" 가속기 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "연구개발",
+          "query": "\"연구개발\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "R&D",
+          "query": "\"R&D\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "연구원",
+          "query": "\"연구원\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "박사후연구원",
+          "query": "\"박사후연구원\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "Postdoc",
+          "query": "\"Postdoc\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "방사화학",
+          "query": "\"방사화학\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "방사성의약품",
+          "query": "\"방사성의약품\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "동위원소",
+          "query": "\"동위원소\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "중성자",
+          "query": "\"중성자\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "가속기",
+          "query": "\"가속기\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "사이클로트론",
+          "query": "\"사이클로트론\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "핵융합",
+          "query": "\"핵융합\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "플라즈마",
+          "query": "\"플라즈마\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "초전도자석",
+          "query": "\"초전도자석\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "검출기",
+          "query": "\"검출기\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "의학물리",
+          "query": "\"의학물리\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "방사선 계측",
+          "query": "\"방사선 계측\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "방사선 차폐소재",
+          "query": "\"방사선 차폐소재\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "X-ray 개발",
+          "query": "\"X-ray 개발\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "방사선치료",
+          "query": "\"방사선치료\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "방사성 표지",
+          "query": "\"방사성 표지\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "research",
+          "keyword": "핵의학 연구",
+          "query": "\"핵의학 연구\" 방사선 원자력 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "계측제어",
+          "query": "\"계측제어\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "I&C",
+          "query": "\"I&C\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "제어계측",
+          "query": "\"제어계측\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "방사선 계측",
+          "query": "\"방사선 계측\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "방사선검출기",
+          "query": "\"방사선검출기\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "원전 SW",
+          "query": "\"원전 SW\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "원전 제어",
+          "query": "\"원전 제어\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "V&V",
+          "query": "\"V&V\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "SQA",
+          "query": "\"SQA\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "소프트웨어 검증",
+          "query": "\"소프트웨어 검증\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "펌웨어",
+          "query": "\"펌웨어\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "임베디드",
+          "query": "\"임베디드\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "FPGA",
+          "query": "\"FPGA\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "PLC",
+          "query": "\"PLC\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "DCS",
+          "query": "\"DCS\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "EPICS",
+          "query": "\"EPICS\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "DAQ",
+          "query": "\"DAQ\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "데이터 수집",
+          "query": "\"데이터 수집\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "인터록",
+          "query": "\"인터록\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "원전 사이버보안",
+          "query": "\"원전 사이버보안\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "LINAC RF",
+          "query": "\"LINAC RF\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ic",
+          "keyword": "빔 진단",
+          "query": "\"빔 진단\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "비파괴",
+          "query": "\"비파괴\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "비파괴검사",
+          "query": "\"비파괴검사\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "NDT",
+          "query": "\"NDT\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "NDE",
+          "query": "\"NDE\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "RT",
+          "query": "\"RT\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "방사선투과검사",
+          "query": "\"방사선투과검사\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "산업방사선",
+          "query": "\"산업방사선\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "UT",
+          "query": "\"UT\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "PAUT",
+          "query": "\"PAUT\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "TOFD",
+          "query": "\"TOFD\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "초음파탐상",
+          "query": "\"초음파탐상\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "위상배열",
+          "query": "\"위상배열\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "MT",
+          "query": "\"MT\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "PT",
+          "query": "\"PT\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "ET",
+          "query": "\"ET\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "자분탐상",
+          "query": "\"자분탐상\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "침투탐상",
+          "query": "\"침투탐상\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "와전류",
+          "query": "\"와전류\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "용접검사",
+          "query": "\"용접검사\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "검사원",
+          "query": "\"검사원\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "ndt",
+          "keyword": "비파괴검사기사",
+          "query": "\"비파괴검사기사\" 비파괴검사 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "방사선사",
+          "query": "\"방사선사\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "영상의학",
+          "query": "\"영상의학\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "일반촬영",
+          "query": "\"일반촬영\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "X-ray",
+          "query": "\"X-ray\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "엑스레이",
+          "query": "\"엑스레이\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "CT",
+          "query": "\"CT\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "MRI",
+          "query": "\"MRI\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "C-arm",
+          "query": "\"C-arm\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "씨암",
+          "query": "\"씨암\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "유방촬영",
+          "query": "\"유방촬영\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "Mammo",
+          "query": "\"Mammo\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "핵의학",
+          "query": "\"핵의학\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "PET-CT",
+          "query": "\"PET-CT\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "PET/CT",
+          "query": "\"PET/CT\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "감마카메라",
+          "query": "\"감마카메라\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "방사선치료",
+          "query": "\"방사선치료\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "선형가속기",
+          "query": "\"선형가속기\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "혈관조영",
+          "query": "\"혈관조영\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "Angio",
+          "query": "\"Angio\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "건강검진",
+          "query": "\"건강검진\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "검진센터",
+          "query": "\"검진센터\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "radiographer",
+          "keyword": "어플리케이터",
+          "query": "\"어플리케이터\" 병원 의원 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "초음파",
+          "query": "\"초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "초음파사",
+          "query": "\"초음파사\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "소노그래퍼",
+          "query": "\"소노그래퍼\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "소노그레퍼",
+          "query": "\"소노그레퍼\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "심초음파",
+          "query": "\"심초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "심장초음파",
+          "query": "\"심장초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "혈관초음파",
+          "query": "\"혈관초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "복부초음파",
+          "query": "\"복부초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "유방초음파",
+          "query": "\"유방초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "산모초음파",
+          "query": "\"산모초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "산부인과 초음파",
+          "query": "\"산부인과 초음파\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "경동맥",
+          "query": "\"경동맥\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "심장생리",
+          "query": "\"심장생리\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "sonographer",
+          "query": "\"sonographer\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "sonography",
+          "query": "\"sonography\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "ultrasound",
+          "query": "\"ultrasound\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "ultrasonography",
+          "query": "\"ultrasonography\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "초음파 임상",
+          "query": "\"초음파 임상\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "clinical application",
+          "query": "\"clinical application\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "sonographer",
+          "keyword": "초음파 어시스트",
+          "query": "\"초음파 어시스트\" 병원 의료 초음파 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "원자력 영업",
+          "query": "\"원자력 영업\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "방사선 장비 영업",
+          "query": "\"방사선 장비 영업\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "원전 시공",
+          "query": "\"원전 시공\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "원전 정비",
+          "query": "\"원전 정비\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "방사성의약품 인사",
+          "query": "\"방사성의약품 인사\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "연구행정",
+          "query": "\"연구행정\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "other",
+          "keyword": "원전 사업관리",
+          "query": "\"원전 사업관리\" 원전 방사선 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "원자력공학과",
+          "query": "\"원자력공학과\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "원자핵공학과",
+          "query": "\"원자핵공학과\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "방사선학과",
+          "query": "\"방사선학과\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "방사선의과학",
+          "query": "\"방사선의과학\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "원자력시스템",
+          "query": "\"원자력시스템\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "핵융합",
+          "query": "\"핵융합\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "의학물리",
+          "query": "\"의학물리\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "원자로",
+          "query": "\"원자로\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "방사화학",
+          "query": "\"방사화학\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "방사성의약품",
+          "query": "\"방사성의약품\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "교수 초빙",
+          "query": "\"교수 초빙\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "전임교원",
+          "query": "\"전임교원\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "비전임교원",
+          "query": "\"비전임교원\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "연구교수",
+          "query": "\"연구교수\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "초빙교수",
+          "query": "\"초빙교수\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "겸임교수",
+          "query": "\"겸임교수\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "강의전담",
+          "query": "\"강의전담\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "방사선 교수",
+          "query": "\"방사선 교수\" 대학 교수 초빙 채용 after:2026-12-03"
+        },
+        {
+          "topic": "faculty",
+          "keyword": "원자력 교수",
+          "query": "\"원자력 교수\" 대학 교수 초빙 채용 after:2026-12-03"
+        }
+      ],
+      "sourceObservations": [
+        {
+          "name": "한국원자력연구원",
+          "url": "https://www.kaeri.re.kr/board?menuId=MENU00428",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국원자력안전기술원",
+          "url": "https://kins.recruiter.co.kr/app/jobnotice/list",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국원자력통제기술원",
+          "url": "https://www.kinac.re.kr/menu?menuId=MN0000000498",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국기초과학지원연구원",
+          "url": "https://www.kbsi.re.kr/board?menuId=MENU002051102000000&boardId=BOARD00086",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국핵융합에너지연구원",
+          "url": "https://www.kfe.re.kr/board.es?mid=a10304010000&bid=0013",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "기초과학연구원",
+          "url": "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "포항가속기연구소",
+          "url": "https://pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국원자력의학원",
+          "url": "https://www.kirams.re.kr/kirams/board/generalBoardList7.do",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "동남권원자력의학원",
+          "url": "https://www.dirams.re.kr/m/Recruit/list.do?mCode=MN0157",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국수력원자력",
+          "url": "https://www.khnp.co.kr/trecruit/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국전력기술",
+          "url": "https://www.kepco-enc.com/board.es?mid=a10106020100&bid=0002",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한전원자력연료",
+          "url": "https://www.knfc.co.kr/board?menuId=MENU00382",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국원자력환경공단",
+          "url": "https://www.korad.or.kr/korad/board/index.do?manage_idx=26&menu_idx=438",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국원자력안전재단",
+          "url": "https://www.kofons.or.kr/web/cop/bbsWeb/selectBoardList.do?bbsId=BBSMSTR_000000000441",
+          "state": "확인",
+          "note": "공식 목록에서 12/17 17:00까지 모집 확인. JOB-ALIO 기관 본문 대조. 첨부 열람 제한.",
+          "lastAttempted": "2026-12-06",
+          "checked": "2026-12-06"
+        },
+        {
+          "name": "한국원자력환경복원연구원(KRID)",
+          "url": "https://krid.re.kr/board/recruit_list.asp",
+          "state": "확인",
+          "note": "공식 목록에서 하반기 정정공고 12/1 마감 대조. 해당 목록에 신규 진행 표시 없음.",
+          "lastAttempted": "2026-12-06",
+          "checked": "2026-12-06"
+        },
+        {
+          "name": "한국원자력환경복원연구원 홈페이지",
+          "url": "https://krid.re.kr/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "JOB-ALIO",
+          "url": "https://job.alio.go.kr/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "클린아이 잡플러스",
+          "url": "https://job.cleaneye.go.kr/user/ypRecruitment.do",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "나라일터",
+          "url": "https://www.gojobs.go.kr/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "국가공무원 채용시스템",
+          "url": "https://gongmuwon.gosi.kr/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "국방부",
+          "url": "https://www.mnd.go.kr/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국방사선안전협회",
+          "url": "https://www.kans.re.kr/bbs/board.php?bo_table=s2_4",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국방사선진흥협회",
+          "url": "https://www.koara.or.kr/hoiwon/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "하이브레인",
+          "url": "https://www.hibrain.net/recruitment",
+          "state": "확인 제한",
+          "note": "공식 목록 직접 열람 제한. 대학 공식 모집표·진학프로·JOBS 교차 확인.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "원전산업 통합지원 플랫폼",
+          "url": "https://nisp.kr/rcrutPbanc/list.do",
+          "state": "확인 제한",
+          "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "원전산업 통합지원 플랫폼 2쪽",
+          "url": "https://nisp.kr/rcrutPbanc/list.do?pageIndex=2",
+          "state": "확인 제한",
+          "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "원전산업 통합지원 플랫폼 3쪽",
+          "url": "https://nisp.kr/rcrutPbanc/list.do?pageIndex=3",
+          "state": "확인 제한",
+          "note": "직접 목록·다음 쪽 접근 제한. 최근 ID 61·62는 공식 색인·고용주 등록 자료에서 개별 확인.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "동남권원자력의학원 공식 채용",
+          "url": "https://diramsjob.recruiter.co.kr/career/home",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "중이온가속기연구소 공식 채용",
+          "url": "https://risp.ibs.re.kr/_prog/_board/?code=risp_kr_job&menu_dvs_cd=0503&site_dvs_cd=risp_kr",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한전원자력연료 공식 채용",
+          "url": "https://recruit.incruit.com/knfcinsa/job/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "인재채움뱅크",
+          "url": "https://matchingbank.career.co.kr/",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "인천성모병원 공식 채용",
+          "url": "https://www.cmcism.or.kr/center/recruit_list",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "한국새빛가속기",
+          "url": "https://kls.kbsi.re.kr/sub0406/index/page/1",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        },
+        {
+          "name": "해군 군무원",
+          "url": "https://www.navy.mil.kr/Recruit/main.jsp",
+          "state": "조회 시도",
+          "note": "공식 경로를 조회했습니다. 출처에 따라 본문과 첨부 접근 범위가 다릅니다.",
+          "lastAttempted": "2026-12-06"
+        }
+      ],
+      "sourceUrlsAttempted": [
+        "https://www.kaeri.re.kr/board?menuId=MENU00428",
+        "https://kins.recruiter.co.kr/app/jobnotice/list",
+        "https://www.kinac.re.kr/menu?menuId=MN0000000498",
+        "https://www.kbsi.re.kr/board?menuId=MENU002051102000000&boardId=BOARD00086",
+        "https://www.kfe.re.kr/board.es?mid=a10304010000&bid=0013",
+        "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+        "https://pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+        "https://www.kirams.re.kr/kirams/board/generalBoardList7.do",
+        "https://www.dirams.re.kr/m/Recruit/list.do?mCode=MN0157",
+        "https://www.khnp.co.kr/trecruit/",
+        "https://www.kepco-enc.com/board.es?mid=a10106020100&bid=0002",
+        "https://www.knfc.co.kr/board?menuId=MENU00382",
+        "https://www.korad.or.kr/korad/board/index.do?manage_idx=26&menu_idx=438",
+        "https://www.kofons.or.kr/web/cop/bbsWeb/selectBoardList.do?bbsId=BBSMSTR_000000000441",
+        "https://krid.re.kr/board/recruit_list.asp",
+        "https://krid.re.kr/",
+        "https://job.alio.go.kr/",
+        "https://job.cleaneye.go.kr/user/ypRecruitment.do",
+        "https://www.gojobs.go.kr/",
+        "https://gongmuwon.gosi.kr/",
+        "https://www.mnd.go.kr/",
+        "https://www.kans.re.kr/bbs/board.php?bo_table=s2_4",
+        "https://www.koara.or.kr/hoiwon/",
+        "https://www.hibrain.net/recruitment",
+        "https://nisp.kr/rcrutPbanc/list.do",
+        "https://nisp.kr/rcrutPbanc/list.do?pageIndex=2",
+        "https://nisp.kr/rcrutPbanc/list.do?pageIndex=3",
+        "https://diramsjob.recruiter.co.kr/career/home",
+        "https://risp.ibs.re.kr/_prog/_board/?code=risp_kr_job&menu_dvs_cd=0503&site_dvs_cd=risp_kr",
+        "https://recruit.incruit.com/knfcinsa/job/",
+        "https://matchingbank.career.co.kr/",
+        "https://www.cmcism.or.kr/center/recruit_list",
+        "https://kls.kbsi.re.kr/sub0406/index/page/1",
+        "https://www.navy.mil.kr/Recruit/main.jsp"
+      ],
+      "nispPages": [
+        {
+          "page": 1,
+          "ids": [
+            "61",
+            "62"
+          ],
+          "note": "최근 후보 61·62 공식 색인과 62 사람인 확인"
+        },
+        {
+          "page": 2,
+          "ids": [],
+          "note": "직접 접근 제한"
+        },
+        {
+          "page": 3,
+          "ids": [],
+          "note": "직접 접근 제한"
+        },
+        {
+          "page": 4,
+          "ids": [],
+          "note": "직접 접근 제한"
+        }
+      ],
+      "verifiedNewIds": [
+        "sr-55754364",
+        "work24-KJKP002612030011",
+        "cmcseoul-551331-rad",
+        "hyumc-135911-rad",
+        "work24-K131212611300004",
+        "wmcsb-271-rad",
+        "kofons-307711-pr",
+        "kofons-307711-admin",
+        "yonsei-wj-944716-dosimetry",
+        "nisp-62-sunkwang-incheon"
+      ],
+      "mergedIds": [
+        "sr-55559628",
+        "jk-50416351",
+        "sr-55597180",
+        "drgem-55548252"
+      ],
+      "recheckedExistingIds": [
+        "sr-55559628",
+        "jk-50416351",
+        "sr-55597180",
+        "drgem-55548252"
+      ],
+      "closedByRecordedDeadlineIds": [
+        "sr-55210091",
+        "sr-55209716",
+        "sr-55495885",
+        "sr-55493969",
+        "sr-55496001",
+        "sr-55208627",
+        "sr-55209259",
+        "sr-55497386",
+        "jk-50286891"
+      ],
+      "coverage": "10개 탭 200개 기본 키워드 질의, 민간·의료·공공 사이트 및 공식 공고 교차 확인. queryCount는 기본 키워드만 집계.",
+      "limits": [
+        "일부 공무원·군무원·협회 공식 페이지와 하이브레인 접근 제한.",
+        "잡코리아 2쪽 열람. 사람인 초음파·소노그래퍼 2쪽과 NISP 후속 페이지 직접 열람 제한. 모든 포털 페이지 전수 확인 아님.",
+        "한국원자력안전재단 공고문 및 직무기술서 PDF 열람 제한. 분야별 TO 미확인. 연세대학교 공식 모집표 PDF 확인."
+      ],
+      "excludedExamples": [
+        "원광대학교 산본병원 별도 270번 공고 공식 목록에서 종료 확인"
       ]
     }
   ],
