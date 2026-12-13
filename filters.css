@@ -11,3 +11,5 @@
 .side-bottom{margin-top:20px}.field-shortcuts button.active:before{content:'✓';margin-right:5px}.field-shortcuts button[data-field=""].active:before{content:none}
 .scope-topic+.scope-topic{margin-top:14px;border-top:1px solid #d8e2f0;padding-top:14px}.scope-topic>summary{cursor:pointer;color:#244c81;font-size:15px;font-weight:750;padding:5px 0}.scope-topic>summary+.topic-scope-heading{margin-top:12px}
 @media(max-width:800px){.sidebar{padding-bottom:30px}.facet-option{min-height:44px}.facet legend{font-size:15px}}
+
+#region .gyeonggi-option{background:#f1f5fc;font-weight:750;white-space:nowrap;font-size:13px}#region .gyeonggi-option:has(input:checked){background:#e0ebff;color:#194789}
