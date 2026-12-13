@@ -49,12 +49,26 @@ function deadline(j) {
   return [days===0?'오늘 마감':`D-${days}`,days<=3?'urgent':''];
 }
 function toast(text){$('#toast').textContent=text;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2600);}
-function rebuild(){const map=new Map(base.jobs.map(j=>[j.id,j]));if(Array.isArray(extras))for(const j of extras)map.set(j.id,j);jobs=[...map.values()].map(j=>({...j,topics:jobTopics(j),relatedTopics:[...new Set([...(j.relatedTopics||[]),...(j.topics||[])])],category:j.category==='public'?'public':'private'}));const selected=$('#sourceFilter').value;const sources=[...new Set(jobs.flatMap(jobSources))].sort((a,b)=>a.localeCompare(b,'ko'));$('#sourceFilter').innerHTML='<option value="">모든 출처</option>'+sources.map(s=>`<option>${esc(s)}</option>`).join('');$('#sourceFilter').value=sources.includes(selected)?selected:'';updateRegions();}
+// Gyeonggi administrative regions: northern 10 and southern 21 municipalities.
+function splitGyeonggi(j){
+  const regions=Array.isArray(j.regions)?j.regions:[], location=String(j.location||'');
+  if(!regions.includes('경기')&&!regions.includes('경기도'))return regions;
+  const north=["고양","파주","의정부","양주","동두천","구리","남양주","포천","가평","연천"],south=["수원","성남","용인","화성","부천","안산","안양","평택","시흥","김포","광명","광주","군포","하남","오산","이천","안성","의왕","양평","여주","과천"];
+  const has=names=>names.some(name=>new RegExp('(?:^|[\\s·/,(])(?:국군)?'+name+'(?=시|군|병원|[\\s·/),]|$)').test(location));
+  // Gwangju is ambiguous when the address explicitly says Gwangju metropolitan city.
+  const southHit=has(south.filter(n=>n!=='광주'))||/경기(?:도)?\s+광주(?:시|\s|$)/.test(location);
+  const result=regions.filter(r=>r!=='경기'&&r!=='경기도');
+  if(has(north))result.push('경기북부');
+  if(southHit)result.push('경기남부');
+  if(!has(north)&&!southHit)result.push('경기(세부지역 미확인)');
+  return [...new Set(result)];
+}
+function rebuild(){const map=new Map(base.jobs.map(j=>[j.id,j]));if(Array.isArray(extras))for(const j of extras)map.set(j.id,j);jobs=[...map.values()].map(j=>({...j,regions:splitGyeonggi(j),topics:jobTopics(j),relatedTopics:[...new Set([...(j.relatedTopics||[]),...(j.topics||[])])],category:j.category==='public'?'public':'private'}));const selected=$('#sourceFilter').value;const sources=[...new Set(jobs.flatMap(jobSources))].sort((a,b)=>a.localeCompare(b,'ko'));$('#sourceFilter').innerHTML='<option value="">모든 출처</option>'+sources.map(s=>`<option>${esc(s)}</option>`).join('');$('#sourceFilter').value=sources.includes(selected)?selected:'';updateRegions();}
 const selectedValues=id=>[...document.querySelectorAll('#'+id+' input[type="checkbox"]:checked')].map(input=>input.value);
 function setFacetValues(id,values=[]){document.querySelectorAll('#'+id+' input[type="checkbox"]').forEach(input=>{input.checked=values.includes(input.value);});}
 function toggleFacetValue(id,value){const values=selectedValues(id);setFacetValues(id,values.includes(value)?values.filter(v=>v!==value):[...values,value]);}
 function updateFacets(){for(const id of ['fieldFilter','region','license']){const count=selectedValues(id).length;$('#'+id+' .facet-status').textContent=count?count+'개 선택':'전체';$('#'+id+' .facet-clear').disabled=!count;}}
-function updateRegions(){const chosen=selectedValues('region'),regions=[...new Set(jobs.flatMap(j=>j.regions).filter(r=>r!=='전국'))].sort((a,b)=>a.localeCompare(b,'ko'));$('#region .facet-options').innerHTML=regions.map(r=>`<label class="facet-option"><input type="checkbox" value="${esc(r)}" ${chosen.includes(r)?'checked':''}><span>${esc(r)}</span></label>`).join('');}
+function updateRegions(){const chosen=selectedValues('region'),regions=[...new Set([...jobs.flatMap(j=>j.regions), '경기남부','경기북부'].filter(r=>r!=='전국'))].sort((a,b)=>a.localeCompare(b,'ko'));$('#region .facet-options').innerHTML=regions.map(r=>`<label class="facet-option"><input type="checkbox" value="${esc(r)}" ${chosen.includes(r)?'checked':''}><span>${esc(r)}</span></label>`).join('');}
 const asSelection=value=>Array.isArray(value)?value:value?[value]:[];
 function filtered(overrides={}){
   const selectedView=overrides.view??view, fields=asSelection(overrides.field??selectedValues('fieldFilter')), source=overrides.source??$('#sourceFilter').value;
