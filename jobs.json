@@ -881,12 +881,12 @@
       ],
       "regions": [
         "서울",
-        "경기",
         "대전",
         "울산",
         "경남",
         "부산",
-        "대구"
+        "대구",
+        "경기남부"
       ],
       "location": "전국 다지역(제목 서울·평택·대전·울산·진해·부산 등, 근무지란 대구 동구)",
       "education": "고졸 이상",
@@ -1210,7 +1210,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 의정부시",
       "education": "미공개",
@@ -1262,7 +1262,7 @@
         "ndt"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구",
       "education": "학력무관",
@@ -1565,7 +1565,7 @@
         "nuclear_safety"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 중원구",
       "education": "상세 이공계 전문학사 이상 · 요약 학력무관",
@@ -1756,7 +1756,7 @@
         "ic"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "대졸 이상",
@@ -1799,7 +1799,7 @@
       "category": "private",
       "organisationType": "민간기업",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 상록구",
       "education": "고졸 이상",
@@ -1847,7 +1847,7 @@
       "category": "private",
       "organisationType": "민간기업",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 단원구 또는 평택시 포승읍",
       "education": "학력무관",
@@ -2047,7 +2047,7 @@
       "category": "private",
       "organisationType": "민간 의료기관",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 군포시",
       "education": "미공개",
@@ -2103,7 +2103,7 @@
       "category": "public",
       "organisationType": "공공기관",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "학력무관",
@@ -2154,7 +2154,7 @@
       "category": "public",
       "organisationType": "공공기관",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "전문대졸 이상(고용주 요약)",
@@ -2297,7 +2297,7 @@
       "title": "효산의료재단 지샘병원 심장초음실 소노그래퍼 정규직 직원 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 군포시",
       "education": "4년제 대졸 이상(후속 원문 표기)",
@@ -4249,7 +4249,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 수원종합건진센터",
       "experience": "경력무관",
@@ -4647,7 +4647,7 @@
         "sonographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 수지구",
       "experience": "1년 이상",
@@ -4690,7 +4690,7 @@
         "sonographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "experience": "경력무관",
@@ -4862,7 +4862,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시",
       "start": "2026-12-02T17:00:00+09:00",
@@ -4911,8 +4911,8 @@
       ],
       "regions": [
         "대전",
-        "경기",
-        "서울"
+        "서울",
+        "경기남부"
       ],
       "location": "대전·서울·안양 현장(본문)",
       "start": "2026-12-02T09:00:00+09:00",
@@ -5321,7 +5321,7 @@
       "category": "public",
       "organisationType": "국방기관",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 국군포천병원",
       "employment": "한시임기제군무원 · 대체인력",
@@ -6362,7 +6362,7 @@
         "safety"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 만세구 향남읍",
       "experience": "3년 이상",
@@ -6522,7 +6522,7 @@
         "medical_imaging"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 단원구 선부동",
       "experience": "경력 3년 이상",
@@ -8028,7 +8028,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 처인구",
       "duties": "방사선사 · 정규직",
@@ -8119,7 +8119,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 양주시",
       "duties": "정형외과 방사선사 · 주 5일",
@@ -8496,8 +8496,8 @@
       "title": "어플리케이터 (방사선사)",
       "category": "private",
       "regions": [
-        "경기",
-        "부산"
+        "부산",
+        "경기남부"
       ],
       "location": "경기 성남시 중원구 · 부산 연제구",
       "education": "대졸(4년) 이상",
@@ -8642,7 +8642,7 @@
       "category": "private",
       "organisationType": "사립대학교",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 장안구",
       "education": "초빙분야 전문학사 이상",
@@ -9843,7 +9843,7 @@
       "category": "private",
       "organisationType": "민간기업",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구",
       "education": "학사·석사·박사",
@@ -10360,7 +10360,7 @@
       "title": "방사선안전관리 · RI 필수 1명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안성시 원곡면",
       "education": "전문대 이상 · 졸업예정 가능",
@@ -10410,8 +10410,8 @@
       "category": "private",
       "regions": [
         "대전",
-        "경기",
-        "전국"
+        "전국",
+        "경기(세부지역 미확인)"
       ],
       "location": "전국 지점 · 세부 지역은 상세 참조",
       "education": "고졸 이상",
@@ -10748,8 +10748,8 @@
       "title": "원전검사원 · 성능검증·품질검증(CGID)",
       "category": "private",
       "regions": [
-        "경기",
-        "대구"
+        "대구",
+        "경기남부"
       ],
       "location": "경기 이천·의왕, 대구 기재",
       "education": "학사 이상",
@@ -11069,7 +11069,7 @@
       "title": "방사선안전관리자 · SRI 2명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 하남시 미사강변중앙로 25",
       "education": "학력무관",
@@ -11116,7 +11116,7 @@
       "title": "방사선안전관리자 · SRI 1명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구 · HDX 평촌지점",
       "education": "학력무관",
@@ -11163,7 +11163,7 @@
       "title": "방사선 안전관리 · SRI 필수",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안성시",
       "education": "전문대 이상 · 졸업예정 가능",
@@ -11309,7 +11309,7 @@
       "title": "비파괴검사 · 안산·평택 통합 안내",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 단원구 / 평택시 포승읍",
       "education": "학력무관",
@@ -11419,7 +11419,7 @@
       "title": "방사선안전관리(RI)·인허가",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 광명시 소하동 광명테크노파크",
       "education": "학사 이상 · 졸업예정 가능",
@@ -11860,7 +11860,7 @@
       "title": "원자력 품질보증(QAP·감사)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 시흥시 매화산단로 105",
       "education": "대졸(2,3년) 이상",
@@ -11902,7 +11902,7 @@
       "title": "원자력 성능검증·CGID",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 동탄구",
       "education": "대졸(2,3년) 이상",
@@ -11990,7 +11990,7 @@
       "title": "원자력 기기검증(EQ) 시험원 · 신입",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 동탄 사무소",
       "education": "대졸(4년) 이상",
@@ -12169,7 +12169,7 @@
       "title": "원자력센터 내진검증 해석원",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 처인구 백령로20번길 28",
       "education": "대졸(4년) 이상 (예정자가능)",
@@ -12517,8 +12517,8 @@
       "title": "원자력 제염해체·방폐물 분야 포함 통합채용",
       "category": "private",
       "regions": [
-        "경기",
-        "대전"
+        "대전",
+        "경기남부"
       ],
       "location": "경기 성남시 또는 대전 · 원자력 모집분야",
       "education": "학력무관",
@@ -12573,7 +12573,7 @@
       "title": "원자력 품질관리 · 대리·과장",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구",
       "education": "학사",
@@ -12752,8 +12752,8 @@
       "title": "신한울 3·4호기 소방설계 · 4명",
       "category": "private",
       "regions": [
-        "경기",
-        "경북"
+        "경북",
+        "경기북부"
       ],
       "location": "경기 남양주시 기재 · 신한울 현장 배치 확인",
       "education": "전문대·학사",
@@ -12798,7 +12798,7 @@
       "title": "시험용 전기·통신 신호선 시공 · 2명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 동탄구",
       "education": "고졸·전문대·학사",
@@ -12840,7 +12840,7 @@
       "title": "원전 안전등급 SW V&V · 2명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구",
       "education": "전문대·학사·석사",
@@ -12923,7 +12923,7 @@
       "title": "원전 성능검증 영업·입찰 · 1명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 이천시",
       "education": "학사·석사",
@@ -13377,7 +13377,7 @@
       "title": "부천 방사선안전관리자 · RI",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 부천시 오정구 역곡로324번길 34 · 3층",
       "education": "학력무관 (예정자가능)",
@@ -13429,7 +13429,7 @@
       "title": "부천 방사선안전관리자 · RI",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 부천시 역곡로324번길 34 · 2층",
       "education": "학력무관",
@@ -13524,7 +13524,7 @@
       "title": "방사선안전관리자",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안성시 서운면 안성맞춤대로 91",
       "education": "학력무관",
@@ -13621,7 +13621,7 @@
       "title": "방사선안전관리 업무대행 · 2명",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 만안구 덕천로 45",
       "education": "대졸(2,3년) 이상",
@@ -14258,7 +14258,7 @@
       "category": "private",
       "organisationType": "사립대학교",
       "regions": [
-        "경기"
+        "경기(세부지역 미확인)"
       ],
       "location": "경기",
       "education": "관련 박사",
@@ -14452,7 +14452,7 @@
       "category": "public",
       "organisationType": "공공병원",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "학력무관",
@@ -14512,7 +14512,7 @@
       "category": "public",
       "organisationType": "공공병원",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "학력무관",
@@ -14564,7 +14564,7 @@
       "category": "public",
       "organisationType": "공공병원",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "학력무관",
@@ -14853,7 +14853,7 @@
       "category": "private",
       "organisationType": "민간 의료기관",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 동두천시 동광로 53",
       "education": "전문대 이상",
@@ -15117,7 +15117,7 @@
       "category": "private",
       "organisationType": "사기업",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 영통구 디지털엠파이어 D동",
       "education": "전문대 이상",
@@ -15257,7 +15257,7 @@
       "category": "private",
       "organisationType": "사기업",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 만안구 덕천로152번길 25",
       "education": "학사 이상 · 졸업예정 가능",
@@ -15617,7 +15617,7 @@
       "title": "[양평역 양평세브란스내과] 방사선/초음파사 선생님을 모십니다",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 양평군 양평읍",
       "education": "고졸 이상",
@@ -15904,7 +15904,7 @@
       "title": "효산의료재단 지샘병원 심장초음실 소노그래퍼 정규직 직원 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 군포시",
       "education": "대졸(2,3년) 이상",
@@ -16001,7 +16001,7 @@
       "title": "[일산복음병원] 건강검진센터 소노그래퍼 단기 근무(1일) 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 고양시 일산동구",
       "education": "대졸(2,3년) 이상 (예정자가능)",
@@ -16042,7 +16042,7 @@
       "title": "[판교메디피움] 초음파팀 정규/계약직 소노그래퍼 구인(경력)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "학력무관",
@@ -16252,7 +16252,7 @@
       "title": "종합병원 영상의학팀 소노그래퍼 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 고양시 덕양구",
       "education": "학력무관",
@@ -16613,7 +16613,7 @@
       "title": "방사선사 샘 구인입니다(MRI CT SONO MAMMO X-RAY 기관)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 중원구",
       "education": "대졸(2,3년) 이상",
@@ -17154,7 +17154,7 @@
       "title": "평택성모병원 영상의학팀 방사선사 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 평택시",
       "education": "대졸(2,3년) 이상",
@@ -17486,7 +17486,7 @@
       "title": "[분당제생병원] 영상의학과 방사선사 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "학력무관",
@@ -17814,7 +17814,7 @@
       "title": "[광교] 늘봄요양병원에서 방사선사 선생님을 구인합니다.",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 수지구",
       "education": "대졸(2,3년) 이상",
@@ -18064,7 +18064,7 @@
       "title": "어플리케이터 (방사선사)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시",
       "education": "대졸(4년) 이상",
@@ -18488,7 +18488,7 @@
       "title": "주5일 ) 방사선사 선생님 모집 합니다",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시",
       "education": "대졸(2,3년) 이상",
@@ -19074,7 +19074,7 @@
       "title": "평택성모병원 영상의학팀 초음파 어시스트 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 평택시",
       "education": "학력무관",
@@ -19166,7 +19166,7 @@
       "title": "한양대학교 ERICA 방사선안전관리 계약직원 채용공고",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 상록구",
       "education": "대졸(4년) 이상 (예정자가능)",
@@ -19212,7 +19212,7 @@
       "title": "인천 방사선안전관리자(RI) 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 부천시 원미구",
       "education": "학력무관",
@@ -19615,7 +19615,7 @@
       "title": "방사선취급감독자(SRI) 구인",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "학력무관",
@@ -19763,7 +19763,7 @@
       "title": "내진해석 엔지니어",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 동탄구",
       "education": "대졸(4년) 이상",
@@ -19846,7 +19846,7 @@
       "title": "가속기 마그네트 물리설계 직원 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 시흥시",
       "education": "대졸(4년) 이상 (예정자가능)",
@@ -19892,7 +19892,7 @@
       "category": "private",
       "regions": [
         "서울",
-        "경기"
+        "경기남부"
       ],
       "location": "서울 관악구 서울대 · 경기 광명 이전 예정(두 근무지 이동 가능)",
       "education": "고졸 이상",
@@ -19937,7 +19937,7 @@
       "title": "소재·화학·단열소재 연구개발 전문인력 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 과천시",
       "education": "석사졸업 이상",
@@ -19978,7 +19978,7 @@
       "title": "원전 SW V&V(정적/동적 시험) 엔지니어 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구",
       "education": "대졸(2,3년) 이상",
@@ -20105,7 +20105,7 @@
       "title": "원자력 분야 소프트웨어 검증 경력자 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "대졸(4년) 이상 (예정자가능)",
@@ -20151,7 +20151,7 @@
       "title": "유림기술㈜ 2026년 하반기 전기설계 신입·경력 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 동안구",
       "education": "대졸(2,3년) 이상",
@@ -20238,7 +20238,7 @@
       "title": "시스템 HW설계 (경력)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시",
       "education": "학사 이상",
@@ -20284,7 +20284,7 @@
       "title": "의료용 선형가속기(LINAC) 치료기 시스템 개발",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "관련 석사 이상",
@@ -20329,7 +20329,7 @@
       "title": "치료제어시스템(TCS) 소프트웨어 개발",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "학사 이상",
@@ -20376,7 +20376,7 @@
       "title": "LINAC RF 엔지니어",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "전자·물리 등 관련 학사 이상",
@@ -20423,7 +20423,7 @@
       "title": "가속관·진공 공정 개발",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "관련 전공 또는 동등 경력",
@@ -20468,7 +20468,7 @@
       "title": "X-ray Tube 개발 신입",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "관련 석사 이상",
@@ -20509,7 +20509,7 @@
       "title": "X-ray 발생장치 시스템 통합·시험",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "학사 이상",
@@ -20555,7 +20555,7 @@
       "title": "X-ray 장비 기구설계",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "관련 전공(학위 수준 미공개)",
@@ -20593,7 +20593,7 @@
     {
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 수정구",
       "education": "학사 이상",
@@ -20635,7 +20635,7 @@
     {
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 삼성1로4길 29",
       "education": "관련 학사 이상",
@@ -20971,7 +20971,7 @@
       "title": "평택 더네이처 산부인과 의원에서 초음파 선생님(소노그래퍼)을 모집합니다.",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 평택시",
       "education": "학력무관",
@@ -21012,7 +21012,7 @@
       "title": "[코스닥 상장기업] 시스템검증(V&V)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "대졸(4년) 이상",
@@ -21107,7 +21107,7 @@
       "title": "과천 안양 인덕원  서울 통증의학과 방사선사선생님 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 과천시",
       "education": "학력무관",
@@ -21231,7 +21231,7 @@
       "title": "방사선사 · 주4일/주5일 근무조건별 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 처인구",
       "education": "학력무관 (예정자가능)",
@@ -21484,7 +21484,7 @@
       "title": "[상장 X-ray 의료기] ] 기계",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 광명시 본사(본문)",
       "education": "대졸(4년) 이상",
@@ -21527,7 +21527,7 @@
       "title": "[평택고덕/주5일] 방사선사 구인(신입환영)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 평택시",
       "education": "대졸(2,3년) 이상",
@@ -21609,7 +21609,7 @@
       "title": "[상장 X-ray 의료기]  펌웨어",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 광명시 본사(본문)",
       "education": "대졸(2,3년) 이상",
@@ -22564,7 +22564,7 @@
       "title": "(의)윤영의료재단 초음파사 경력 채용 공고입니다",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 의정부시",
       "education": "대졸(2,3년) 이상",
@@ -22687,7 +22687,7 @@
       "title": "방사선사 모집합니다. (주6일제 주40시간근로)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 평택시",
       "education": "학력무관 (예정자가능)",
@@ -22894,7 +22894,7 @@
       "title": "초음파 의료기기 국내외 임상시험 운영 지원 담당자 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구",
       "education": "대졸(2,3년) 이상",
@@ -22992,7 +22992,7 @@
       "title": "포인트병원 방사선사 추가 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 고양시 일산서구",
       "education": "대졸(4년) 이상",
@@ -23074,7 +23074,7 @@
       "title": "[방사선사] 예손병원 영상의학팀 직원모집 (충원)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 부천시 원미구",
       "education": "대졸(2,3년) 이상",
@@ -23839,7 +23839,7 @@
       "title": "방사선사 정규직 채용(경력무관)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 수지구",
       "education": "학력무관",
@@ -24167,7 +24167,7 @@
       "title": "[수원웰니스내과의원/검진센터] 방사선사 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "학력무관",
@@ -24208,7 +24208,7 @@
       "title": "아주대삼거리 내과 방사선사 정규직 모집(경력무관)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 영통구",
       "education": "대졸(2,3년) 이상 (예정자가능)",
@@ -24331,7 +24331,7 @@
       "title": "방사선사 정규직 모집 (경력무관)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 파주시",
       "education": "대졸(2,3년) 이상 (예정자가능)",
@@ -24372,7 +24372,7 @@
       "title": "산본제일병원 방사선사 채용공고",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 군포시",
       "education": "학력무관",
@@ -24495,7 +24495,7 @@
       "title": "[박애병원] 영상의학팀 방사선사 정규직 채용 공고",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 평택시",
       "education": "대졸(2,3년) 이상",
@@ -24577,7 +24577,7 @@
       "title": "유방촬영술 방사선사 채용 공고",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 구리시",
       "education": "대졸(2,3년) 이상",
@@ -24864,7 +24864,7 @@
       "title": "[종합병원] 성남정병원 방사선사 모집합니다.",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 수정구",
       "education": "대졸(2,3년) 이상",
@@ -24987,7 +24987,7 @@
       "title": "안산 사랑의병원 영상의학과 방사선사 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 상록구",
       "education": "대졸(2,3년) 이상",
@@ -25028,7 +25028,7 @@
       "title": "[화홍병원] 영상의학팀 방사선사 채용 공고",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "대졸(2,3년) 이상 (예정자가능)",
@@ -25233,7 +25233,7 @@
       "title": "[시화병원] 방사선사 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 시흥시",
       "education": "학력무관",
@@ -25274,7 +25274,7 @@
       "title": "(의)대아의료재단 영상의학팀 방사선사 모집(3교대 근무)",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 단원구",
       "education": "학력무관",
@@ -25816,7 +25816,7 @@
       "title": "핵의학과 간호사 - 2026년 신규직원(임시직) 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 구리시",
       "education": "대졸(2,3년) 이상",
@@ -25901,7 +25901,7 @@
       "title": "X-ray Specialist 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시",
       "education": "석사졸업 이상",
@@ -25950,7 +25950,7 @@
       "title": "시스템사업본부 FW/MICOM 개발 경력 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안양시 만안구",
       "education": "대졸(2,3년) 이상",
@@ -26035,7 +26035,7 @@
       "title": "품질보증부 가속기 마그네트 품질 검사원 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 시흥시",
       "education": "대졸(2,3년) 이상",
@@ -26253,7 +26253,7 @@
       "title": "CGID 시험 보조원",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 동탄구",
       "education": "대졸(2,3년) 이상",
@@ -26556,7 +26556,7 @@
       "title": "(주)에이치시티 [2026년 원전검증분야] 경력직 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 이천시",
       "education": "대졸(4년) 이상",
@@ -27126,7 +27126,7 @@
       "title": "선도전기(주) 전기설계(PLANT, 원자력) 경력 및 신입사원 채용",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 단원구",
       "education": "대졸(4년) 이상",
@@ -27492,7 +27492,7 @@
       "title": "[X-ray 반도체 검사기] 기구설계/PM/SW 경력사원 모집",
       "category": "private",
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시",
       "education": "대졸(2,3년) 이상",
@@ -27867,7 +27867,7 @@
         "other"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 화성시 동탄구 삼성1로1길 14 (석우동) (주)레이언스",
       "education": "대졸이상",
@@ -27954,7 +27954,7 @@
         "ndt"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 성남시 분당구 분당로 336 (분당동) 00발전본부",
       "education": "고졸이상",
@@ -28081,7 +28081,7 @@
         "ndt"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "education": "학력무관",
@@ -28122,7 +28122,7 @@
         "ndt"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 안산시 상록구",
       "education": "학력무관",
@@ -28204,11 +28204,11 @@
         "ndt"
       ],
       "regions": [
-        "경기",
         "서울",
         "충남",
         "충북",
-        "전국"
+        "전국",
+        "경기(세부지역 미확인)"
       ],
       "location": "수도권·충청 등 현장 출장 또는 지정 상주 현장 · 면접 서울 광진구",
       "education": "고졸 이상",
@@ -28414,7 +28414,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기북부"
       ],
       "location": "경기 고양시 일산동구",
       "education": "대졸(2,3년)",
@@ -28496,7 +28496,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구 호매실로90번길 98 (호매실동) 화홍병원",
       "education": "초대졸이상",
@@ -28578,7 +28578,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 용인시 기흥구 중부대로 411 (신갈동, 강남병원)",
       "education": "초대졸이상",
@@ -28921,7 +28921,7 @@
         "safety"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 여주시",
       "education": "미공개",
@@ -29104,7 +29104,7 @@
         "sonographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 수원시 권선구",
       "posted": null,
@@ -29248,7 +29248,7 @@
         "radiographer"
       ],
       "regions": [
-        "경기"
+        "경기남부"
       ],
       "location": "경기 김포시 감암로 11",
       "posted": null,
