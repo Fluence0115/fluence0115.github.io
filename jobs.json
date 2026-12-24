@@ -1,9 +1,561 @@
 {
   "version": 10,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-24",
   "scope": "전국 방사선·원자력·가속기·의료영상 관련 채용. 의원·지역병원·단기·계약·임상지원 포함. 탭 건수는 확인해 수록한 공고이며 플랫폼 전체 검색 결과와 다릅니다.",
   "updateMode": "scheduled-research-github-pages",
   "jobs": [
+    {
+      "vacancyKey": "sr-55895228",
+      "id": "sr-55895228",
+      "company": "에스제이",
+      "title": "방사선취급감독자(SRI) 채용",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "safety"
+      ],
+      "topics": [
+        "safety"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 안성시 능길 29",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직(수습 3개월)",
+      "salary": "면접 후 결정",
+      "licenses": [
+        {
+          "name": "SRI",
+          "level": "필수(공고 제목의 모집 자격)"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-21T14:00:00+09:00",
+      "end": "2027-01-20T23:59:00+09:00",
+      "detail": [],
+      "notes": "공고 제목 및 공개 요약 확인. 주 5일 09:00~18:00. 상세 면허 조건 원문 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "방사선취급감독자 업무",
+      "qualifications": "SRI 모집 직무; 세부 자격 미노출",
+      "links": [
+        {
+          "label": "사람인 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55895228"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "sr-55868987",
+      "id": "sr-55868987",
+      "company": "세안에너텍",
+      "title": "원자력 및 방사선 분야 인력 모집(신입·경력)",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "nuclear_safety"
+      ],
+      "topics": [
+        "nuclear_safety"
+      ],
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 금천구",
+      "grade": "미공개",
+      "education": "초대졸 이상, 원자력·방사선 관련 전공",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-17T15:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "detail": [],
+      "notes": "세부 직무와 면허 조건 미확인. 주 5일 09:00~18:00.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "원자력·방사선 분야 기술 인력(방사선사업본부)",
+      "qualifications": "관련학과, 원전 출입 및 방사선작업종사자 등록 가능자",
+      "links": [
+        {
+          "label": "사람인 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55868987"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "jk-50564258",
+      "id": "jk-50564258",
+      "company": "코네스코퍼레이션",
+      "title": "원자력 차폐해석 엔지니어 신입·경력",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "nuclear_safety"
+      ],
+      "topics": [
+        "nuclear_safety"
+      ],
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 서초구",
+      "grade": "미공개",
+      "education": "미공개",
+      "experience": "신입·경력",
+      "employment": "정규직(수습 3개월)",
+      "salary": "미공개",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-21",
+      "end": "2027-01-29",
+      "detail": [],
+      "notes": "채용 시 조기 마감 가능. 상세 학력·급여·면허조건은 원문 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "원자력 차폐·안전성 전산해석",
+      "qualifications": "관련 전공 및 석사학위, 유관 경험 우대. 필수 학력 미확인.",
+      "links": [
+        {
+          "label": "잡코리아 고용주 공고",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564258"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "smc-2026hac10037",
+      "id": "smc-2026hac10037",
+      "company": "삼성서울병원",
+      "title": "심장전기생리학검사파트 계약직 방사선사",
+      "category": "private",
+      "organisationType": "병원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 강남구",
+      "grade": "미공개",
+      "education": "미공개",
+      "experience": "경력무관",
+      "employment": "계약직 1년",
+      "salary": "세전 월 410만원 수준(연 약 4,900만원)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-23T09:00:00+09:00",
+      "end": "2026-12-30T09:00:00+09:00",
+      "detail": [],
+      "notes": "2027년 1월 11일 입사 예정. 주 40시간.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "심장부정맥 검사·시술 지원, 당직 업무",
+      "qualifications": "방사선사 면허, 해당자 보수교육 이수; 2027년 졸업예정자 제외. 심장 관련 자격·경력 우대.",
+      "links": [
+        {
+          "label": "병원 공식 공고",
+          "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "sr-55880484",
+      "id": "sr-55880484",
+      "company": "영문의료재단(더 편한 검진센터)",
+      "title": "초음파사(소노그래퍼)",
+      "category": "private",
+      "organisationType": "병원",
+      "fields": [
+        "sonographer"
+      ],
+      "topics": [
+        "sonographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 용인시 처인구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "계약직 1년(정규직 전환 가능)",
+      "salary": "면접 후 결정",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "우대"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-18T16:00:00+09:00",
+      "end": "2027-01-17T23:59:00+09:00",
+      "detail": [],
+      "notes": "주 6일 07:30~15:30, 스캔테스트 포함.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "검진센터 초음파 검사",
+      "qualifications": "방사선사 등 우대, 세부 요건 원문 확인",
+      "links": [
+        {
+          "label": "사람인 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55880484"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "sr-55884870",
+      "id": "sr-55884870",
+      "company": "천주성삼병원",
+      "title": "영상의학실 계약직 방사선사",
+      "category": "private",
+      "organisationType": "병원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "대구"
+      ],
+      "location": "대구 수성구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "계약직 1년(정규직 전환 가능)",
+      "salary": "면접 후 결정",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-19T09:00:00+09:00",
+      "end": "2027-01-18T23:59:00+09:00",
+      "detail": [],
+      "notes": "월~토 하루 4시간 근무.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "영상의학실 방사선사",
+      "qualifications": "방사선사 면허",
+      "links": [
+        {
+          "label": "사람인 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55884870"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "dongkang-608",
+      "id": "dongkang-608",
+      "company": "동강병원",
+      "title": "방사선검사팀 방사선사",
+      "category": "private",
+      "organisationType": "병원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "울산"
+      ],
+      "location": "울산 중구",
+      "grade": "미공개",
+      "education": "미공개",
+      "experience": "미공개",
+      "employment": "육아휴직 대체(채용 시~2028년 2월 29일)",
+      "salary": "미공개",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-16T08:30:00+09:00",
+      "end": "2026-12-27T17:00:00+09:00",
+      "detail": [],
+      "notes": "세부 조건은 공고 원문에서 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": 1,
+      "duties": "방사선검사팀 업무",
+      "qualifications": "방사선사 면허 필수, 영상의학과 경력 우대",
+      "links": [
+        {
+          "label": "병원 공식 공고",
+          "url": "https://www.dkmc.or.kr/hosguide/hosguide04_01.php?exec=view&ridx=608"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "nhimc-308100",
+      "id": "nhimc-308100",
+      "company": "국민건강보험공단 일산병원",
+      "title": "2027년 상반기 보건직 방사선사(상근)",
+      "category": "public",
+      "organisationType": "공공 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기북부"
+      ],
+      "location": "경기 고양시 일산동구",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "500병상 이상 종합병원급 의료기관 6개월 이상",
+      "employment": "정규직",
+      "salary": "미공개",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-12-21",
+      "start": "2026-12-21",
+      "end": "2027-01-04",
+      "detail": [],
+      "notes": "세부 조건은 공고 원문에서 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": 1,
+      "duties": "보건직 방사선사(상근)",
+      "qualifications": "방사선사 면허 및 지정 경력 충족",
+      "links": [
+        {
+          "label": "JOB-ALIO 공식 상세",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308100"
+        },
+        {
+          "label": "기관 채용 홈페이지",
+          "url": "https://nhimc.recruiter.co.kr/appsite/company/index"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "sr-55846643",
+      "id": "sr-55846643",
+      "company": "프로메카",
+      "title": "건설기계검사·비파괴검사 인력 채용",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "ndt"
+      ],
+      "topics": [
+        "ndt"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 수원시 권선구",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "정규직·계약직",
+      "salary": "면접 후 결정",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-15T15:00:00+09:00",
+      "end": "2027-01-14T23:59:00+09:00",
+      "detail": [],
+      "notes": "세부 조건은 공고 원문에서 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "건설기계 검사 및 비파괴검사",
+      "qualifications": "UT·MT 및 관련 기술자격 우대",
+      "links": [
+        {
+          "label": "사람인 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55846643"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "sr-55854272",
+      "id": "sr-55854272",
+      "company": "지.티.에스(GTS)",
+      "title": "비파괴검사 신입·경력(안산)",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "ndt"
+      ],
+      "topics": [
+        "ndt"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 안산시 단원구",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정",
+      "licenses": [
+        {
+          "name": "RI",
+          "level": "우대"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-16T10:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "detail": [],
+      "notes": "고용주 상세 본문 확인. 최종 접수 여부 원문 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "RT·UT·MT·PT 등 검사, 장비 점검과 기록",
+      "qualifications": "비파괴검사 자격 및 RI·PAUT 자격 우대",
+      "links": [
+        {
+          "label": "사람인 고용주 상세",
+          "url": "https://www.saramin.co.kr/api/jobs/job/content?rec_idx=55854272"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "sr-55701511",
+      "id": "sr-55701511",
+      "company": "하이스틸",
+      "title": "품질검사원 및 비파괴검사원(RT·UT)",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "ndt"
+      ],
+      "topics": [
+        "ndt"
+      ],
+      "regions": [
+        "충남"
+      ],
+      "location": "충남 당진시",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력",
+      "employment": "미공개",
+      "salary": "미공개",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-11-30T09:00:00+09:00",
+      "end": "2026-12-30T23:59:00+09:00",
+      "detail": [],
+      "notes": "세부 조건은 공고 원문에서 확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "품질 검사 및 방사선·초음파 비파괴 검사",
+      "qualifications": "관련 전공, RT·UT 기능사 등 우대",
+      "links": [
+        {
+          "label": "사람인 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55701511"
+        }
+      ]
+    },
+    {
+      "vacancyKey": "amc-medicaljob-594075",
+      "id": "amc-medicaljob-594075",
+      "company": "서울아산병원",
+      "title": "영상의학팀 방사선사(건강증진센터)",
+      "category": "private",
+      "organisationType": "병원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 송파구",
+      "grade": "미공개",
+      "education": "미공개",
+      "experience": "경력무관",
+      "employment": "기간직",
+      "salary": "미공개",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-22T10:00:00+09:00",
+      "end": "2026-12-30T23:00:00+09:00",
+      "detail": [],
+      "notes": "공식 목록 및 메디컬잡 모집표 대조. 하루 5시간 및 월 2회 주말근무. 공식 개별 상세 미확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2026-12-24",
+      "status": "open",
+      "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
+      "openings": null,
+      "duties": "건강증진센터 영상의학검사",
+      "qualifications": "방사선사 면허 필수, 관련 경력 우대",
+      "links": [
+        {
+          "label": "메디컬잡 상세",
+          "url": "https://www.medicaljob.co.kr/job/view.asp?jobid=etc&jsn=594075&p=1"
+        },
+        {
+          "label": "병원 공식 채용 목록",
+          "url": "https://recruit.amc.seoul.kr/recruit/main.do"
+        }
+      ]
+    },
     {
       "vacancyKey": "amc-5601",
       "category": "private",
@@ -28,7 +580,7 @@
       "notes": "미공개 조건은 원문 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 기관·고용주 상세 또는 채용 플랫폼 모집요강 확인",
       "openings": null,
       "id": "amc-5601",
@@ -75,7 +627,7 @@
       "notes": "미공개 조건은 원문 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 기관·고용주 상세 또는 채용 플랫폼 모집요강 확인",
       "openings": null,
       "id": "amc-5600",
@@ -122,7 +674,7 @@
       "notes": "미공개 조건은 원문 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 기관·고용주 상세 또는 채용 플랫폼 모집요강 확인",
       "openings": null,
       "id": "smc-2026hac10035",
@@ -169,7 +721,7 @@
       "notes": "미공개 조건은 원문 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 기관·고용주 상세 또는 채용 플랫폼 모집요강 확인",
       "openings": null,
       "id": "smc-2026hac10036",
@@ -210,9 +762,9 @@
       "detail": [],
       "notes": "고용주 잡코리아 공고의 요약 및 접수일 확인, 포지션 본문 미노출.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "status": "open",
-      "verification": "공개 기관·고용주 상세 또는 채용 플랫폼 모집요강 확인",
+      "verification": "잡코리아 공개 요약 및 2/1 마감 재확인; 면허 세부 미확인",
       "openings": 1,
       "id": "jk-50548267",
       "company": "에스앤유건전비뇨의학과의원",
@@ -339,9 +891,9 @@
       "detail": [],
       "notes": "동일 모집표 내 전임·강의중점 직무 분리. 모집표 0명으로 확정 인원 미공개.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-16",
+      "checked": "2026-12-24",
       "status": "open",
-      "verification": "공식 기관 공고 또는 고용주 등록 상세 확인. 동강대는 JOBS 게재 모집표 전문 확인.",
+      "verification": "JOBS 모집표 접수 12/29 15시 재확인",
       "openings": null,
       "id": "dkc-2009512-rad-teach",
       "company": "동강대학교",
@@ -394,9 +946,9 @@
       "detail": [],
       "notes": "동일 모집표 내 전임·강의중점 직무 분리. 모집표 0명으로 확정 인원 미공개.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-16",
+      "checked": "2026-12-24",
       "status": "open",
-      "verification": "공식 기관 공고 또는 고용주 등록 상세 확인. 동강대는 JOBS 게재 모집표 전문 확인.",
+      "verification": "JOBS 모집표 접수 12/29 15시 재확인",
       "openings": null,
       "id": "dkc-2009512-rad-full",
       "company": "동강대학교",
@@ -577,7 +1129,7 @@
       "notes": "확인되지 않은 세부 조건은 원문 확인 필요.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "verification": "공식 기관 공고 또는 고용주 등록 상세 확인. 동강대는 JOBS 게재 모집표 전문 확인.",
       "openings": null,
       "id": "sr-55324307",
@@ -669,9 +1221,9 @@
       "detail": [],
       "notes": "확인되지 않은 세부 조건은 원문 확인 필요.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-16",
+      "checked": "2026-12-24",
       "status": "open",
-      "verification": "공식 기관 공고 또는 고용주 등록 상세 확인. 동강대는 JOBS 게재 모집표 전문 확인.",
+      "verification": "사람인 상세 진주 근무·1/1 마감 재확인",
       "openings": null,
       "id": "sr-55732295",
       "company": "세명검사기술(주)",
@@ -821,7 +1373,7 @@
       "notes": "접수 상태와 미확인 세부 조건은 원문 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-15",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 기관·고용주 등록 상세에서 확인된 조건만 반영. 일부 상세 요건 미확인.",
       "openings": null,
       "links": [
@@ -1092,7 +1644,7 @@
       "notes": "접수 상태와 미확인 세부 조건은 원문 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-15",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 기관·고용주 등록 상세에서 확인된 조건만 반영. 일부 상세 요건 미확인.",
       "openings": 2,
       "links": [
@@ -1379,9 +1931,9 @@
       "detail": [],
       "notes": "온라인 지원 마감 17시, 우편서류 도착 18시. 플랫폼 상단의 18시 대신 공고문 본문 기준.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-14",
+      "checked": "2026-12-24",
       "status": "open",
-      "verification": "공개 기관 공고 또는 고용주 등록 상세에서 확인된 조건만 수록.",
+      "verification": "진학프로 모집표 12/24 17시 마감 및 정년트랙 1명 재확인",
       "openings": 1,
       "id": "ghu-2005746-radiology",
       "company": "광주보건대학교",
@@ -1582,7 +2134,7 @@
       "notes": "공개 공고 기준, 접수 상태는 원문에서 최종 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "closed",
       "verification": "고용주 등록 사람인 상세 확인",
       "openings": null,
       "links": [
@@ -1624,7 +2176,7 @@
       "notes": "공개 공고 기준, 접수 상태는 원문에서 최종 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "closed",
       "verification": "기관 공식 공고 및 사람인 대조",
       "openings": null,
       "links": [
@@ -1670,7 +2222,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1717,7 +2269,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1764,7 +2316,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1811,7 +2363,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1858,7 +2410,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1905,7 +2457,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1952,7 +2504,7 @@
       "notes": "같은 기관 통합 공고에서 공식 모집표의 업무별로 분리. 구체적인 모집인원은 공개되지 않음.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "verification": "JOBS 게시 공고 마감 12/17 17:00 재확인, 기존 분야별 모집표 정보 유지",
       "openings": null,
       "openingsNote": "공식 이미지의 분야별 0명 표기는 확정 인원 미공개.",
@@ -1999,7 +2551,7 @@
       "notes": "",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "verification": "공식 채용 목록의 접수 상태 재확인, 상세 모집표 조건은 기존 확인 기록 유지.",
       "openings": 1,
       "openingsNote": "공식 모집표 1명.",
@@ -2040,7 +2592,7 @@
       "notes": "공식 게시판 489번. 세부 공고문은 목록에서 확인 필요.",
       "relationType": "방사광 학술협회의 운영 지원",
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "verification": "공식 채용 목록의 접수 상태 재확인, 상세 모집표 조건은 기존 확인 기록 유지.",
       "openings": null,
       "openingsNote": "해당 분야 확정 모집인원 미공개.",
@@ -2303,7 +2855,7 @@
       "notes": "대학 1차 공고의 방사선학 전공, 모집인원, 자격 및 임용학기와 동일해 같은 모집 이력으로 연결. 동일 모집의 이전 공고 hibrain-3604223와 연결해 모집인원 중복을 방지.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-08",
-      "status": "open",
+      "status": "closed",
       "verification": "기관 공식 또는 고용주 등록 공개 공고 및 접수기간 확인.",
       "openings": 1,
       "openingsNote": "공식 초빙표 방사선학과 1명.",
@@ -2350,7 +2902,7 @@
       "notes": "동일 모집의 이전 공고 nrc-24223와 연결해 모집인원 중복을 방지.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-08",
-      "status": "open",
+      "status": "closed",
       "verification": "보건복지부 등록 본문과 나라일터 목록 확인. 첨부 원문에서 세부 자격·급여를 확인할 수 없어 해당 필드는 미공개로 표시.",
       "openings": 1,
       "openingsNote": "재공고 본문에 1명 명시.",
@@ -2996,7 +3548,7 @@
       "notes": "검색 목록과 상세 조건이 달라 상세 공고 조건으로 기록.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-07",
-      "status": "open",
+      "status": "closed",
       "verification": "기관 공식 또는 고용주 등록 공개 공고 및 접수기간 확인.",
       "openings": null,
       "openingsNote": "해당 모집 인원 미공개.",
@@ -3379,7 +3931,7 @@
         }
       ],
       "checked": "2026-12-06",
-      "status": "open",
+      "status": "closed",
       "openings": 5,
       "openingsNote": "고용24 일반현장직 5명.",
       "verification": "기관 또는 고용주 공개 원문에 표시된 조건과 접수 일정 확인."
@@ -3634,7 +4186,7 @@
         }
       ],
       "checked": "2026-12-06",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "공개 자료에서 해당 직무의 모집인원 미확인.",
       "verification": "재단 공식 목록과 기관 JOB-ALIO 본문, 고용주 등록 자료 대조. 공고문·직무기술서 PDF 열람 제한."
@@ -3685,7 +4237,7 @@
         }
       ],
       "checked": "2026-12-06",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "공개 자료에서 해당 직무의 모집인원 미확인.",
       "verification": "재단 공식 목록과 기관 JOB-ALIO 본문, 고용주 등록 자료 대조. 공고문·직무기술서 PDF 열람 제한."
@@ -3864,7 +4416,7 @@
       "qualifications": "화학·약학·생명과학 등 관련 석사 이상, 유기화학 연구역량. 본문에 관련 경력 1~2년 이상 명시.",
       "licenses": [],
       "detail": [],
-      "notes": "동일 회사·동일 방사화학 연구 직무의 후속 게시로 연결. 새 공고 공개 인원 미확인.",
+      "notes": "동일 회사·동일 방사화학 연구 직무의 후속 게시로 연결. 새 공고 공개 인원 미확인. 사람인 새 공고 마감 2027-01-02, 잡코리아는 2027-01-03. 지원 경로별 기한 확인.",
       "links": [
         {
           "label": "잡코리아 고용주 원문·지원",
@@ -3877,10 +4429,14 @@
         {
           "label": "사람인 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55162543"
+        },
+        {
+          "label": "사람인 최신 공고·지원",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55741054"
         }
       ],
-      "checked": "2026-12-05",
-      "verification": "고용주 등록 잡코리아 본문 및 지원기간 확인. 공개 직행 자료로 세부 요건 대조.",
+      "checked": "2026-12-24",
+      "verification": "잡코리아 1/3 및 사람인 1/2 접수기간과 석사 연구직 재확인",
       "fields": [
         "research"
       ],
@@ -4069,7 +4625,7 @@
         }
       ],
       "checked": "2026-12-05",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확인된 모집인원 미공개",
       "verification": "병원 등록 사람인 공개 공고의 게시 본문과 접수 안내 확인. 상세 URL 직접 열람 제한."
@@ -4316,7 +4872,7 @@
         }
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "기관 JOB-ALIO 단일 직무 채용인원 1명",
       "verification": "국립중앙의료원 공식 상세 공고 2026-470 확인"
@@ -4458,7 +5014,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 2,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4515,7 +5071,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 13,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4572,7 +5128,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4629,7 +5185,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 2,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4687,7 +5243,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 2,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4745,7 +5301,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 13,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4803,7 +5359,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4861,7 +5417,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 2,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4919,7 +5475,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -4977,7 +5533,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 7,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5034,7 +5590,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5091,7 +5647,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 9,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5148,7 +5704,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 7,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5205,7 +5761,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 9,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5263,7 +5819,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 11,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5321,7 +5877,7 @@
       "start": "2026-12-02",
       "end": "2026-12-17T11:00:00+09:00",
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "통합 공고 모집표의 해당 직무 배정 인원.",
       "detail": [],
@@ -5612,14 +6168,14 @@
       "posted": "2026-12-01",
       "start": "2026-12-01",
       "end": null,
-      "checked": "2026-12-03",
+      "checked": "2026-12-24",
       "status": "open",
       "openings": null,
       "openingsNote": "원문의 ‘0명’은 확정 인원 미확인.",
       "detail": [],
       "notes": "채용 시까지 이메일 접수. 배치 장비는 미기재.",
       "relationType": "관련 분야 직접 직무",
-      "verification": "공식 목록 진행 상태와 12/2 확인한 공식 요강 이미지 대조.",
+      "verification": "포항가속기연구소 공식 목록에서 위촉기술원 상시채용 진행 확인",
       "links": [
         {
           "label": "연구소 공식 상세·지원방법",
@@ -5661,14 +6217,14 @@
       "posted": "2026-12-01",
       "start": "2026-12-01",
       "end": null,
-      "checked": "2026-12-03",
+      "checked": "2026-12-24",
       "status": "open",
       "openings": null,
       "openingsNote": "원문의 ‘0명’은 확정 인원 미확인.",
       "detail": [],
       "notes": "채용 시까지 이메일 접수. 배치 장비는 미기재.",
       "relationType": "관련 분야 직접 직무",
-      "verification": "공식 목록 진행 상태와 12/2 확인한 공식 요강 이미지 대조.",
+      "verification": "포항가속기연구소 공식 목록에서 위촉연구원 상시채용 진행 확인",
       "links": [
         {
           "label": "연구소 공식 상세·지원방법",
@@ -5816,14 +6372,14 @@
       "posted": null,
       "start": "2026-11-30T09:00:00+09:00",
       "end": "2026-12-30T23:59:00+09:00",
-      "checked": "2026-12-16",
+      "checked": "2026-12-24",
       "status": "open",
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인.",
       "detail": [],
       "notes": "",
       "relationType": "관련 분야 직접 직무",
-      "verification": "공개 상세 재조회, 확인되지 않은 세부조건은 기존 기록 유지.",
+      "verification": "사람인 상세 12/30 마감, 제목과 근무지역 표기 차이 유지",
       "links": [
         {
           "label": "고용주 원문·지원",
@@ -5989,7 +6545,7 @@
       "start": "2026-11-20T15:00:00+09:00",
       "end": "2026-12-20T23:59:00+09:00",
       "checked": "2026-12-03",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인.",
       "detail": [],
@@ -6032,7 +6588,7 @@
       "start": "2026-11-21T06:00:00+09:00",
       "end": "2026-12-21T23:59:00+09:00",
       "checked": "2026-12-03",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인.",
       "detail": [],
@@ -9420,7 +9976,7 @@
       "posted": null,
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "notes": "월~토 근무. 임상검사 직무.",
       "checked": "2026-11-20",
@@ -9463,7 +10019,7 @@
       "posted": null,
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "notes": "월~토 근무.",
       "checked": "2026-11-20",
@@ -9511,7 +10067,7 @@
       "posted": null,
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "notes": "",
       "checked": "2026-11-20",
@@ -9559,7 +10115,7 @@
       "posted": null,
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "notes": "",
       "checked": "2026-11-20",
@@ -9602,7 +10158,7 @@
       "posted": null,
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "notes": "1인 오피스텔 제공. 숙소 정원을 모집인원으로 계산하지 않음.",
       "checked": "2026-11-20",
@@ -10032,7 +10588,7 @@
         "other"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개",
       "vacancyKey": "sr-55353411",
@@ -11092,7 +11648,7 @@
       "posted": null,
       "start": null,
       "end": null,
-      "checked": "2026-11-19",
+      "checked": "2026-12-24",
       "status": "open",
       "duties": "SMR 기기 설계·해석과 시험 및 정부 연구개발 과제 지원",
       "qualifications": "관련 전공 석사 이상(졸업 예정 포함)·박사 우대 기재. FEA·CFD 활용",
@@ -11111,11 +11667,15 @@
         {
           "label": "NISP 기업 등록 원문·접수 안내",
           "url": "https://nisp.kr/rcrutPbanc/dtl.do?rcrutPbancIdx=50&rcrutPbancPrgrsHstryIdx=49"
+        },
+        {
+          "label": "혁신의숲 커리어 공고",
+          "url": "https://career.innoforest.co.kr/jobs/11396"
         }
       ],
       "relationType": "관련 분야 직접 직무",
-      "verification": "NISP 현재 채용 목록과 기업 등록 상세의 근무지·인원·상시채용 확인",
-      "notes": "상시채용. 게시일·접수 시작일·마감일 미표기."
+      "verification": "NISP 기존 직무와 혁신의숲 커리어 신입 모집 상세 대조",
+      "notes": "상시채용. 게시일·접수 시작일·마감일 미표기. 혁신의숲 신입 포지션 2027-01-01 마감 표기, NISP 기존 상시채용은 실제 접수 여부 확인 필요."
     },
     {
       "id": "nisp-49",
@@ -12366,7 +12926,7 @@
       ],
       "notes": "11/13 시작 공고 추가 발견. 잡코리아 12/18·사람인 12/13 23:59로 마감일 상충, 채용 시 조기 마감. 방사성의약품 제조·판매 기업의 장비 직무. 방사성동위원소 취급·생산·품질 또는 방사선 장비 기술의 인접 직무로 범위를 확대해 표시합니다.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-17",
       "verification": "기업 등록 공고 확인",
@@ -12501,7 +13061,7 @@
       ],
       "notes": "방사성의약품 기업의 기타 직무이며 방사성의약품 운반기사와 다른 채용입니다. 기본 08~17시, 일정에 따라 변동. 채용 시 조기 마감. 11/13 시작 공고 추가 발견.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-17",
       "verification": "기업 등록 공고 확인",
@@ -12694,8 +13254,8 @@
       "grade": "사원·주임",
       "status": "open",
       "detail": [],
-      "checked": "2026-11-28",
-      "verification": "최초 및 재등록 공고 공개 본문 확인.",
+      "checked": "2026-12-24",
+      "verification": "사람인 재공고 SRI 필수 및 1/26 마감 재확인",
       "fields": [
         "radiation",
         "safety"
@@ -12850,7 +13410,7 @@
       ],
       "notes": "안산·평택의 사람인 공고를 고용24의 두 사업소 통합 채용과 한 항목으로 묶었습니다. 고용24 연봉 2,800~3,100만원·마감 11/30, 사람인은 면접 후 결정·마감 12/12로 상충합니다. 사업소별 시간도 다르므로 지원 원문 확인. 목록 마감은 더 이른 고용24 기준. 고용24 통합 공고는 11/30 마감. 잡코리아 두 사업소 고용주 등록 모두 12/19 마감 표시. 사람인 기한도 달라 접수 확인 필요.",
       "grade": "미공개",
-      "status": "check",
+      "status": "closed",
       "detail": [],
       "checked": "2026-12-01",
       "verification": "고용주 잡코리아 안산·평택 두 건의 업무·근무지·접수기간 재확인. 플랫폼 간 접수기간 차이로 확인 필요.",
@@ -13293,7 +13853,7 @@
       "licenses": [],
       "notes": "동일 모집기간·주소·3명 기준으로 확인한 잡코리아 등록을 합쳤습니다. 잡코리아 공개 요약은 신입·경력, 사람인 상세는 경력 5년 이상 요건을 함께 표시.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-27",
       "verification": "잡코리아 고용주 등록 요약에서 3명·종료일과 근무지 재확인. 기존 사람인 원문과 함께 표시.",
@@ -15187,7 +15747,7 @@
       "licenses": [],
       "notes": "방사선검사를 포함한 비파괴검사 기업의 MT·PT·UT 모집입니다. 이 공고 자체의 업무는 방사선투과검사로 표시하지 않았습니다.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-17",
       "verification": "기업 등록 공고·접수기간·상세 확인",
@@ -16377,7 +16937,7 @@
         }
       ],
       "notes": "채용 시 조기 마감. 상세요강 iframe은 접근 제한으로 세부 면허·검사영역을 확인하지 못했습니다. 연봉은 이 채용공고의 공개 급여이며 기관 평균연봉을 사용하지 않았습니다. 11/23 동일 직무·근무지·경력·급여 조건으로 재등록되어 한 건으로 통합. 원 게시와 재등록 접수 일정은 각각 11/9~12/9, 11/23~12/23. 채용 시 조기 종료 가능.",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-27",
       "verification": "인크루트 고용주 등록 공고의 공개 요약과 접수 일정 확인. 상세 면허는 미확인.",
@@ -16429,8 +16989,8 @@
       "notes": "주 5일 08:30~17:30. 잡코리아 마감일은 12/3(채용 시 조기 마감), 사람인 검색 목록은 2027/1/2로 표시되어 차이가 있습니다. 보수적으로 12/3을 적용하며 지원 전에 공식 접수 상태를 확인하세요. 사람인은 2027/1/2, 잡코리아는 2026/12/3 마감으로 달라 빠른 마감일을 유지합니다.",
       "status": "closed",
       "detail": [],
-      "checked": "2026-11-17",
-      "verification": "채용 원문 공개 요건·접수기간 확인",
+      "checked": "2026-12-24",
+      "verification": "사람인 1/2 접수 표기, 잡코리아 12/3 마감 표기 재확인; 공식 접수 여부 미확인, 보수적 마감 유지",
       "fields": [
         "radiographer",
         "sonographer"
@@ -17927,7 +18487,7 @@
         "sonographer"
       ],
       "relationType": "의료용 초음파 장비 임상지원·개발임상·QA",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -18319,7 +18879,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -18442,7 +19002,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "일반 X-ray 촬영 방사선사 1명"
     },
@@ -18729,7 +19289,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20145,7 +20705,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20227,7 +20787,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20268,7 +20828,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20317,7 +20877,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "check",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20399,7 +20959,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20838,8 +21398,8 @@
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50258611?Oem_Code=C1&listno=110&logpath=1&stext=%EC%9D%BC%EB%B0%98%EC%9D%98+%EC%B1%84%EC%9A%A9"
         }
       ],
-      "checked": "2026-12-16",
-      "verification": "공개 상세 재조회, 확인되지 않은 세부조건은 기존 기록 유지.",
+      "checked": "2026-12-24",
+      "verification": "잡코리아 상세 대전, 12/27 마감 및 3년 이상 경력 확인",
       "fields": [
         "safety"
       ],
@@ -21154,7 +21714,7 @@
         "safety"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -23190,7 +23750,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -23442,7 +24002,7 @@
         "other"
       ],
       "relationType": "신한울 원전 배관 시공관리",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인",
       "relatedTopics": []
@@ -23570,7 +24130,7 @@
         "other"
       ],
       "relationType": "신한울 원전 배관 시공부장",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인",
       "relatedTopics": []
@@ -25291,7 +25851,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -28662,7 +29222,7 @@
         "ic"
       ],
       "relationType": "원자력 플랜트 수배전반 전기설계",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -30879,7 +31439,7 @@
       "notes": "",
       "relationType": "방사선·원자력 관련 탐지 장비 기술영업",
       "checked": "2026-11-19",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 원문 접수기간·직무 확인",
       "openings": null,
       "openingsNote": "해당 분야 확정 모집인원 미확인",
@@ -30942,11 +31502,11 @@
     },
     {
       "name": "포항가속기연구소",
-      "url": "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+      "url": "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do?pageIndex=1",
       "state": "일부",
-      "note": "공식 목록 진행 상태 및 JOBS 박사후 공고 확인",
-      "checked": "2026-12-16",
-      "lastAttempted": "2026-12-16"
+      "note": "공식 목록 상시채용 두 건 및 12/17 종료 확인.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
     },
     {
       "name": "한국원자력의학원",
@@ -31014,11 +31574,11 @@
     },
     {
       "name": "JOB-ALIO",
-      "url": "https://job.alio.go.kr/recruitview.do?idx=307785",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308100",
       "state": "일부",
-      "note": "국립중앙의료원 상세",
-      "checked": "2026-12-16",
-      "lastAttempted": "2026-12-16"
+      "note": "공공기관 일산병원 방사선사 개별 공고 확인.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
     },
     {
       "name": "원자력안전위원회",
@@ -31086,27 +31646,27 @@
     },
     {
       "name": "원전산업 통합지원 플랫폼",
-      "url": "https://nisp.kr/rcrutPbanc/list.do",
+      "url": "https://nisp.kr/main.do",
       "state": "일부",
-      "note": "첫 페이지 목록 24건 표기, 상세 5건 접근 실패",
-      "checked": "2026-12-16",
-      "lastAttempted": "2026-12-16"
+      "note": "메인 일부 마감임박 공고 확인. 전체 상세 미확인.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
     },
     {
       "name": "사람인",
       "url": "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_kewd=2073",
       "state": "일부",
-      "note": "방사선안전 직무 목록 확인. 개별 상세 전수 검증 아님.",
-      "checked": "2026-12-17",
-      "lastAttempted": "2026-12-17"
+      "note": "고용주 공고 일부 상세 확인. 신규 SRI·원자력·NDT·의료 등 수록.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
     },
     {
       "name": "잡코리아",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50548267",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564258",
       "state": "일부",
-      "note": "고용주 공고 요약·접수기간 확인. 면허 상세 미확인.",
-      "checked": "2026-12-17",
-      "lastAttempted": "2026-12-17"
+      "note": "차폐해석 신규 및 방사선안전관리·방사화학 기존 상세 확인.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
     },
     {
       "name": "인크루트",
@@ -31285,11 +31845,11 @@
     },
     {
       "name": "한국원자력환경복원연구원 홈페이지",
-      "url": "https://krid.re.kr/",
-      "state": "확인",
-      "note": "공식 홈 인재채용 영역과 공식 채용 목록 대조.",
-      "lastAttempted": "2026-12-06",
-      "checked": "2026-12-05"
+      "url": "https://krid.re.kr/board/recruit_list.asp?idx=9892&mode=view&page=1&pageSize=10",
+      "state": "일부",
+      "note": "전형 일정 공지로 신규 접수 아님.",
+      "lastAttempted": "2026-12-24",
+      "checked": "2026-12-24"
     },
     {
       "name": "클린아이 잡플러스",
@@ -31354,11 +31914,11 @@
     },
     {
       "name": "서울아산병원",
-      "url": "https://recruit.amc.seoul.kr/recruit/career/list.do",
+      "url": "https://recruit.amc.seoul.kr/recruit/main.do",
       "state": "일부",
-      "note": "일반촬영·MR 공식 상세 확인, 초음파 상세 미확인.",
-      "lastAttempted": "2026-12-17",
-      "checked": "2026-12-17"
+      "note": "공식 신규 영상의학팀 접수기간과 메디컬잡 상세 대조.",
+      "lastAttempted": "2026-12-24",
+      "checked": "2026-12-24"
     },
     {
       "name": "이화의료원",
@@ -31393,11 +31953,11 @@
     },
     {
       "name": "JOBS",
-      "url": "https://jobs.ac.kr/recruit-detail/2010350",
+      "url": "https://jobs.ac.kr/recruit-detail/2009512",
       "state": "일부",
-      "note": "몰림 상세 및 포항가속기연구소, 동강대 공고 확인.",
-      "lastAttempted": "2026-12-17",
-      "checked": "2026-12-17"
+      "note": "동강대학교 모집표 기한 확인.",
+      "lastAttempted": "2026-12-24",
+      "checked": "2026-12-24"
     },
     {
       "name": "부산성모병원",
@@ -31417,21 +31977,34 @@
     },
     {
       "name": "삼성서울병원",
-      "url": "https://samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
-      "state": "확인",
-      "note": "방사선사 상세 2건 확인.",
-      "checked": "2026-12-17",
-      "lastAttempted": "2026-12-17"
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1",
+      "state": "일부",
+      "note": "12/23 신규 방사선사 공고 상세 확인.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
+    },
+    {
+      "name": "동강병원",
+      "url": "https://www.dkmc.or.kr/hosguide/hosguide04_01.php?exec=view&ridx=608",
+      "state": "일부",
+      "note": "방사선검사팀 공식 상세 확인.",
+      "checked": "2026-12-24",
+      "lastAttempted": "2026-12-24"
     }
   ],
   "addedThisUpdate": [
-    "kaeri-13239-trainee",
-    "jobs-2010350-molim",
-    "jk-50548267",
-    "smc-2026hac10036",
-    "smc-2026hac10035",
-    "amc-5600",
-    "amc-5601"
+    "sr-55895228",
+    "sr-55868987",
+    "jk-50564258",
+    "smc-2026hac10037",
+    "sr-55880484",
+    "sr-55884870",
+    "dongkang-608",
+    "nhimc-308100",
+    "sr-55846643",
+    "sr-55854272",
+    "sr-55701511",
+    "amc-medicaljob-594075"
   ],
   "exclusions": [
     {
@@ -31485,12 +32058,12 @@
     }
   ],
   "facultyUpdate": {
-    "checked": "2026-12-16",
-    "added": 2,
-    "open": 4,
+    "checked": "2026-12-24",
+    "added": 0,
+    "open": 3,
     "upcoming": 0,
-    "closed": 13,
-    "note": "동강대학교 2개 모집분야 신규 수록, 전체 교수공고 일괄 재검증 아님."
+    "closed": 14,
+    "note": "광주보건대 및 동강대 3개 분야 기한 재확인. 교수 전체 공고 전수 검증 아님."
   },
   "automation": {
     "enabled": true,
@@ -31705,240 +32278,361 @@
       "merged": 0,
       "rechecked": 8,
       "note": "32개 복합·후속 검색. 공식·고용주 상세 확인 및 기록상 마감 처리. 원자력연 연수생 통합 공고 1건, 세부 연수제안서 접근 제한."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "partial-cross-field-review",
+      "added": 12,
+      "changed": 2,
+      "closed": 72,
+      "merged": 2,
+      "rechecked": 13,
+      "note": "32개 복합·후속 검색. 신규 및 기존 공고 공개 상세 대조, 기록상 마감 처리. 경기 남부·북부 구분 유지. 전수 검색 아님."
     }
   ],
   "trendStart": "2026-10-01",
   "searchAudit": {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "type": "partial-cross-field-review",
     "keywordDictionarySize": 200,
     "independentKeywordsSearched": 0,
     "queryCount": 32,
     "queries": [
       {
-        "query": "방사선안전관리자 RI SRI 방사선관리기술사 채용 2026 12월 17일 18일 2027 1월"
+        "query": "방사선안전관리자 채용 2026년 12월 24일 SRI RI 방사선관리기술사 2027년 1월"
       },
       {
-        "query": "원자력 원전 인허가 안전해석 SMR 채용 2026 12월 2027 1월"
+        "query": "2026년 12월 24일 원자력 가속기 방사선 연구원 채용 2027년 1월 채용 공고"
       },
       {
-        "query": "가속기 빔라인 사이클로트론 채용 2026 12월 17일 연구원"
+        "query": "2026년 12월 24일 방사선사 초음파사 채용 2027년 1월 병원 공고"
       },
       {
-        "query": "방사성의약품 방사선 연구개발 연구원 채용 2026 12월 2027 1월"
+        "query": "site:job.alio.go.kr 2026.12. 방사선 원자력 채용 2027.01"
       },
       {
-        "query": "원전 계측제어 I&C 방사선 검출기 채용 2026 12월 2027 1월"
+        "query": "site:jobs.ac.kr 방사선 원자력 교수 채용 2026.12 2027.01"
       },
       {
-        "query": "비파괴검사 RT UT PAUT 채용 2026 12월 2027 1월"
+        "query": "원자력 채용 2026년 12월 2027년 1월 원전 안전 해석 SMR 채용 연구원"
       },
       {
-        "query": "방사선사 영상의학과 채용 2026 12월 17일 2027 1월"
+        "query": "가속기 채용 2026년 12월 23일 2027년 1월 연구원 방사광"
       },
       {
-        "query": "초음파사 심초음파 혈관초음파 채용 2026 12월 17일 2027 1월"
+        "query": "방사선 안전관리 채용 2026.12.23 2027.01 RI SRI 채용 잡코리아"
       },
       {
-        "query": "원전 사업관리 원자력 영업 연구행정 채용 2026 12월 2027 1월"
+        "query": "site:job.alio.go.kr/recruitview.do 2026-12 방사선사 2027-01 채용"
       },
       {
-        "query": "방사선학과 원자력공학과 교수 초빙 2026 12월 2027 1월"
+        "query": "site:kaeri.re.kr 2026.12. 채용 2027 12월 원자력연구원"
       },
       {
-        "query": "site:kaeri.re.kr 채용 2026 12월 연구원"
+        "query": "site:jobs.ac.kr/recruit-detail 2026.12. 방사선 가속기 원자력 채용"
       },
       {
-        "query": "site:kbsi.re.kr 채용 2026 12월 연구원"
+        "query": "방사선취급감독자 방사선관리기술사 채용 2026 12월 24 2027 1월"
       },
       {
-        "query": "site:ibs.re.kr 채용 2026 12월 가속기 연구원"
+        "query": "원전 원자력 안전해석 인허가 채용 2026 12월 2027 1월 사람인"
       },
       {
-        "query": "site:kfe.re.kr 채용 2026 12월 연구원"
+        "query": "원전 계측제어 I&C 채용 2026년 12월 2027년 1월 사람인 잡코리아"
       },
       {
-        "query": "site:kins.re.kr 채용 2026 12월"
+        "query": "비파괴검사 RT UT 채용 2026년 12월 23일 2027년 1월"
       },
       {
-        "query": "site:job.alio.go.kr 방사선 원자력 채용 2026 12월 16일 17일"
+        "query": "방사성의약품 방사화학 연구원 채용 2026 12월 2027 1월"
       },
       {
-        "query": "site:saramin.co.kr 방사선취급감독자 SRI 채용 2026 12월"
+        "query": "가속기 빔라인 연구원 채용 2026 12월 2027 1월 포항 IBS"
       },
       {
-        "query": "site:saramin.co.kr RI 방사선안전관리자 채용 2026 12월 2027 1월"
+        "query": "방사선학과 원자력공학과 교수 초빙 2026년 12월 2027 1월"
       },
       {
-        "query": "site:paik.ac.kr 상계백병원 영상의학과 방사선사 2026-12-16"
+        "query": "원자력 연구원 채용 2026년 12월 23일 24일 한국원자력연구원 KINS KBSI IBS"
       },
       {
-        "query": "site:recruit.amc.seoul.kr 영상의학팀 방사선사 2026.12.21"
+        "query": "원전산업 통합지원 플랫폼 원자력 채용 2026 12월 2027 1월"
       },
       {
-        "query": "site:samsunghospital.com 영상의학검사실 계약직 방사선사 2026 12 22"
+        "query": "한국원자력연구원 한국원자력환경복원연구원 2026년 12월 23일 채용 공고 원자력"
       },
       {
-        "query": "상계백병원 영상의학과 비정규직 방사선사 채용 2026 12 29 백병원"
+        "query": "가속기 연구원 채용 2026년 12월 2027년 1월 포항 IBS 한국새빛가속기"
       },
       {
-        "query": "방사선안전관리자 채용 2026 12월 16일 사람인 잡코리아"
+        "query": "방사선학과 원자력공학과 교수 2027학년도 2026년 12월 초빙 채용"
       },
       {
-        "query": "원자력 채용 2026 12월 16일 원전 사람인 잡코리아"
+        "query": "방사성의약품 연구원 채용 2026년 12월 2027년 1월 방사화학"
       },
       {
-        "query": "가속기 채용 2026 12월 한국새빛가속기 중이온"
+        "query": "원전 계측제어 채용 2026년 12월 2027년 1월"
       },
       {
-        "query": "코웨포서비스 2027년 제1차 채용 방사선 안전관리 직무 2026 12월"
+        "query": "에스제이 방사선취급감독자 55895228 SRI 자격요건"
       },
       {
-        "query": "몰림 방사화학 연구원 채용 molim 2026 12월"
+        "query": "성가롤로병원 건강증진센터 방사선사 초음파사 2027년 1월 2일 채용 공식"
       },
       {
-        "query": "site:molim.xyz 방사화학 연구원 채용"
+        "query": "site:recruit.amc.seoul.kr 2026년 12월 방사선사 2027년 1월 채용"
       },
       {
-        "query": "site:paik.recruiter.co.kr 방사선사 상계 2026 12월"
+        "query": "site:job.alio.go.kr/recruitview.do 2026.12.22 원자력 방사선 채용"
       },
       {
-        "query": "site:kaeri.re.kr 채용 2026-12"
+        "query": "site:jobkorea.co.kr/Recruit/GI_Read 방사선안전관리자 2026.12.23 2027.01"
       },
       {
-        "query": "site:job.alio.go.kr 원자력 2026.12.17 채용"
+        "query": "원자력안전 방사선 채용 2026년 12월 24일 2027년 1월 인크루트 고용24"
       },
       {
-        "query": "2027년 상반기 석박사후연수생 공개채용 한국원자력연구원"
+        "query": "\"영상의학팀 방사선사 모집\" \"2026.12.22\" 서울아산병원"
       }
     ],
     "sourceObservations": [
       {
-        "name": "한국원자력연구원",
-        "url": "https://www.kaeri.re.kr/board?menuId=MENU00428",
-        "state": "일부",
-        "note": "신규 공식 상세 및 정책브리핑 확인, 연수제안서 2개 접근 제한.",
-        "checked": "2026-12-17",
-        "lastAttempted": "2026-12-17"
-      },
-      {
         "name": "사람인",
         "url": "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_kewd=2073",
         "state": "일부",
-        "note": "방사선안전 직무 목록 확인. 개별 상세 전수 검증 아님.",
-        "checked": "2026-12-17",
-        "lastAttempted": "2026-12-17"
+        "note": "고용주 공고 일부 상세 확인. 신규 SRI·원자력·NDT·의료 등 수록.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
       },
       {
         "name": "잡코리아",
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50548267",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564258",
         "state": "일부",
-        "note": "고용주 공고 요약·접수기간 확인. 면허 상세 미확인.",
-        "checked": "2026-12-17",
-        "lastAttempted": "2026-12-17"
+        "note": "차폐해석 신규 및 방사선안전관리·방사화학 기존 상세 확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
       },
       {
-        "name": "JOBS",
-        "url": "https://jobs.ac.kr/recruit-detail/2010350",
+        "name": "JOB-ALIO",
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308100",
         "state": "일부",
-        "note": "몰림 상세 및 포항가속기연구소, 동강대 공고 확인.",
-        "checked": "2026-12-17",
-        "lastAttempted": "2026-12-17"
+        "note": "공공기관 일산병원 방사선사 개별 공고 확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
       },
       {
         "name": "삼성서울병원",
-        "url": "https://samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
-        "state": "확인",
-        "note": "방사선사 상세 2건 확인.",
-        "checked": "2026-12-17",
-        "lastAttempted": "2026-12-17"
+        "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1",
+        "state": "일부",
+        "note": "12/23 신규 방사선사 공고 상세 확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
       },
       {
         "name": "서울아산병원",
-        "url": "https://recruit.amc.seoul.kr/recruit/career/list.do",
+        "url": "https://recruit.amc.seoul.kr/recruit/main.do",
         "state": "일부",
-        "note": "일반촬영·MR 공식 상세 확인, 초음파 상세 미확인.",
-        "checked": "2026-12-17",
-        "lastAttempted": "2026-12-17"
+        "note": "공식 신규 영상의학팀 접수기간과 메디컬잡 상세 대조.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
       },
       {
-        "name": "IBS",
-        "url": "https://www.ibs.re.kr/",
-        "state": "확인 제한",
-        "note": "검색 접근 제한.",
-        "lastAttempted": "2026-12-17"
+        "name": "포항가속기연구소",
+        "url": "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do?pageIndex=1",
+        "state": "일부",
+        "note": "공식 목록 상시채용 두 건 및 12/17 종료 확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
+      },
+      {
+        "name": "JOBS",
+        "url": "https://jobs.ac.kr/recruit-detail/2009512",
+        "state": "일부",
+        "note": "동강대학교 모집표 기한 확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
+      },
+      {
+        "name": "동강병원",
+        "url": "https://www.dkmc.or.kr/hosguide/hosguide04_01.php?exec=view&ridx=608",
+        "state": "일부",
+        "note": "방사선검사팀 공식 상세 확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
+      },
+      {
+        "name": "한국원자력환경복원연구원 홈페이지",
+        "url": "https://krid.re.kr/board/recruit_list.asp?idx=9892&mode=view&page=1&pageSize=10",
+        "state": "일부",
+        "note": "전형 일정 공지로 신규 접수 아님.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
+      },
+      {
+        "name": "원전산업 통합지원 플랫폼",
+        "url": "https://nisp.kr/main.do",
+        "state": "일부",
+        "note": "메인 일부 마감임박 공고 확인. 전체 상세 미확인.",
+        "checked": "2026-12-24",
+        "lastAttempted": "2026-12-24"
       }
     ],
     "sourceUrlsAttempted": [
-      "https://www.kaeri.re.kr/board?menuId=MENU00428",
       "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_kewd=2073",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50564258",
+      "https://job.alio.go.kr/recruitview.do?idx=308100",
+      "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1",
+      "https://recruit.amc.seoul.kr/recruit/main.do",
+      "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do?pageIndex=1",
+      "https://jobs.ac.kr/recruit-detail/2009512",
+      "https://www.dkmc.or.kr/hosguide/hosguide04_01.php?exec=view&ridx=608",
+      "https://krid.re.kr/board/recruit_list.asp?idx=9892&mode=view&page=1&pageSize=10",
+      "https://nisp.kr/main.do",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55895228",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55868987",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55880484",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55884870",
+      "https://nhimc.recruiter.co.kr/appsite/company/index",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55846643",
+      "https://www.saramin.co.kr/api/jobs/job/content?rec_idx=55854272",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55701511",
+      "https://www.medicaljob.co.kr/job/view.asp?jobid=etc&jsn=594075&p=1",
       "https://www.jobkorea.co.kr/Recruit/GI_Read/50548267",
-      "https://jobs.ac.kr/recruit-detail/2010350",
-      "https://samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
-      "https://recruit.amc.seoul.kr/recruit/career/list.do",
-      "https://www.ibs.re.kr/",
-      "https://www.kaeri.re.kr/board/view?linkId=13239&menuId=MENU00428",
-      "https://kaeri.fairy.im/announcement/detail/30",
-      "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10036&cPage=1",
-      "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10035&cPage=1",
-      "https://recruit.amc.seoul.kr/recruit/career/view.do?scheduleno=20260480&seq=5600",
-      "https://recruit.amc.seoul.kr/recruit/career/view.do?scheduleno=20260481&seq=5601",
-      "https://fluence0115.github.io/",
-      "https://www.kaeri.re.kr/fileDownload?fileDownType=C&fileId=1&paramMenuId=MENU00428&titleId=11946",
-      "https://www.kaeri.re.kr/fileDownload?fileDownType=C&fileId=2&paramMenuId=MENU00428&titleId=11946"
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55732295",
+      "https://jobs.ac.kr/recruit-detail/2005746",
+      "https://www.jinhakpro.com/recruit/51326",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50476703",
+      "https://zighang.com/recruitment/58ed1be3-7b1b-4c92-8ff0-1ab980d2bf5e",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55162543",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55741054",
+      "https://pal.postech.ac.kr/ko/info/ablemanEmpmn/selectView.do?abemId=13497",
+      "https://pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+      "https://pal.postech.ac.kr/ko/info/ablemanEmpmn/selectView.do?abemId=13498",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55701292",
+      "https://nisp.kr/rcrutPbanc/dtl.do?rcrutPbancIdx=50&rcrutPbancPrgrsHstryIdx=49",
+      "https://career.innoforest.co.kr/jobs/11396",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55376769",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55691132",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50293232",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55467179",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55417188",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50258611?Oem_Code=C1&listno=110&logpath=1&stext=%EC%9D%BC%EB%B0%98%EC%9D%98+%EC%B1%84%EC%9A%A9"
     ],
     "verifiedNewIds": [
-      "kaeri-13239-trainee",
-      "jobs-2010350-molim",
-      "jk-50548267",
-      "smc-2026hac10036",
-      "smc-2026hac10035",
-      "amc-5600",
-      "amc-5601"
+      "sr-55895228",
+      "sr-55868987",
+      "jk-50564258",
+      "smc-2026hac10037",
+      "sr-55880484",
+      "sr-55884870",
+      "dongkang-608",
+      "nhimc-308100",
+      "sr-55846643",
+      "sr-55854272",
+      "sr-55701511",
+      "amc-medicaljob-594075"
     ],
     "recheckedExistingIds": [
-      "nmc-307785-rad",
+      "sr-55732295",
+      "sr-55701292",
+      "hojin-sri-55376769",
+      "sr-55417188",
+      "jk-50548267",
+      "dkc-2009512-rad-teach",
+      "dkc-2009512-rad-full",
+      "ghu-2005746-radiology",
+      "pal-13497-hts-magnet",
+      "pal-13498-hts-magnet",
+      "jk-50293232",
+      "jk-50476703",
+      "nisp-50"
+    ],
+    "mergedIds": [
+      "jk-50476703",
+      "nisp-50"
+    ],
+    "closedByRecordedDeadlineIds": [
+      "amc-5601",
+      "amc-5600",
+      "smc-2026hac10035",
+      "smc-2026hac10036",
+      "sr-55324307",
+      "sr-55646579",
+      "work24-KJFF002612100001",
+      "sr-55769726",
+      "khmc-2612110001",
       "pal-13500-beam-diagnostics",
       "pal-13500-saxs-waxs",
       "pal-13500-soft-xray-spectroscopy",
       "pal-13500-thz",
       "pal-13500-xafs",
       "pal-13500-xray-imaging",
-      "pal-13500-xfel"
-    ],
-    "mergedIds": [],
-    "closedByRecordedDeadlineIds": [
-      "dirams-307724-rad",
-      "dirams-307724-desk",
-      "cbnuh-307696-rad",
-      "hana-55583915",
-      "hanil-55579485",
-      "apn-55585627",
-      "apn-55585743",
-      "duc-50377075",
-      "nisp-47",
-      "sr-55578859",
-      "sr-55580077",
-      "sr-55583600",
-      "sr-55584563",
-      "sr-55583130",
-      "sr-55585428",
-      "sr-55585856",
-      "sr-55577845",
-      "sr-55583073",
-      "sr-55580829",
-      "sr-55577750",
-      "sr-55586965",
-      "sr-55578324"
+      "pal-13500-xfel",
+      "pal-13501-soft-xray-vacuum",
+      "pal-489-kosua-admin",
+      "dongseo-103959-radiology",
+      "nrc-korea-401678",
+      "sr-55640775",
+      "work24-KJKP002612030011",
+      "kofons-307711-pr",
+      "kofons-307711-admin",
+      "sr-55758728",
+      "nmc-307785-rad",
+      "knfc-307733-career-nuclear",
+      "knfc-307733-office-a",
+      "knfc-307733-office-b",
+      "knfc-307733-office-c",
+      "knfc-307733-tech-it",
+      "knfc-307733-tech-mech-a",
+      "knfc-307733-tech-mech-b",
+      "knfc-307733-tech-elec",
+      "knfc-307733-tech-chem",
+      "knfc-307733-tech-nuclear",
+      "knfc-307733-rd-sw",
+      "knfc-307733-rd-reactor",
+      "knfc-307733-rd-mech",
+      "knfc-307733-rd-thermal",
+      "knfc-307733-prod-a",
+      "knfc-307733-prod-b",
+      "sr-55631092",
+      "sr-55636635",
+      "sr-55599115",
+      "sr-55622515",
+      "sr-55617651",
+      "sr-55607451",
+      "sr-55621901",
+      "sr-55619821",
+      "duc-50364930",
+      "duc-50364434",
+      "gts-20261112",
+      "sr-55326821",
+      "sr-55595089",
+      "incruit-2611090004002",
+      "sr-55204466",
+      "sr-55595034",
+      "sr-55597473",
+      "sr-55594147",
+      "sr-55599419",
+      "sr-55598709",
+      "sr-55597681",
+      "sr-55597180",
+      "sr-55596636",
+      "sr-55599348",
+      "sr-55365976",
+      "sr-55596065",
+      "sr-55596085",
+      "sr-55336929",
+      "sr-55594963",
+      "sr-55599582"
     ],
     "nispPages": [],
-    "coverage": "전국 10개 분야 복합·후속 검색 32건, 기관·고용주 상세 및 목록 교차 확인.",
+    "coverage": "전국 분야별 복합 검색 32건 및 공개 상세·공식 목록 대조.",
     "limits": [
-      "200개 키워드 독립 전수조사 미수행",
-      "KAERI 연수제안서 2개 다운로드 차단·실패, 개별 분야·급여 미확인",
-      "IBS 접근 제한, KBSI·KFE·KINS 전체 목록 미확인",
-      "상계백병원 공식 상세 미확인, 코웨포서비스 방사선 직무 미확인으로 수록 보류",
-      "공개 사이트 접속 실패"
+      "200개 키워드 독립 전수조사 및 전 공고 실시간 재검증은 수행하지 않음.",
+      "공고 본문이 제한된 경우 면허·학력·급여 등 미확인 표기.",
+      "기록상 12/23까지 종료 공고를 마감 처리. 12/24 당일은 시간에 따라 화면에서 마감 처리.",
+      "성가롤로병원 출처별 마감 상이, 병원 공식 상태 미확인으로 보수적 기존 상태 유지.",
+      "KRID 전형 진행 안내와 아이텍 부산 비파괴 조기 마감 공고는 신규 접수 대상에서 제외."
     ]
   },
   "searchStrategy": "search-strategy.json",
@@ -52937,6 +53631,239 @@
         "KBSI·IBS·KFE·KINS 목록 본문 접근 제한. NISP 상세 5건 열람 실패, 첫 페이지 외 미검증.",
         "상계백병원 12/15 게시 공고는 Indeed만 확인되어 기관 원문 미확인으로 보류. 명지병원 공고 이미지 세부 조건 미확인으로 보류.",
         "일부 채용 상세의 면허·급여 미공개/미확인. 기존 공고 전체 상태 재확인 아님."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "type": "partial-cross-field-review",
+      "keywordDictionarySize": 200,
+      "independentKeywordsSearched": 0,
+      "queryCount": 32,
+      "queries": [
+        {
+          "query": "방사선안전관리자 RI SRI 방사선관리기술사 채용 2026 12월 17일 18일 2027 1월"
+        },
+        {
+          "query": "원자력 원전 인허가 안전해석 SMR 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "가속기 빔라인 사이클로트론 채용 2026 12월 17일 연구원"
+        },
+        {
+          "query": "방사성의약품 방사선 연구개발 연구원 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "원전 계측제어 I&C 방사선 검출기 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "비파괴검사 RT UT PAUT 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "방사선사 영상의학과 채용 2026 12월 17일 2027 1월"
+        },
+        {
+          "query": "초음파사 심초음파 혈관초음파 채용 2026 12월 17일 2027 1월"
+        },
+        {
+          "query": "원전 사업관리 원자력 영업 연구행정 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "방사선학과 원자력공학과 교수 초빙 2026 12월 2027 1월"
+        },
+        {
+          "query": "site:kaeri.re.kr 채용 2026 12월 연구원"
+        },
+        {
+          "query": "site:kbsi.re.kr 채용 2026 12월 연구원"
+        },
+        {
+          "query": "site:ibs.re.kr 채용 2026 12월 가속기 연구원"
+        },
+        {
+          "query": "site:kfe.re.kr 채용 2026 12월 연구원"
+        },
+        {
+          "query": "site:kins.re.kr 채용 2026 12월"
+        },
+        {
+          "query": "site:job.alio.go.kr 방사선 원자력 채용 2026 12월 16일 17일"
+        },
+        {
+          "query": "site:saramin.co.kr 방사선취급감독자 SRI 채용 2026 12월"
+        },
+        {
+          "query": "site:saramin.co.kr RI 방사선안전관리자 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "site:paik.ac.kr 상계백병원 영상의학과 방사선사 2026-12-16"
+        },
+        {
+          "query": "site:recruit.amc.seoul.kr 영상의학팀 방사선사 2026.12.21"
+        },
+        {
+          "query": "site:samsunghospital.com 영상의학검사실 계약직 방사선사 2026 12 22"
+        },
+        {
+          "query": "상계백병원 영상의학과 비정규직 방사선사 채용 2026 12 29 백병원"
+        },
+        {
+          "query": "방사선안전관리자 채용 2026 12월 16일 사람인 잡코리아"
+        },
+        {
+          "query": "원자력 채용 2026 12월 16일 원전 사람인 잡코리아"
+        },
+        {
+          "query": "가속기 채용 2026 12월 한국새빛가속기 중이온"
+        },
+        {
+          "query": "코웨포서비스 2027년 제1차 채용 방사선 안전관리 직무 2026 12월"
+        },
+        {
+          "query": "몰림 방사화학 연구원 채용 molim 2026 12월"
+        },
+        {
+          "query": "site:molim.xyz 방사화학 연구원 채용"
+        },
+        {
+          "query": "site:paik.recruiter.co.kr 방사선사 상계 2026 12월"
+        },
+        {
+          "query": "site:kaeri.re.kr 채용 2026-12"
+        },
+        {
+          "query": "site:job.alio.go.kr 원자력 2026.12.17 채용"
+        },
+        {
+          "query": "2027년 상반기 석박사후연수생 공개채용 한국원자력연구원"
+        }
+      ],
+      "sourceObservations": [
+        {
+          "name": "한국원자력연구원",
+          "url": "https://www.kaeri.re.kr/board?menuId=MENU00428",
+          "state": "일부",
+          "note": "신규 공식 상세 및 정책브리핑 확인, 연수제안서 2개 접근 제한.",
+          "checked": "2026-12-17",
+          "lastAttempted": "2026-12-17"
+        },
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_kewd=2073",
+          "state": "일부",
+          "note": "방사선안전 직무 목록 확인. 개별 상세 전수 검증 아님.",
+          "checked": "2026-12-17",
+          "lastAttempted": "2026-12-17"
+        },
+        {
+          "name": "잡코리아",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50548267",
+          "state": "일부",
+          "note": "고용주 공고 요약·접수기간 확인. 면허 상세 미확인.",
+          "checked": "2026-12-17",
+          "lastAttempted": "2026-12-17"
+        },
+        {
+          "name": "JOBS",
+          "url": "https://jobs.ac.kr/recruit-detail/2010350",
+          "state": "일부",
+          "note": "몰림 상세 및 포항가속기연구소, 동강대 공고 확인.",
+          "checked": "2026-12-17",
+          "lastAttempted": "2026-12-17"
+        },
+        {
+          "name": "삼성서울병원",
+          "url": "https://samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
+          "state": "확인",
+          "note": "방사선사 상세 2건 확인.",
+          "checked": "2026-12-17",
+          "lastAttempted": "2026-12-17"
+        },
+        {
+          "name": "서울아산병원",
+          "url": "https://recruit.amc.seoul.kr/recruit/career/list.do",
+          "state": "일부",
+          "note": "일반촬영·MR 공식 상세 확인, 초음파 상세 미확인.",
+          "checked": "2026-12-17",
+          "lastAttempted": "2026-12-17"
+        },
+        {
+          "name": "IBS",
+          "url": "https://www.ibs.re.kr/",
+          "state": "확인 제한",
+          "note": "검색 접근 제한.",
+          "lastAttempted": "2026-12-17"
+        }
+      ],
+      "sourceUrlsAttempted": [
+        "https://www.kaeri.re.kr/board?menuId=MENU00428",
+        "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_kewd=2073",
+        "https://www.jobkorea.co.kr/Recruit/GI_Read/50548267",
+        "https://jobs.ac.kr/recruit-detail/2010350",
+        "https://samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
+        "https://recruit.amc.seoul.kr/recruit/career/list.do",
+        "https://www.ibs.re.kr/",
+        "https://www.kaeri.re.kr/board/view?linkId=13239&menuId=MENU00428",
+        "https://kaeri.fairy.im/announcement/detail/30",
+        "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10036&cPage=1",
+        "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10035&cPage=1",
+        "https://recruit.amc.seoul.kr/recruit/career/view.do?scheduleno=20260480&seq=5600",
+        "https://recruit.amc.seoul.kr/recruit/career/view.do?scheduleno=20260481&seq=5601",
+        "https://fluence0115.github.io/",
+        "https://www.kaeri.re.kr/fileDownload?fileDownType=C&fileId=1&paramMenuId=MENU00428&titleId=11946",
+        "https://www.kaeri.re.kr/fileDownload?fileDownType=C&fileId=2&paramMenuId=MENU00428&titleId=11946"
+      ],
+      "verifiedNewIds": [
+        "kaeri-13239-trainee",
+        "jobs-2010350-molim",
+        "jk-50548267",
+        "smc-2026hac10036",
+        "smc-2026hac10035",
+        "amc-5600",
+        "amc-5601"
+      ],
+      "recheckedExistingIds": [
+        "nmc-307785-rad",
+        "pal-13500-beam-diagnostics",
+        "pal-13500-saxs-waxs",
+        "pal-13500-soft-xray-spectroscopy",
+        "pal-13500-thz",
+        "pal-13500-xafs",
+        "pal-13500-xray-imaging",
+        "pal-13500-xfel"
+      ],
+      "mergedIds": [],
+      "closedByRecordedDeadlineIds": [
+        "dirams-307724-rad",
+        "dirams-307724-desk",
+        "cbnuh-307696-rad",
+        "hana-55583915",
+        "hanil-55579485",
+        "apn-55585627",
+        "apn-55585743",
+        "duc-50377075",
+        "nisp-47",
+        "sr-55578859",
+        "sr-55580077",
+        "sr-55583600",
+        "sr-55584563",
+        "sr-55583130",
+        "sr-55585428",
+        "sr-55585856",
+        "sr-55577845",
+        "sr-55583073",
+        "sr-55580829",
+        "sr-55577750",
+        "sr-55586965",
+        "sr-55578324"
+      ],
+      "nispPages": [],
+      "coverage": "전국 10개 분야 복합·후속 검색 32건, 기관·고용주 상세 및 목록 교차 확인.",
+      "limits": [
+        "200개 키워드 독립 전수조사 미수행",
+        "KAERI 연수제안서 2개 다운로드 차단·실패, 개별 분야·급여 미확인",
+        "IBS 접근 제한, KBSI·KFE·KINS 전체 목록 미확인",
+        "상계백병원 공식 상세 미확인, 코웨포서비스 방사선 직무 미확인으로 수록 보류",
+        "공개 사이트 접속 실패"
       ]
     }
   ],
