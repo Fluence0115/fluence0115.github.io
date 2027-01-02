@@ -1,9 +1,1168 @@
 {
   "version": 10,
-  "asOf": "2026-12-30",
+  "asOf": "2027-01-02",
   "scope": "전국 방사선·원자력·가속기·의료영상 관련 채용. 의원·지역병원·단기·계약·임상지원 포함. 탭 건수는 확인해 수록한 공고이며 플랫폼 전체 검색 결과와 다릅니다.",
   "updateMode": "scheduled-research-github-pages",
   "jobs": [
+    {
+      "id": "sr-55754954",
+      "vacancyKey": "sr-55754954",
+      "company": "진경의료재단",
+      "title": "검진 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "광주"
+      ],
+      "location": "광주 북구",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "계약직(정규직 전환 가능)",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "자격요건"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-04T12:00:00+09:00",
+      "end": "2027-01-03T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "검진 방사선사",
+      "qualifications": "공개 자격란에 방사선사 명시.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55754954"
+        }
+      ]
+    },
+    {
+      "id": "sr-55773905",
+      "vacancyKey": "sr-55773905",
+      "company": "좋은강안병원",
+      "title": "핵의학과 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "부산"
+      ],
+      "location": "부산 수영구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "계약직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-07T15:00:00+09:00",
+      "end": "2027-01-06T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "핵의학과 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55773905"
+        }
+      ]
+    },
+    {
+      "id": "sr-55798212",
+      "vacancyKey": "sr-55798212",
+      "company": "PMC박병원",
+      "title": "혈관조영실 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 평택시",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-09T16:00:00+09:00",
+      "end": "2027-01-08T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "혈관조영실 방사선사",
+      "qualifications": "공개 자격란에 방사선사·혈관중재 전문방사선사(심혈관) 및 직무경험 표기. 세부 적용 여부는 원문 확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55798212"
+        }
+      ]
+    },
+    {
+      "id": "sr-55786676",
+      "vacancyKey": "sr-55786676",
+      "company": "원광종합병원",
+      "title": "영상의학팀 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 화성시",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-08T16:00:00+09:00",
+      "end": "2027-01-07T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학팀 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55786676"
+        }
+      ]
+    },
+    {
+      "id": "sr-55755586",
+      "vacancyKey": "sr-55755586",
+      "company": "빛가람종합병원",
+      "title": "영상의학과 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "전남"
+      ],
+      "location": "전남 나주시",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-04T13:00:00+09:00",
+      "end": "2027-01-03T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학과 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55755586"
+        }
+      ]
+    },
+    {
+      "id": "sr-55903271",
+      "vacancyKey": "sr-55903271",
+      "company": "원광종합병원",
+      "title": "특수검진센터 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 화성시",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "계약직(정규직 전환 가능)",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-22T11:00:00+09:00",
+      "end": "2027-01-21T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "특수검진센터 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55903271"
+        }
+      ]
+    },
+    {
+      "id": "sr-55545496",
+      "vacancyKey": "sr-55545496",
+      "company": "김천제일병원",
+      "title": "영상의학과 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경북"
+      ],
+      "location": "경북 김천시",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "자격요건"
+        }
+      ],
+      "posted": null,
+      "start": "2026-11-11T14:00:00+09:00",
+      "end": "2027-01-10T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학과 방사선사",
+      "qualifications": "공개 자격란에 방사선사 명시.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55545496"
+        }
+      ]
+    },
+    {
+      "id": "sr-55645522",
+      "vacancyKey": "sr-55645522",
+      "company": "성남정병원",
+      "title": "방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 성남시 수정구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "2년 이상",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-11-23T13:00:00+09:00",
+      "end": "2027-01-22T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55645522"
+        }
+      ]
+    },
+    {
+      "id": "sr-55901087",
+      "vacancyKey": "sr-55901087",
+      "company": "경상북도안동의료원",
+      "title": "방사선사 · 육아휴직 대체 재공고",
+      "category": "public",
+      "organisationType": "지방의료원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경북"
+      ],
+      "location": "경북 안동시",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "계약직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-22T08:00:00+09:00",
+      "end": "2027-01-02T17:00:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "방사선사 · 육아휴직 대체 재공고",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55901087"
+        }
+      ]
+    },
+    {
+      "id": "sr-55829526",
+      "vacancyKey": "sr-55829526",
+      "company": "강남세브란스병원",
+      "title": "영상의학팀 계약직 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 강남구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "계약직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-14T10:00:00+09:00",
+      "end": "2027-01-17T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학팀 계약직 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55829526"
+        }
+      ]
+    },
+    {
+      "id": "sr-55795304",
+      "vacancyKey": "sr-55795304",
+      "company": "인천나누리병원",
+      "title": "영상의학팀 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "인천"
+      ],
+      "location": "인천 부평구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "계약직(정규직 전환 가능)",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-09T12:00:00+09:00",
+      "end": "2027-01-08T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학팀 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55795304"
+        }
+      ]
+    },
+    {
+      "id": "sr-55834459",
+      "vacancyKey": "sr-55834459",
+      "company": "서울대본병원",
+      "title": "영상기사(방사선사)",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 평택시",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-14T15:00:00+09:00",
+      "end": "2027-01-13T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상기사(방사선사)",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55834459"
+        }
+      ]
+    },
+    {
+      "id": "sr-55892035",
+      "vacancyKey": "sr-55892035",
+      "company": "가톨릭관동대학교 국제성모병원",
+      "title": "기능검사팀 유방·갑상선초음파실 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "sonographer"
+      ],
+      "topics": [
+        "sonographer"
+      ],
+      "regions": [
+        "인천"
+      ],
+      "location": "인천 서구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "공개 요약에 신입 제외 표기",
+      "employment": "계약직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-21T11:00:00+09:00",
+      "end": "2027-01-04T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "의료 초음파 실무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "기능검사팀 유방·갑상선초음파실 방사선사",
+      "qualifications": "경력무관과 신입 제외가 함께 표시되어 원문 확인 필요.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55892035"
+        }
+      ]
+    },
+    {
+      "id": "sr-55581176",
+      "vacancyKey": "sr-55581176",
+      "company": "맑은샘병원",
+      "title": "영상의학기술팀 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경남"
+      ],
+      "location": "경남 거제시",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-11-16T11:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학기술팀 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55581176"
+        }
+      ]
+    },
+    {
+      "id": "sr-55772351",
+      "vacancyKey": "sr-55772351",
+      "company": "수원 윌스기념병원",
+      "title": "혈관조영팀 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 수원시 팔달구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "1년 이상",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "자격요건"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-07T13:00:00+09:00",
+      "end": "2027-01-06T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "혈관조영팀 방사선사",
+      "qualifications": "공개 자격란에 방사선사 명시.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55772351"
+        }
+      ]
+    },
+    {
+      "id": "sr-55860508",
+      "vacancyKey": "sr-55860508",
+      "company": "부곡온천병원",
+      "title": "방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "경남"
+      ],
+      "location": "경남 창녕군",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-16T21:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55860508"
+        }
+      ]
+    },
+    {
+      "id": "sr-55857867",
+      "vacancyKey": "sr-55857867",
+      "company": "광주굿모닝병원",
+      "title": "영상의학과 방사선사",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "광주"
+      ],
+      "location": "광주 북구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "월 255만원(주 40시간)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-16T15:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "영상의학과 방사선사",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55857867"
+        }
+      ]
+    },
+    {
+      "id": "sr-55834088",
+      "vacancyKey": "sr-55834088",
+      "company": "듀켐바이오",
+      "title": "방사성의약품 제조 · 신촌세브란스병원 사업장",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "other"
+      ],
+      "topics": [
+        "other"
+      ],
+      "regions": [
+        "서울"
+      ],
+      "location": "서울 서대문구",
+      "grade": "미공개",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "정규직(수습 3개월)",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "RI",
+          "level": "우대"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-14T14:00:00+09:00",
+      "end": "2027-01-13T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "방사성의약품 제조 · 신촌세브란스병원 사업장",
+      "qualifications": "방사선과·임상병리학 전공 및 RI 일반면허 우대.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55834088"
+        }
+      ]
+    },
+    {
+      "id": "sr-55865231",
+      "vacancyKey": "sr-55865231",
+      "company": "세안기술",
+      "title": "원자력발전소 발전 정비",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "other"
+      ],
+      "topics": [
+        "other"
+      ],
+      "regions": [
+        "부산"
+      ],
+      "location": "부산 기장군",
+      "grade": "미공개",
+      "education": "전문대 이상(졸업예정 가능)",
+      "experience": "신입·경력(1~3년 표기)",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-17T09:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "원자력발전소 발전 정비",
+      "qualifications": "공학계열 우대. 자격 상세 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55865231"
+        }
+      ]
+    },
+    {
+      "id": "sr-55785111",
+      "vacancyKey": "sr-55785111",
+      "company": "시화병원",
+      "title": "초음파사 · 출산휴가 대체",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "sonographer"
+      ],
+      "topics": [
+        "sonographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 시흥시",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "3년 이상",
+      "employment": "기간제",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-08T14:00:00+09:00",
+      "end": "2027-01-07T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "의료 초음파 실무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "초음파사 · 출산휴가 대체",
+      "qualifications": "초음파 검사 실무경력 및 관련 직무 면허 소지. 면허 종류 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55785111"
+        }
+      ]
+    },
+    {
+      "id": "sr-55896580",
+      "vacancyKey": "sr-55896580",
+      "company": "판교메디피움",
+      "title": "초음파팀 소노그래퍼",
+      "category": "private",
+      "organisationType": "민간 의료기관",
+      "fields": [
+        "sonographer"
+      ],
+      "topics": [
+        "sonographer"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 성남시 분당구",
+      "grade": "미공개",
+      "education": "학력무관",
+      "experience": "경력",
+      "employment": "정규직·계약직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-21T17:00:00+09:00",
+      "end": "2027-01-20T23:59:00+09:00",
+      "detail": [],
+      "notes": "",
+      "relationType": "의료 초음파 실무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "초음파팀 소노그래퍼",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55896580"
+        }
+      ]
+    },
+    {
+      "id": "sr-55854247",
+      "vacancyKey": "sr-55854247",
+      "company": "지.티.에스(GTS)",
+      "title": "비파괴검사 신입·경력(평택)",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "ndt"
+      ],
+      "topics": [
+        "ndt"
+      ],
+      "regions": [
+        "경기남부"
+      ],
+      "location": "경기 평택시 포승읍",
+      "grade": "미공개",
+      "education": "무관(졸업예정 가능)",
+      "experience": "경력무관",
+      "employment": "정규직",
+      "salary": "면접 후 결정(금액 미공개)",
+      "licenses": [
+        {
+          "name": "RI",
+          "level": "우대"
+        },
+        {
+          "name": "PAUT",
+          "level": "우대"
+        }
+      ],
+      "posted": null,
+      "start": "2026-12-16T10:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "detail": [],
+      "notes": "안산과 별도 사업소. 고용24 안산·평택 통합 공고의 전체 인원은 사업소별 미배분.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "RT·UT·MT·PT·ECT 현장 비파괴검사",
+      "qualifications": "RT·UT·MT·PT·ECT 등 현장 비파괴검사. 안산과 별도 근무지이며 고용24 통합 인원은 사업소별 미배분.",
+      "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55854247"
+        },
+        {
+          "label": "사람인 고용주 상세",
+          "url": "https://www.saramin.co.kr/api/jobs/job/content?rec_idx=55854247"
+        }
+      ]
+    },
+    {
+      "id": "cnuh-308423-rad-a",
+      "vacancyKey": "cnuh-308423-rad-a",
+      "company": "충남대학교병원",
+      "title": "공무직 방사선사 A(전일제)",
+      "category": "public",
+      "organisationType": "국립대병원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "대전"
+      ],
+      "location": "대전",
+      "grade": "미공개",
+      "education": "학력무관(사람인)",
+      "experience": "미공개",
+      "employment": "공무직(전일제)",
+      "salary": "금액 미확인",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-12-28",
+      "start": "2026-12-28",
+      "end": "2027-01-11T17:00:00+09:00",
+      "detail": [],
+      "notes": "통합 모집인원은 직무 인원으로 사용하지 않음. 첨부 직접 열람 제한.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "공무직 방사선사 A(전일제)",
+      "qualifications": "방사선사 면허 필수. 보훈 및 장애 우대 기준은 모집요강 참조.",
+      "links": [
+        {
+          "label": "JOB-ALIO 기관 공고",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308423"
+        },
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55948968"
+        }
+      ]
+    },
+    {
+      "id": "cnuh-308424-rad-b",
+      "vacancyKey": "cnuh-308424-rad-b",
+      "company": "충남대학교병원",
+      "title": "방사선종양학과 계약직 방사선사 B",
+      "category": "public",
+      "organisationType": "국립대병원",
+      "fields": [
+        "radiographer"
+      ],
+      "topics": [
+        "radiographer"
+      ],
+      "regions": [
+        "대전"
+      ],
+      "location": "대전",
+      "grade": "계약직 4등급(보건분야)",
+      "education": "학력무관(사람인)",
+      "experience": "미공개",
+      "employment": "계약직",
+      "salary": "금액 미확인",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-12-28",
+      "start": "2026-12-28",
+      "end": "2027-01-11T17:00:00+09:00",
+      "detail": [],
+      "notes": "첨부 직접 열람 제한. 상세 직무와 인원은 외부 공개 공고문 재게시본으로 보완.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": 1,
+      "duties": "방사선치료 및 모의치료, 장비 점검·정도관리",
+      "qualifications": "방사선사 면허 필수. 보훈 및 장애 우대 기준은 모집요강 참조.",
+      "links": [
+        {
+          "label": "JOB-ALIO 기관 공고",
+          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308424"
+        },
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55949001"
+        },
+        {
+          "label": "공고문 재게시 상세",
+          "url": "https://kojob.net/jobs/job-f72b7d44801fab7cc039272e"
+        }
+      ],
+      "openingsNote": "공개 공고문 재게시 본문에서 직무별 인원 확인."
+    },
+    {
+      "id": "hosan-2017843-rad",
+      "vacancyKey": "hosan-2017843-rad",
+      "company": "호산대학교",
+      "title": "방사선과 교육연구 전임조교수(비정년트랙)",
+      "category": "private",
+      "organisationType": "전문대학",
+      "fields": [
+        "faculty"
+      ],
+      "topics": [
+        "faculty"
+      ],
+      "regions": [
+        "경북"
+      ],
+      "location": "경북 경산시 하양읍",
+      "grade": "전임조교수",
+      "education": "방사선학 석사 이상(2027년 2월 취득 예정 포함)",
+      "experience": "관련 강의 및 의료기관·방사선 산업체 경력 각 2년 이상. 공통 임상경력 조항 별도.",
+      "employment": "비정년 전임교원(1년 단위 연봉계약제)",
+      "salary": "연봉계약제(금액 미공개)",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "필수"
+        },
+        {
+          "name": "RI",
+          "level": "필수"
+        }
+      ],
+      "posted": "2026-12-30",
+      "start": "2026-12-30",
+      "end": "2027-01-13T15:00:00+09:00",
+      "detail": [],
+      "notes": "대학 초빙문을 JOBS·진학프로 공개본으로 대조. 대학 홈페이지 직접 원문 접근 제한. 모집표 0명은 인원 미확인.",
+      "relationType": "관련 분야 직접 직무",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "방사선과 교육연구 전임조교수(비정년트랙)",
+      "qualifications": "방사선사·RI 일반면허 모두 필수. 공통 요건에 관련 산업체 임상경력 3년 이상 표기.",
+      "links": [
+        {
+          "label": "JOBS 대학 초빙문",
+          "url": "https://jobs.ac.kr/recruit-detail/2017843"
+        },
+        {
+          "label": "진학프로 대학 초빙문",
+          "url": "https://www.jinhakpro.com/recruit/52742"
+        }
+      ]
+    },
+    {
+      "id": "jk-50498828",
+      "vacancyKey": "jk-50498828",
+      "company": "한국플로젠",
+      "title": "원전 부산사업소 기술·기자재 영업",
+      "category": "private",
+      "organisationType": "기업",
+      "fields": [
+        "other"
+      ],
+      "topics": [
+        "other"
+      ],
+      "regions": [],
+      "location": "원자력 발전소 부산사업소(세부 위치 미확인)",
+      "grade": "미공개",
+      "education": "미공개",
+      "experience": "경력무관",
+      "employment": "정규직(수습 3개월)",
+      "salary": "금액 미확인",
+      "licenses": [],
+      "posted": null,
+      "start": "2026-12-07",
+      "end": "2027-02-04",
+      "detail": [],
+      "notes": "",
+      "relationType": "원전 기자재 기술영업",
+      "checked": "2027-01-02",
+      "status": "open",
+      "verification": "공개 기관 또는 고용주 등록 상세 확인",
+      "openings": null,
+      "duties": "원전 부산사업소 기술·기자재 영업",
+      "qualifications": "공개 상세의 세부 면허 요건 미확인.",
+      "links": [
+        {
+          "label": "잡코리아 고용주 공고",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498828"
+        }
+      ]
+    },
     {
       "id": "smc-2026hac10039",
       "vacancyKey": "smc-2026hac10039",
@@ -615,7 +1774,7 @@
       "notes": "통합 6명 중 기술-1만 수록, 분야별 인원·계약기간 및 상세 직무 미확인. 첨부 PDF 접근 실패. 법령의 면허 선택지는 현행 법 제84조 제2항과 시행령에서 확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-28",
-      "status": "open",
+      "status": "closed",
       "verification": "JOB-ALIO 기술-1 자격·대전 근무 확인, 인재채움뱅크 마감시각 및 국가법령정보센터 대조",
       "openings": null,
       "duties": "방사선안전관리 관련 기술-1 모집(상세 업무 첨부 확인)",
@@ -1000,7 +2159,7 @@
       "detail": [],
       "notes": "공고 제목 및 공개 요약 확인. 주 5일 09:00~18:00. 상세 면허 조건 원문 확인.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "status": "open",
       "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인 | 12/28 공개 공고의 접수기간 재대조(첨부 재검증 아님)",
       "openings": null,
@@ -1410,9 +2569,9 @@
       "start": "2026-12-16T10:00:00+09:00",
       "end": "2027-01-15T23:59:00+09:00",
       "detail": [],
-      "notes": "고용주 상세 본문 확인. 최종 접수 여부 원문 확인. | 12/28 잡코리아 동일 안산 직무 12/21~1/21 추가 확인. 사람인 1/15와 차이 있어 기존 빠른 마감 유지.",
+      "notes": "고용주 상세 본문 확인. 최종 접수 여부 원문 확인. | 12/28 잡코리아 동일 안산 직무 12/21~1/21 추가 확인. 사람인 1/15와 차이 있어 기존 빠른 마감 유지. | 고용24 양 사업소 통합 안내에는 1/7 안산시 채용행사 및 1/27까지 접수 표기. 고용24 요약 연봉 2,900~3,200만원과 본문 2,800~3,100만원 상충. 전체 모집 5명은 사업소별 미배분.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "status": "open",
       "verification": "기존 사람인 및 잡코리아 고용주 공개 요약·접수기간 대조",
       "openings": null,
@@ -1426,6 +2585,10 @@
         {
           "label": "잡코리아 고용주 공고",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571723"
+        },
+        {
+          "label": "고용24 안산·평택 채용행사 안내",
+          "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KJKP002612210011"
         }
       ]
     },
@@ -1454,11 +2617,11 @@
       "licenses": [],
       "posted": null,
       "start": "2026-11-30T09:00:00+09:00",
-      "end": "2026-12-30T23:59:00+09:00",
+      "end": "2027-01-29T23:59:00+09:00",
       "detail": [],
-      "notes": "세부 조건은 공고 원문에서 확인.",
+      "notes": "세부 조건은 공고 원문에서 확인. | 2027-01-02 동일 공고 번호의 마감 연장 확인. 종전 2026-12-30.",
       "relationType": "관련 분야 직접 직무",
-      "checked": "2026-12-24",
+      "checked": "2027-01-02",
       "status": "open",
       "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
       "openings": null,
@@ -1506,7 +2669,7 @@
       "notes": "공식 목록 및 메디컬잡 모집표 대조. 하루 5시간 및 월 2회 주말근무. 공식 개별 상세 미확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-24",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 공식 또는 고용주 채용 공고의 접수일 및 공개 모집조건 확인",
       "openings": null,
       "duties": "건강증진센터 영상의학검사",
@@ -2058,7 +3221,7 @@
       "notes": "확인되지 않은 세부 조건은 원문 확인 필요.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "verification": "공식 기관 공고 또는 고용주 등록 상세 확인. 동강대는 JOBS 게재 모집표 전문 확인.",
       "openings": 1,
       "id": "bsm-671-rad",
@@ -2193,7 +3356,7 @@
       "notes": "확인되지 않은 세부 조건은 원문 확인 필요.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-29",
-      "status": "open",
+      "status": "closed",
       "verification": "사람인 상세 진주 근무·1/1 마감 재확인",
       "openings": null,
       "id": "sr-55732295",
@@ -4307,7 +5470,7 @@
       "notes": "",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-07",
-      "status": "open",
+      "status": "closed",
       "verification": "기관 공식 또는 고용주 등록 공개 공고 및 접수기간 확인.",
       "openings": null,
       "openingsNote": "해당 모집 인원 미공개.",
@@ -4562,7 +5725,7 @@
       "notes": "",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-30",
-      "status": "open",
+      "status": "closed",
       "verification": "사람인 상세 재확인 (2026-12-13).",
       "openings": null,
       "openingsNote": "해당 모집 인원 미공개.",
@@ -4657,7 +5820,7 @@
       "notes": "통합 채용에서 관련 직무 분리. 분야별 급여와 업무는 제휴 공개 요약으로 확인. 원문 이미지·직무별 자격·TO 미확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-07",
-      "status": "open",
+      "status": "closed",
       "verification": "기관 공식 또는 고용주 등록 공개 공고 및 접수기간 확인.",
       "openings": null,
       "openingsNote": "해당 모집 인원 미공개.",
@@ -4704,7 +5867,7 @@
       "notes": "통합 채용에서 관련 직무 분리. 분야별 급여와 업무는 제휴 공개 요약으로 확인. 원문 이미지·직무별 자격·TO 미확인.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-12-07",
-      "status": "open",
+      "status": "closed",
       "verification": "기관 공식 또는 고용주 등록 공개 공고 및 접수기간 확인.",
       "openings": null,
       "openingsNote": "해당 모집 인원 미공개.",
@@ -5308,7 +6471,7 @@
         }
       ],
       "checked": "2026-12-28",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "NISP 인천 상세 본문에 해당 모집 1명 명시.",
       "verification": "NISP 공개 목록 재확인, 개별 상세 재열람 제한으로 기존 상세 보존. | 12/28 공개 공고의 접수기간 재대조(첨부 재검증 아님)"
@@ -5461,7 +6624,7 @@
         }
       ],
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "openings": 3,
       "openingsNote": "NISP 고용주 상세의 서울 모집 3명. 인천은 별도 게시.",
       "verification": "NISP 공개 목록 재확인, 개별 상세 재열람 제한으로 기존 상세 보존."
@@ -7139,7 +8302,7 @@
       "posted": "2026-12-01",
       "start": "2026-12-01",
       "end": null,
-      "checked": "2026-12-28",
+      "checked": "2027-01-02",
       "status": "open",
       "openings": null,
       "openingsNote": "원문의 ‘0명’은 확정 인원 미확인.",
@@ -7188,7 +8351,7 @@
       "posted": "2026-12-01",
       "start": "2026-12-01",
       "end": null,
-      "checked": "2026-12-28",
+      "checked": "2027-01-02",
       "status": "open",
       "openings": null,
       "openingsNote": "원문의 ‘0명’은 확정 인원 미확인.",
@@ -7344,7 +8507,7 @@
       "start": "2026-11-30T09:00:00+09:00",
       "end": "2026-12-30T23:59:00+09:00",
       "checked": "2026-12-24",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인.",
       "detail": [],
@@ -7731,7 +8894,7 @@
       "start": "2026-11-30T16:00:00+09:00",
       "end": "2026-12-30T23:59:00+09:00",
       "checked": "2026-12-03",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인.",
       "detail": [],
@@ -7860,7 +9023,7 @@
       "start": "2026-11-30T14:00:00+09:00",
       "end": "2026-12-30T23:59:00+09:00",
       "checked": "2026-12-29",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "직무별 확정 인원 미확인.",
       "detail": [],
@@ -8050,7 +9213,7 @@
       "start": "2026-11-30",
       "end": "2026-12-30",
       "checked": "2026-12-01",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "공고상 확정 모집인원 미확인.",
       "verification": "고용주 등록 잡코리아 원문의 공개 구조화 조건과 접수기간 확인. 이미지 세부 요강의 면허·인원은 미확인.",
@@ -8524,7 +9687,7 @@
       ],
       "posted": null,
       "checked": "2026-12-06",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "detail": [],
       "notes": "동일 병원·영상의학팀 신규 게재를 병합. 기존 12/23, 후속 잡코리아 공고 12/31 마감. 기존 고유 ID와 시작일 및 기존 공개 인원 보존.",
@@ -11499,7 +12662,7 @@
       ],
       "notes": "동일 사업장·직무 재공고. 이전 접수 이력 sr-55404650와 같은 모집으로 연결해 인원을 한 번만 집계. 11/30 동일 지역 RI 안전관리자 재등록. 기존 안내 2026-12-18, 최신 등록 12/30 마감.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-12-29",
       "verification": "공개 상세 재조회, 확인되지 않은 세부조건은 기존 기록 유지.",
@@ -13418,7 +14581,7 @@
       "grade": "사원·주임",
       "status": "open",
       "detail": [],
-      "checked": "2026-11-17",
+      "checked": "2027-01-02",
       "verification": "기업 등록 공고 확인",
       "jobType": "safety",
       "fields": [
@@ -14225,7 +15388,7 @@
       "grade": "사원·주임",
       "status": "open",
       "detail": [],
-      "checked": "2026-12-30",
+      "checked": "2027-01-02",
       "verification": "사람인 재공고 SRI 필수 및 1/26 마감 재확인",
       "fields": [
         "radiation",
@@ -15813,7 +16976,7 @@
       "licenses": [],
       "notes": "제목은 신한울 현장, 근무지 필드는 남양주시로 상이해 배치 확인 필요. 같은 회사·직무의 다른 등록 공고를 한 항목으로 병합했습니다. 사람인 등록본에는 2027/1/3 23:59까지, NISP에는 12/31까지로 기재. 지원처별 기한 확인 필요.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-20",
       "verification": "NISP 목록 · 기업 등록 사람인 접수기한 대조.",
@@ -15854,7 +17017,7 @@
       "licenses": [],
       "notes": "원전 분야 기업의 기타 직무입니다. 해당 배선 프로젝트가 원전 전담인지는 미표시. 제목은 정규·계약직, 고용형태 필드는 정규직으로 상이합니다.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-19",
       "verification": "NISP 기업 등록 상세·조건·관련성 확인 · 11/19 NISP 기업 등록 상세 재확인",
@@ -15896,7 +17059,7 @@
       "licenses": [],
       "notes": "",
       "grade": "팀원·PL",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-11-19",
       "verification": "NISP 기업 등록 상세·조건·관련성 확인 · 11/19 NISP 기업 등록 상세 재확인",
@@ -16442,7 +17605,7 @@
       ],
       "notes": "같은 건물 금가 공고와 고용주·근무 층이 달라 별도로 수록했습니다. 11/30 동일 지역 RI 안전관리자 재등록. 기존 안내 2026-12-28, 최신 등록 12/30 마감.",
       "grade": "미공개",
-      "status": "open",
+      "status": "closed",
       "detail": [],
       "checked": "2026-12-29",
       "verification": "기업 등록 공개 색인에서 부천·RI 직무·12/30 마감 확인. 본문 열람 제한으로 기존 세부 조건을 보존. / 12/14: 고용주 등록 상세 또는 JOB-ALIO에서 접수기간 및 공개 조건 재확인.",
@@ -18842,7 +20005,7 @@
         "sonographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개",
       "relatedTopics": [
@@ -20088,19 +21251,19 @@
       "salary": "면접 후 결정",
       "posted": null,
       "start": "2026-11-16T15:00:00+09:00",
-      "end": "2026-12-16T23:59:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
       "duties": "세란병원 종합검진센터 영상의학과 방사선사 채용공고",
       "qualifications": "필수·우대 면허 및 검사·개발 경험의 세부 조건은 원문을 확인하세요.",
       "licenses": [],
       "detail": [],
-      "notes": "",
+      "notes": "2027-01-02 동일 공고 번호의 마감 연장 확인. 종전 2026-12-16.",
       "links": [
         {
           "label": "사람인 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55584563"
         }
       ],
-      "checked": "2026-11-17",
+      "checked": "2027-01-02",
       "verification": "기업 등록 공고의 접수기간·공개 요약조건 확인 · 이미지 등 상세 본문 일부 확인 제한",
       "fields": [
         "radiographer"
@@ -20109,7 +21272,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "closed",
+      "status": "open",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -20978,7 +22141,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개"
     },
@@ -22156,7 +23319,7 @@
         "sonographer"
       ],
       "relationType": "초음파 검사 보조·접수 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "해당 직무의 확정 모집인원 미공개",
       "vacancyKey": "sr-55553504"
@@ -24098,7 +25261,7 @@
         "ic"
       ],
       "relationType": "X-ray·C-arm 시스템 검증 · 방사선사 면허 우대",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인",
       "relatedTopics": [
@@ -24911,27 +26074,31 @@
         "서울"
       ],
       "location": "서울 금천구",
-      "education": "대졸(2,3년) 이상 (예정자가능)",
-      "experience": "신입/경력 1년~3년",
-      "employment": "정규직 (수습기간) 6개월",
+      "education": "전문대 이상",
+      "experience": "신입·경력(1~3년 표기)",
+      "employment": "정규직",
       "grade": "면접 후 결정",
-      "salary": "면접 후 결정",
+      "salary": "면접 후 결정(금액 미공개)",
       "posted": null,
-      "start": "2026-11-03T17:00:00+09:00",
-      "end": "2026-12-03T23:59:00+09:00",
+      "start": "2026-12-17T10:00:00+09:00",
+      "end": "2027-01-16T23:59:00+09:00",
       "duties": "[비파괴검사원] 산업시설에서 근무할 이공계 전공자 모집",
-      "qualifications": "모집분야별 필수·우대 면허와 실무경험은 원문에서 확인하세요.",
+      "qualifications": "공학계열 우대. 필수 면허 세부 조건 미확인.",
       "licenses": [],
       "detail": [],
-      "notes": "",
+      "notes": "종전 접수 2026-11-03~2026-12-03. 2027-01-02 후속 등록 통합.",
       "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55865533"
+        },
         {
           "label": "기업 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55472619"
         }
       ],
-      "checked": "2026-11-17",
-      "verification": "등록 원문의 접수기간·공개 조건 확인 · 상세 본문 확인",
+      "checked": "2027-01-02",
+      "verification": "동일 고용주·동일 직무의 후속 등록과 접수기간 대조.",
       "fields": [
         "nuclear",
         "quality",
@@ -24941,7 +26108,7 @@
         "ndt"
       ],
       "relationType": "원전 관련 기업의 산업시설 비파괴검사",
-      "status": "closed",
+      "status": "open",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인",
       "relatedTopics": [
@@ -25379,7 +26546,7 @@
         "sonographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": 1,
       "openingsNote": "같은 회사·근무지·동일 접수기간의 잡코리아 원문에 1명 명시.",
       "relatedTopics": [
@@ -25482,7 +26649,7 @@
         "sonographer"
       ],
       "relationType": "의료용 초음파 장비 임상지원",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인",
       "vacancyKey": "sr-55532546"
@@ -25565,7 +26732,7 @@
         "sonographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -26816,27 +27983,36 @@
         "서울"
       ],
       "location": "서울 영등포구",
-      "education": "대졸(2,3년) 이상 (예정자가능)",
-      "experience": "경력무관 (신입포함)",
+      "education": "전문대 이상",
+      "experience": "경력무관",
       "employment": "정규직",
       "grade": "미공개",
-      "salary": "면접 후 결정",
+      "salary": "면접 후 결정(금액 미공개)",
       "posted": null,
-      "start": "2026-10-20T08:00:00+09:00",
-      "end": "2026-12-19T23:59:00+09:00",
+      "start": "2026-12-21T09:00:00+09:00",
+      "end": "2027-01-20T23:59:00+09:00",
       "duties": "[한국의료재단] 방사선사 채용공고",
-      "qualifications": "모집분야별 필수·우대 면허와 실무경험은 원문에서 확인하세요.",
-      "licenses": [],
+      "qualifications": "공개 자격란에 방사선사 면허증 명시.",
+      "licenses": [
+        {
+          "name": "방사선사",
+          "level": "자격요건"
+        }
+      ],
       "detail": [],
-      "notes": "",
+      "notes": "종전 접수 2026-10-20~2026-12-19. 2027-01-02 후속 등록 통합.",
       "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55889100"
+        },
         {
           "label": "기업 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55336929"
         }
       ],
-      "checked": "2026-11-17",
-      "verification": "등록 원문의 접수기간·공개 조건 확인 · 상세 본문 확인",
+      "checked": "2027-01-02",
+      "verification": "동일 고용주·동일 직무의 후속 등록과 접수기간 대조.",
       "fields": [
         "radiographer"
       ],
@@ -26844,7 +28020,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "closed",
+      "status": "open",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -27541,7 +28717,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "open",
+      "status": "closed",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -28169,27 +29345,31 @@
         "서울"
       ],
       "location": "서울 강남구",
-      "education": "대졸(2,3년) 이상",
-      "experience": "경력무관 (신입포함)",
-      "employment": "계약직 1년",
+      "education": "전문대 이상",
+      "experience": "경력무관",
+      "employment": "오전 계약직",
       "grade": "사원",
-      "salary": "연봉 3,000 만원 (주 30시간)",
+      "salary": "연봉 3,000만원(주 30시간)",
       "posted": null,
-      "start": "2026-10-15T14:00:00+09:00",
-      "end": "2026-12-14T23:59:00+09:00",
+      "start": "2026-12-16T13:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
       "duties": "[삼성역] (의)미래의료재단 방사선사 채용 (오전직충원)",
       "qualifications": "모집분야별 필수·우대 면허와 실무경험은 원문에서 확인하세요.",
       "licenses": [],
       "detail": [],
-      "notes": "",
+      "notes": "종전 접수 2026-10-15~2026-12-14. 2027-01-02 후속 등록 통합.",
       "links": [
+        {
+          "label": "사람인 고용주 공고",
+          "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55856615"
+        },
         {
           "label": "기업 등록 원문·지원",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55300348"
         }
       ],
-      "checked": "2026-11-17",
-      "verification": "등록 원문의 접수기간·공개 조건 확인 · 상세 본문 확인",
+      "checked": "2027-01-02",
+      "verification": "동일 고용주·동일 직무의 후속 등록과 접수기간 대조.",
       "fields": [
         "radiographer"
       ],
@@ -28197,7 +29377,7 @@
         "radiographer"
       ],
       "relationType": "관련 분야 직접 직무",
-      "status": "closed",
+      "status": "open",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인"
     },
@@ -30646,20 +31826,24 @@
         "서울"
       ],
       "location": "서울 강남구",
-      "education": "고졸 이상",
-      "experience": "경력무관 (신입포함)",
-      "employment": "정규직 (수습기간) 3개월",
+      "education": "미확인",
+      "experience": "경력무관",
+      "employment": "정규직(수습 3개월)",
       "grade": "면접 후 결정",
-      "salary": "시급 10,320원",
+      "salary": "금액 미확인",
       "posted": null,
-      "start": "2026-11-13T15:00:00+09:00",
-      "end": "2026-12-13T23:59:00+09:00",
+      "start": "2026-12-22",
+      "end": "2027-01-22",
       "duties": "삼성서울병원 내 RP센터의 방사성의약품 운반. 임원 수행기사와 다른 직무.",
-      "qualifications": "고졸 이상, 경력무관. 1종 운전면허 우대.",
+      "qualifications": "최신 등록의 세부 면허 및 학력 미확인.",
       "licenses": [],
       "detail": [],
-      "notes": "삼성서울병원 방사성의약품 운반 채용을 같은 항목에 병합.",
+      "notes": "삼성서울병원 방사성의약품 운반 채용을 같은 항목에 병합. | 종전 접수 2026-11-13~2026-12-13. 2027-01-02 후속 등록 통합.",
       "links": [
+        {
+          "label": "잡코리아 고용주 공고",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50580181"
+        },
         {
           "label": "잡코리아 고용주 원문·지원",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50360619"
@@ -30669,8 +31853,8 @@
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55568041"
         }
       ],
-      "checked": "2026-12-02",
-      "verification": "고용주 원문과 기존 등록을 대조.",
+      "checked": "2027-01-02",
+      "verification": "동일 고용주·동일 직무의 후속 등록과 접수기간 대조.",
       "fields": [
         "radiation",
         "isotope",
@@ -30680,7 +31864,7 @@
         "safety"
       ],
       "relationType": "방사성의약품 운반 · 안전관리 인접 직무",
-      "status": "closed",
+      "status": "open",
       "openings": null,
       "openingsNote": "분야별 확정 모집인원 미확인",
       "vacancyKey": "sr-55568041"
@@ -32391,7 +33575,7 @@
       "notes": "채용 시 조기 마감. 본사 주소와 실제 근무지 구분.",
       "relationType": "관련 분야 직접 직무",
       "checked": "2026-11-19",
-      "status": "open",
+      "status": "closed",
       "verification": "공개 원문 접수기간·직무 확인",
       "openings": null,
       "openingsNote": "해당 분야 확정 모집인원 미확인",
@@ -32495,11 +33679,11 @@
     },
     {
       "name": "포항가속기연구소",
-      "url": "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
-      "state": "확인 제한",
-      "note": "공식 목록 검색 색인은 반환되었으나 본문 열람 제한.",
-      "checked": "2026-12-28",
-      "lastAttempted": "2026-12-30"
+      "url": "https://pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+      "state": "일부",
+      "note": "공식 목록 첫 페이지에서 기존 위촉 2건 진행 확인.",
+      "checked": "2027-01-02",
+      "lastAttempted": "2027-01-02"
     },
     {
       "name": "한국원자력의학원",
@@ -32567,11 +33751,11 @@
     },
     {
       "name": "JOB-ALIO",
-      "url": "https://job.alio.go.kr/recruitview.do?idx=308316",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308423",
       "state": "일부",
-      "note": "KINAC 연구직 본문, IBS 308085·308245 및 일산병원 상세 확인. KINAC·IBS 별정직 첨부 접근 실패.",
-      "checked": "2026-12-28",
-      "lastAttempted": "2026-12-28"
+      "note": "충남대학교병원 A·B 기관 공고 확인. 일부 첨부 직접 열람 제한.",
+      "checked": "2027-01-02",
+      "lastAttempted": "2027-01-02"
     },
     {
       "name": "원자력안전위원회",
@@ -32647,19 +33831,19 @@
     },
     {
       "name": "사람인",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55897018",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55895228",
       "state": "일부",
-      "note": "마디사랑병원·탄탄병원·안산 사랑의병원·위더스케어 및 일부 기존 상세 확인.",
-      "checked": "2026-12-30",
-      "lastAttempted": "2026-12-30"
+      "note": "방사선안전·비파괴·방사선사·초음파사 고용주 상세 일부 확인.",
+      "checked": "2027-01-02",
+      "lastAttempted": "2027-01-02"
     },
     {
       "name": "잡코리아",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588705",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50580181",
       "state": "일부",
-      "note": "대우병원 및 예일헬스케어 고용주 상세 확인.",
-      "checked": "2026-12-30",
-      "lastAttempted": "2026-12-30"
+      "note": "듀켐바이오 운반 및 한국플로젠 기술영업 공개 상세 확인.",
+      "checked": "2027-01-02",
+      "lastAttempted": "2027-01-02"
     },
     {
       "name": "인크루트",
@@ -32671,11 +33855,11 @@
     },
     {
       "name": "고용24",
-      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K152412612220010",
+      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KJKP002612210011",
       "state": "일부",
-      "note": "삼산병원 사용자 등록 공고 자격·임금 확인.",
-      "checked": "2026-12-30",
-      "lastAttempted": "2026-12-30"
+      "note": "지.티.에스 통합 채용행사 공고 확인.",
+      "checked": "2027-01-02",
+      "lastAttempted": "2027-01-02"
     },
     {
       "name": "BRIC",
@@ -32687,11 +33871,11 @@
     },
     {
       "name": "JOBS.ac.kr",
-      "url": "https://jobs.ac.kr/recruit-detail/2002490",
+      "url": "https://jobs.ac.kr/recruit-detail/2017843",
       "state": "일부",
-      "note": "포항가속기연구소 및 중앙보훈병원 기존 공고 대조.",
-      "checked": "2026-12-15",
-      "lastAttempted": "2026-12-15"
+      "note": "호산대학교 방사선과 모집표 공개 본문 확인.",
+      "checked": "2027-01-02",
+      "lastAttempted": "2027-01-02"
     },
     {
       "name": "RND JOB",
@@ -33002,15 +34186,32 @@
     }
   ],
   "addedThisUpdate": [
-    "smc-2026hac10039",
-    "jk-50543260",
-    "sr-55897018",
-    "sr-55903259",
-    "work24-K152412612220010",
-    "sr-55842334",
-    "msu-6015-rad",
-    "msu-6018-rad",
-    "sr-55874572"
+    "sr-55754954",
+    "sr-55773905",
+    "sr-55798212",
+    "sr-55786676",
+    "sr-55755586",
+    "sr-55903271",
+    "sr-55545496",
+    "sr-55645522",
+    "sr-55901087",
+    "sr-55829526",
+    "sr-55795304",
+    "sr-55834459",
+    "sr-55892035",
+    "sr-55581176",
+    "sr-55772351",
+    "sr-55860508",
+    "sr-55857867",
+    "sr-55834088",
+    "sr-55865231",
+    "sr-55785111",
+    "sr-55896580",
+    "sr-55854247",
+    "cnuh-308423-rad-a",
+    "cnuh-308424-rad-b",
+    "hosan-2017843-rad",
+    "jk-50498828"
   ],
   "exclusions": [
     {
@@ -33071,15 +34272,20 @@
       "name": "목포과학대학교 · 방사선과 초빙교원",
       "url": "https://www.msu.ac.kr/base/board/read?boardManagementNo=1315&boardNo=6018&menuLevel=3&menuNo=252&page=1",
       "result": "공중보건학·핵의학 초빙 1명. 1/4 10시~1/11 10시. 날짜·요일 상충 기록."
+    },
+    {
+      "name": "호산대학교 · 방사선과 교육연구 전임조교수",
+      "url": "https://jobs.ac.kr/recruit-detail/2017843",
+      "result": "1/13 15:00 마감. 방사선사·RI 필수, 인원 미공개."
     }
   ],
   "facultyUpdate": {
-    "checked": "2026-12-30",
-    "added": 2,
-    "open": 0,
+    "checked": "2027-01-02",
+    "added": 1,
+    "open": 1,
     "upcoming": 2,
     "closed": 17,
-    "note": "목포과학대학교 방사선과 전임·초빙 원문 확인 및 기존 접수기한 경과 반영."
+    "note": "호산대 방사선과 초빙 전문 대조."
   },
   "automation": {
     "enabled": true,
@@ -33337,307 +34543,340 @@
       "reposts": 2,
       "rechecked": 8,
       "note": "10개 분야 복합·후속 질의 67개. 기관·고용주 공개 상세 및 기록상 접수 마감 반영. 신규 9건 중 접수 예정 2건."
+    },
+    {
+      "date": "2027-01-02",
+      "type": "partial-cross-field-review",
+      "added": 26,
+      "changed": 7,
+      "closed": 29,
+      "reposts": 4,
+      "rechecked": 12,
+      "note": "10개 분야 질의 51개. 기관·고용주 상세 일부 대조. 마감 이력 및 동일 모집 통합 반영."
     }
   ],
   "trendStart": "2026-10-01",
   "searchAudit": {
-    "date": "2026-12-30",
+    "date": "2027-01-02",
     "type": "partial-cross-field-review",
     "keywordDictionarySize": 200,
     "independentKeywordsSearched": 0,
-    "queryCount": 67,
+    "queryCount": 51,
     "queries": [
       {
-        "query": "채용 방사선안전관리자 RI SRI 2026 12월 2027 1월 채용 공고"
+        "query": "방사선안전관리자 SRI RI 채용 2027 1월 2일 방사선관리기술사"
       },
       {
-        "query": "2026 12월 2027 1월 가속기 원자력 연구원 채용 공고 방사선 2027"
+        "query": "원자력 SMR 안전해석 인허가 2027 1 2 채용"
       },
       {
-        "query": "방사선안전관리자 방사선취급감독자 SRI 2027년 1월 채용 site:saramin.co.kr"
+        "query": "포항 방사광 가속기 빔라인 2027 1월 채용 오창 IBS"
       },
       {
-        "query": "방사성동위원소 RI 채용 방사선안전 차폐 2027 1월 site:jobkorea.co.kr"
+        "query": "방사성의약품 방사화학 검출기 연구원 2027년 1월 채용"
       },
       {
-        "query": "방사선안전관리 방사선관리기술사 2026.12.30 2027.01 채용"
+        "query": "원전 I&C 계측제어 채용 2027 1월"
       },
       {
-        "query": "원자력 안전해석 SMR 인허가 열수력 채용 2027년 1월 2026년 12월"
+        "query": "비파괴검사 NDT 2027년 1월 채용 PAUT RT UT"
       },
       {
-        "query": "site:job.alio.go.kr 2027 원자력 채용 한국원자력연구원 KINS KINAC 2026.12"
+        "query": "방사선사 채용 2027년 1월 2일 1월 병원"
       },
       {
-        "query": "원자력 방사성폐기물 제염 해체 QA 채용 2027 1월"
+        "query": "초음파사 심장초음파 소노그래퍼 2027년 1월 채용"
       },
       {
-        "query": "가속기 빔라인 초고진공 RF 채용 2027 1월 포항가속기연구소"
+        "query": "원전 사업관리 기술영업 2027년 1월 채용"
       },
       {
-        "query": "중이온가속기 사이클로트론 가속기 운영 채용 2026 12월 2027 1월"
+        "query": "방사선학과 교수 초빙 2027년 1월 접수 방사선과"
       },
       {
-        "query": "site:kbsi.re.kr 오창 방사광가속기 채용 2027 1월"
+        "query": "2027 1월 방사선사 채용 12월 31일 1월 7일 병원"
       },
       {
-        "query": "방사성의약품 방사화학 연구원 채용 2027년 1월"
+        "query": "2027.01.13 방사선사 채용 병원"
       },
       {
-        "query": "중성자 핵융합 검출기 의학물리 박사후 연구원 채용 2026.12 2027.01"
+        "query": "2027.01.15 방사선사 채용 영상의학과"
       },
       {
-        "query": "site:job.alio.go.kr 핵융합 기초과학 연구원 2027 채용 12월 1월"
+        "query": "2027.01.12 초음파사 채용 병원"
       },
       {
-        "query": "원전 계측제어 I&C 원전 소프트웨어 V&V 채용 2027 1월"
+        "query": "2027.01.15 비파괴검사원 채용"
       },
       {
-        "query": "방사선 계측 검출기 펌웨어 원전 PLC DCS 채용 2027.01"
+        "query": "2027년 1월 원자력 연구원 채용 site:job.alio.go.kr"
       },
       {
-        "query": "site:nisp.kr 계측제어 채용 2027 1월"
+        "query": "충남대학교병원 2027년 1월 공무직 방사선사 A 계약직 방사선사 B 채용공고"
       },
       {
-        "query": "비파괴검사 방사선투과검사 초음파탐상 채용 2027 1월 site:saramin.co.kr"
+        "query": "대청병원 인재채용 심장초음파사 2026 12월 2027 1월"
       },
       {
-        "query": "비파괴검사 NDT PAUT 품질 채용 2027 1월 site:jobkorea.co.kr"
+        "query": "2027년 상반기 KINS 계측제어 채용 한국원자력안전기술원"
       },
       {
-        "query": "비파괴검사 채용 2027 1월 site:work24.go.kr"
+        "query": "고려검사기술 부산 방사선안전관리자 RI SRI 2027 1월"
       },
       {
-        "query": "방사선사 CT MRI 영상의학부 채용 2026.12.30 2027.01 병원"
+        "query": "2027 1월 원자력 인허가 해체 방폐물 site:nisp.kr 채용"
       },
       {
-        "query": "방사선사 채용 2027년 1월 site:saramin.co.kr"
+        "query": "2027.01 가속기 빔라인 박사후 연구원 채용 IBS 포항"
       },
       {
-        "query": "방사선사 핵의학 방사선종양학과 채용 2027 1월 site:job.alio.go.kr"
+        "query": "2027 1월 채용 핵융합 방사화학 의학물리 연구직"
       },
       {
-        "query": "초음파사 심장초음파 혈관초음파 채용 2027년 1월 병원"
+        "query": "2027.01 방사선사 교수 호산대학교 2027 교원 초빙"
       },
       {
-        "query": "초음파사 소노그래퍼 채용 2027 1월 site:saramin.co.kr"
+        "query": "심장초음파사 혈관초음파사 2027.01 채용 site:work24.go.kr"
       },
       {
-        "query": "초음파 방사선사 채용 2027.01 site:jobkorea.co.kr"
+        "query": "비파괴검사 2027.01 채용 site:work24.go.kr"
       },
       {
-        "query": "원전 사업관리 영업 채용 2027 1월"
+        "query": "원전 계측제어 I&C V&V 2027.01 채용"
       },
       {
-        "query": "의료영상 초음파 어플리케이션 스페셜리스트 채용 2027 1월"
+        "query": "원전 사업관리 품질 기술영업 2027.01 채용"
       },
       {
-        "query": "방사선 의료장비 기술영업 채용 2027년 1월"
+        "query": "호산대학교 방사선과 2026.12.30 전임교원 초빙 site:hosan.ac.kr"
       },
       {
-        "query": "방사선학과 원자력공학 교수 초빙 2027년 1월 접수 site:jobs.ac.kr"
+        "query": "충남대학교병원 2027년 1월 계약직 직원 채용공고 site:job.alio.go.kr 308"
       },
       {
-        "query": "방사선학과 교원 초빙 2027.01 2026.12 대학교 강사 겸임"
+        "query": "대청종합병원 심장초음파사 경력 55941699 2026 채용"
       },
       {
-        "query": "원자력공학 방사선학 교수초빙 2027 1월 site:hibrain.net"
+        "query": "방사선안전 채용 2027.01 SRI RI 마감 사람인 12월 30일 31일 1월"
       },
       {
-        "query": "채용 방사선사 2027.01.15 병원 영상의학과"
+        "query": "에너지 원자력 방사선안전관리자 SRI RI 접수 2027년 1월 31일 채용"
       },
       {
-        "query": "채용 방사선사 2027.01.20 병원 영상의학과"
+        "query": "호산대학교 연봉계약제 전임 교원 초빙 2026 12 30 방사선학 호산대학교 홈페이지"
       },
       {
-        "query": "2027.01 방사선사 채용 12월 29일 30일"
+        "query": "강남세브란스병원 계약직 방사선사 영상의학팀 2027 1월 17 공식 채용"
       },
       {
-        "query": "삼성서울병원 서울아산병원 세브란스 방사선사 채용 2027년 1월"
+        "query": "안동의료원 55901087 계약직 방사선사 2027년 1월 2일 채용 공식"
       },
       {
-        "query": "초음파 심초음파 검사 채용 2027.01.15"
+        "query": "2027.01 가속기 채용 PAL IBS RAON 방사광 양성자 사이클로트론 12월 30일 31일"
       },
       {
-        "query": "2027.01.31 초음파 초음파사 채용"
+        "query": "2027.01 방사성동위원소 연구원 방사화학 의학물리 검출기 채용 12월 30일"
       },
       {
-        "query": "비파괴검사 2027.01.31 채용"
+        "query": "2027.01 계측제어 제어계측 원전 SW 펌웨어 EPICS DAQ 채용 12월 31일"
       },
       {
-        "query": "2027.01.20 비파괴검사원 채용"
+        "query": "2027.01 원자로 열수력 방폐물 원전 품질보증 KEPIC CGID 신입 경력 채용"
       },
       {
-        "query": "2027년 1월 원자력 채용 인허가 경력"
+        "query": "가속기 빔라인 포항가속기연구소 채용 2027 1월 공식"
       },
       {
-        "query": "2027.01 채용 방사선취급감독자 방사선안전관리 RI"
+        "query": "사이클로트론 운영 방사성의약품 채용 2027 1월"
       },
       {
-        "query": "2027.01 연구개발 방사선 가속기 공고 채용"
+        "query": "원전 계측제어 제어계측 2027년 1월 채용"
       },
       {
-        "query": "2026.12.30 2027.01 채용 병원 방사선사 초음파"
+        "query": "원자력 안전해석 방사성폐기물 해체 채용 2027 1월"
       },
       {
-        "query": "\"2027.01\" \"초음파사\" 채용 2026 12 병원 복부 심장"
+        "query": "방사화학 의학물리 연구개발 2027년 1월 채용"
       },
       {
-        "query": "\"2027\" \"초음파\" \"채용\" 심장 혈관 방사선사 12월 30일 병원"
+        "query": "원전 기술영업 정비 사업관리 2027 1월 채용"
       },
       {
-        "query": "\"2026HAC10039\" 삼성서울병원 영상의학검사실 2026HAC10035 재공고"
+        "query": "초음파사 심장초음파소노그래퍼 2027.01.20 채용"
       },
       {
-        "query": "\"50588705\" 예일헬스케어 초음파 서울 자격 급여"
+        "query": "초음파 sonographer sonography ultrasound ultrasonography 채용 2027년 1월"
       },
       {
-        "query": "\"원자로 계통 및 안전해석·인허가 엔지니어\" 알엑스 채용"
+        "query": "2027년 1월 방사선안전관리 방사성동위원소 RI SRI 고용24 채용"
       },
       {
-        "query": "\"2027년 1월\" \"방사선학과\" 교수 초빙 모집 2026 12월 29일 30일"
+        "query": "\"공무직(방사선사(A)\" \"308423\" 충남대학교병원 대전 진단 2027 1월"
       },
       {
-        "query": "\"2027.01\" 가속기 채용 포항가속기연구소 IBS 빔라인"
-      },
-      {
-        "query": "\"2027.01\" \"계측제어\" \"채용\" 원전 12월"
-      },
-      {
-        "query": "\"포천우리병원\" \"심장초음파사 선생님\" 사람인"
-      },
-      {
-        "query": "\"대청종합병원\" \"심장초음파사\" 채용"
-      },
-      {
-        "query": "\"판교메디피움\" \"초음파팀\" 정규 계약직 소노그래퍼"
-      },
-      {
-        "query": "\"세란병원\" \"종합검진센터 정규직 초음파 검사\""
-      },
-      {
-        "query": "\"안산 사랑의병원\" \"심장초음파실 소노그래퍼 모집\""
-      },
-      {
-        "query": "\"삼산병원\" \"초음파사(소노그래퍼) 채용\""
-      },
-      {
-        "query": "목포과학대학교 2027학년도 1학기 전임교원 초빙 방사선 2026.12.28 목포과학대학교 공식 게시판"
-      },
-      {
-        "query": "사람인 rec_idx 55768865 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55483782 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55941699 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55842334 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55896580 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55890560 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55832431 초음파 채용"
-      },
-      {
-        "query": "사람인 rec_idx 55909784 초음파 채용"
+        "query": "\"세안기술\" \"원자력발전소 발전 정비담당\" 55865231"
       }
     ],
     "sourceObservations": [
-      "삼성서울병원·목포과학대학교 공식 상세, 고용24 삼산병원 및 사람인·잡코리아 고용주 상세 일부 확인.",
-      "호진산업기연 SRI는 기존 링크·마감과 일치. IBS 지하실험연구단 2개 직무는 기존 원문과 동일.",
-      "알엑스 원자로 계통·인허가 통합 공고는 기존 계통·인허가 별도 공고와 중복 가능성이 있고 플랫폼 간 마감도 달라 새로 합산하지 않음.",
-      "모든내과외과의원은 검색요약에 노출되나 사람인 상세에서 12/18 조기마감 확인."
+      "포항가속기연구소 공식 첫 페이지에서 기존 위촉 공고 2건 진행 확인.",
+      "라덱셀 의학물리 R&D는 원문 마감 상태를 우선해 신규 제외.",
+      "KINS 2027 상반기 계측제어 및 고려검사기술 RI·SRI 마감 확인.",
+      "고용24 지티에스 통합 안내는 안산 기존 공고에 연결하고 사업소별 인원 미배분."
     ],
     "sourceUrlsAttempted": [
-      "https://fluence0115.github.io/jobs.json",
-      "https://fluence0115.github.io/",
-      "https://m.jobkorea.co.kr/Recruit/GI_Read/50543260?sc=621",
-      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55897018&referNonce=&t_category=domestic&t_content=generic",
-      "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10039&cPage=1",
-      "https://www.jobkorea.co.kr/Recruit/GI_Read/50588705",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55735850&referNonce=d75e83e4f69542513994&t_category=domestic&t_content=SRI_M_050_2LV-ARA_MIX_RCT_NONMEM",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55892914&referNonce=edcfbdee6ad8cf76665b&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
-      "https://career.innoforest.co.kr/jobs/11392",
-      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55903259&referNonce=&t_category=job_recruit&t_content=generic",
-      "https://www.jinhakpro.com/recruit/52179",
-      "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun&wantedAuthNo=55802950",
-      "https://chief.incruit.com/hh_info/jobpost.asp?job=2612150002021",
-      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55691132&referNonce=&t_category=domestic&t_content=generic",
-      "https://nisp.kr/rcrutPbanc/dtl.do?rcrutPbancIdx=40&rcrutPbancPrgrsHstryIdx=39",
-      "https://jobs.ac.kr/recruit-detail/2017389",
-      "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
-      "https://www.saramin.co.kr/zf_user/search?searchword=%EC%8B%AC%EC%9E%A5%EC%B4%88%EC%9D%8C%ED%8C%8C%EC%82%AC",
-      "https://career.rememberapp.co.kr/job/posting/330199?campaign=google_jobs_apply&channel=jdpage_related_list&jdViewSource=jdpage_related_list&postQuerySessionId=c931e6b4-7bed-4700-a91c-79bca88105ea",
-      "https://m.jobkorea.co.kr/Recruit/GI_Read/50588705",
-      "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55768865",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55483782",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55941699",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55842334",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55896580",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55890560",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55832431",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55909784",
-      "https://www.msu.ac.kr/base/board/read?boardManagementNo=1315&boardNo=6015&menuLevel=3&menuNo=252&page=1&searchCategory=&searchType=&searchWord=",
-      "https://www.msu.ac.kr/base/board/read?boardManagementNo=1315&boardNo=6018&menuLevel=3&menuNo=252&page=1&searchCategory=&searchType=&searchWord=",
-      "https://www.dchp.or.kr/board/recruit",
-      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55842334&referNonce=&t_category=domestic&t_content=generic",
-      "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K152412612220010",
-      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55804732&referNonce=&t_category=job_recruit&t_content=generic",
-      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55721122&referNonce=&t_category=job_recruit&t_content=generic",
-      "https://m.saramin.co.kr/job-search/view?rec_idx=55874572&referNonce=7b103c6976d320f35e96&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
-      "https://jobs.ac.kr/recruit-detail/2017493",
-      "https://www.saramin.co.kr/zf_user/jobs/relay/view?location=ts&paid_fl=n&rec_idx=55768865&searchType=search&search_uuid=0d5d7046-88c3-41ee-ba7c-b1552593e568&searchword=%EC%8B%AC%EC%9E%A5%EC%B4%88%EC%9D%8C%ED%8C%8C%EC%82%AC&view_type=search"
+      "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54635083",
+      "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54679869",
+      "https://career.innoforest.co.kr/jobs/10369",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55643907&t_category=top1000&t_content=generic&tab=introduce",
+      "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54710943",
+      "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54318214",
+      "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=53750109",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55754954&referNonce=&t_category=ind_recruit&t_content=generic",
+      "https://www.nursevillage.com/job/job-posting/97085",
+      "https://jobs.ac.kr/recruit-detail/2017843",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55773905&searchword=%EC%9D%80%EC%84%B1%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8&t_category=search&t_content=connect_recruit",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55798212",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55786676&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=&cns=&rec_idx=55949001&referNonce=&t_category=top1000&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55755586&referNonce=&t_category=domestic&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55903271&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55701511&referNonce=&t_category=ind_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55545496&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55645522",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55889100&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55901087&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55829526&referNonce=&t_category=ind_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55795304&searchword=%EC%9D%B4%EB%8B%88%EC%8B%9C%EC%8A%A4&t_category=search&t_content=connect_recruit",
+      "https://www.saramin.co.kr/api/jobs/job/content?rec_idx=55854247",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55834459&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=&cns=&rec_idx=55948968&referNonce=&t_category=top1000&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55892035&referNonce=&t_category=ind_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55581176&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55865533&referNonce=a6e12ea5c6252374515c&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+      "https://m.jobkorea.co.kr/Recruit/GI_Read/50351312?sc=621",
+      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55772351&referNonce=&t_category=domestic&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55856615&referNonce=6110da61708e0b9f1469&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+      "https://m.jobkorea.co.kr/Recruit/GI_Read/50544761?PageGbn=MST&sc=226",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50540198",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55860508&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55857867&referNonce=&t_category=domestic&t_content=generic",
+      "https://job.alio.go.kr/recruitview.do?idx=308423",
+      "https://kojob.net/jobs/job-f72b7d44801fab7cc039272e",
+      "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KJKP002612210011",
+      "https://www.kbsi.re.kr/board/view?boardId=BOARD00086&boardStyle=&categoryId=&continent=&country=&menuId=MENU002051102000000&pageNum=12&rowCnt=10&schText=&schType=0&titleId=z5waa96U6B",
+      "https://jlab.incruit.com/jobs/2609080002577",
+      "https://job.alio.go.kr/recruitview.do?idx=308316",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55584563&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://job.alio.go.kr/recruitview.do?idx=308426",
+      "https://job.alio.go.kr/recruitview.do?idx=308427",
+      "https://job.alio.go.kr/recruitview.do?idx=308548",
+      "https://job.alio.go.kr/recruitview.do?idx=308549",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55702016&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55701988&referNonce=&t_category=domestic&t_content=generic",
+      "https://www.jinhakpro.com/recruit/52742",
+      "https://pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+      "https://pal.postech.ac.kr/ko/info/ablemanEmpmn/selectView.do?abemId=13467",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55834088&referNonce=0e85deaea8a89e7858e3&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50580181",
+      "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K120252612040003",
+      "https://www.wanted.co.kr/wd/398299",
+      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55865231&referNonce=&t_category=domestic&t_content=generic",
+      "https://www.jobkorea.co.kr/Recruit/GI_Read/50498828?Oem_Code=C1&listno=12&logpath=1&sc=630&stext=%EC%9B%90%EC%9E%90%EB%A0%A5&traceId=b3773d1d30739a302ba22858237db304",
+      "https://www.zighang.com/recruitment/873b6282-058e-42e1-baec-85a8f34d3bb5",
+      "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55844935",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55896580&referNonce=8d457b26002b4347e078&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+      "https://m.saramin.co.kr/job-search/view?cn=curation&cns=list&rec_idx=55785111&referNonce=&t_category=m_curation&t_content=generic",
+      "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308424",
+      "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55895228&referNonce=&t_category=job_recruit&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55582492&referNonce=&t_category=domestic&t_content=generic",
+      "https://m.saramin.co.kr/job-search/view?rec_idx=55691132&referNonce=664e17678ac742b36122&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM"
     ],
     "verifiedNewIds": [
-      "smc-2026hac10039",
-      "jk-50543260",
-      "sr-55897018",
-      "sr-55903259",
-      "work24-K152412612220010",
-      "sr-55842334",
-      "msu-6015-rad",
-      "msu-6018-rad",
-      "sr-55874572"
+      "sr-55754954",
+      "sr-55773905",
+      "sr-55798212",
+      "sr-55786676",
+      "sr-55755586",
+      "sr-55903271",
+      "sr-55545496",
+      "sr-55645522",
+      "sr-55901087",
+      "sr-55829526",
+      "sr-55795304",
+      "sr-55834459",
+      "sr-55892035",
+      "sr-55581176",
+      "sr-55772351",
+      "sr-55860508",
+      "sr-55857867",
+      "sr-55834088",
+      "sr-55865231",
+      "sr-55785111",
+      "sr-55896580",
+      "sr-55854247",
+      "cnuh-308423-rad-a",
+      "cnuh-308424-rad-b",
+      "hosan-2017843-rad",
+      "jk-50498828"
     ],
     "repostIds": [
-      "sr-55595089",
-      "sr-55190124"
+      "sr-55472619",
+      "sr-55336929",
+      "sr-55300348",
+      "sr-55568041"
     ],
     "recheckedExistingIds": [
+      "sr-55472619",
+      "sr-55336929",
+      "sr-55300348",
+      "sr-55568041",
+      "sr-55701511",
+      "sr-55584563",
+      "sr-55854272",
+      "sr-55895228",
+      "hojin-55582492",
       "hojin-sri-55376769",
-      "ibs-308245-senior",
-      "ibs-308245-postdoc",
-      "sr-55804732",
-      "sr-55721122",
-      "smc-2026hac10037",
-      "sr-55595089",
-      "sr-55190124"
+      "pal-13497-hts-magnet",
+      "pal-13498-hts-magnet"
     ],
     "mergedIds": [],
     "closedByRecordedDeadlineIds": [
-      "dumc-117194-rad",
-      "gscop-50551359",
-      "smc-2026hac10037",
-      "kaeri-13239-trainee",
-      "dkc-2009512-rad-teach",
-      "dkc-2009512-rad-full",
-      "jk-50275947"
+      "ibs-308085-tech1",
+      "amc-medicaljob-594075",
+      "bsm-671-rad",
+      "sr-55732295",
+      "jk-50459796",
+      "sr-55721122",
+      "jk-50455835-rad",
+      "jk-50455835-sono",
+      "nisp-62-sunkwang-incheon",
+      "nisp-61-sunkwang-seoul",
+      "sr-55701292",
+      "sr-55708819",
+      "sr-55707175",
+      "jk-50452659",
+      "jk-50416351",
+      "sr-55608519",
+      "nisp-43",
+      "nisp-41",
+      "nisp-40",
+      "sr-55424115",
+      "sr-55537149",
+      "sr-55445485",
+      "sr-55553504",
+      "sr-55473551",
+      "sr-55455100",
+      "sr-55532546",
+      "sr-55211257",
+      "sr-55454575",
+      "jk-50371312"
     ],
     "nispPages": [],
-    "coverage": "10개 분야 복합·후속 질의 67개 및 공개 상세 일부 대조.",
+    "coverage": "10개 분야 복합·후속 검색 51개 및 공개 상세 일부 대조.",
     "limits": [
-      "200개 독립 키워드 전수 검색 미수행",
-      "포항가속기연구소 공식 목록과 원전산업 통합지원 플랫폼 해당 상세 직접 열람 제한",
-      "일부 사람인 상세는 목록 또는 로그인 화면만 제공",
-      "일부 모집 자격·급여 금액 미확인"
+      "200개 키워드 전수 및 플랫폼 전체 페이지 검증 미수행",
+      "JOB-ALIO 첨부 일부와 대학 홈페이지 원문 직접 접근 제한",
+      "공개 상세의 자격·급여·모집인원 일부 미확인"
     ]
   },
   "searchStrategy": "search-strategy.json",
@@ -55377,6 +56616,306 @@
         "공식 기관 전체 목록 및 전체 공고 실시간 재검증 미수행",
         "공개 사이트 jobs.json 접근 실패",
         "일부 면허 상세 미확인"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "type": "partial-cross-field-review",
+      "keywordDictionarySize": 200,
+      "independentKeywordsSearched": 0,
+      "queryCount": 67,
+      "queries": [
+        {
+          "query": "채용 방사선안전관리자 RI SRI 2026 12월 2027 1월 채용 공고"
+        },
+        {
+          "query": "2026 12월 2027 1월 가속기 원자력 연구원 채용 공고 방사선 2027"
+        },
+        {
+          "query": "방사선안전관리자 방사선취급감독자 SRI 2027년 1월 채용 site:saramin.co.kr"
+        },
+        {
+          "query": "방사성동위원소 RI 채용 방사선안전 차폐 2027 1월 site:jobkorea.co.kr"
+        },
+        {
+          "query": "방사선안전관리 방사선관리기술사 2026.12.30 2027.01 채용"
+        },
+        {
+          "query": "원자력 안전해석 SMR 인허가 열수력 채용 2027년 1월 2026년 12월"
+        },
+        {
+          "query": "site:job.alio.go.kr 2027 원자력 채용 한국원자력연구원 KINS KINAC 2026.12"
+        },
+        {
+          "query": "원자력 방사성폐기물 제염 해체 QA 채용 2027 1월"
+        },
+        {
+          "query": "가속기 빔라인 초고진공 RF 채용 2027 1월 포항가속기연구소"
+        },
+        {
+          "query": "중이온가속기 사이클로트론 가속기 운영 채용 2026 12월 2027 1월"
+        },
+        {
+          "query": "site:kbsi.re.kr 오창 방사광가속기 채용 2027 1월"
+        },
+        {
+          "query": "방사성의약품 방사화학 연구원 채용 2027년 1월"
+        },
+        {
+          "query": "중성자 핵융합 검출기 의학물리 박사후 연구원 채용 2026.12 2027.01"
+        },
+        {
+          "query": "site:job.alio.go.kr 핵융합 기초과학 연구원 2027 채용 12월 1월"
+        },
+        {
+          "query": "원전 계측제어 I&C 원전 소프트웨어 V&V 채용 2027 1월"
+        },
+        {
+          "query": "방사선 계측 검출기 펌웨어 원전 PLC DCS 채용 2027.01"
+        },
+        {
+          "query": "site:nisp.kr 계측제어 채용 2027 1월"
+        },
+        {
+          "query": "비파괴검사 방사선투과검사 초음파탐상 채용 2027 1월 site:saramin.co.kr"
+        },
+        {
+          "query": "비파괴검사 NDT PAUT 품질 채용 2027 1월 site:jobkorea.co.kr"
+        },
+        {
+          "query": "비파괴검사 채용 2027 1월 site:work24.go.kr"
+        },
+        {
+          "query": "방사선사 CT MRI 영상의학부 채용 2026.12.30 2027.01 병원"
+        },
+        {
+          "query": "방사선사 채용 2027년 1월 site:saramin.co.kr"
+        },
+        {
+          "query": "방사선사 핵의학 방사선종양학과 채용 2027 1월 site:job.alio.go.kr"
+        },
+        {
+          "query": "초음파사 심장초음파 혈관초음파 채용 2027년 1월 병원"
+        },
+        {
+          "query": "초음파사 소노그래퍼 채용 2027 1월 site:saramin.co.kr"
+        },
+        {
+          "query": "초음파 방사선사 채용 2027.01 site:jobkorea.co.kr"
+        },
+        {
+          "query": "원전 사업관리 영업 채용 2027 1월"
+        },
+        {
+          "query": "의료영상 초음파 어플리케이션 스페셜리스트 채용 2027 1월"
+        },
+        {
+          "query": "방사선 의료장비 기술영업 채용 2027년 1월"
+        },
+        {
+          "query": "방사선학과 원자력공학 교수 초빙 2027년 1월 접수 site:jobs.ac.kr"
+        },
+        {
+          "query": "방사선학과 교원 초빙 2027.01 2026.12 대학교 강사 겸임"
+        },
+        {
+          "query": "원자력공학 방사선학 교수초빙 2027 1월 site:hibrain.net"
+        },
+        {
+          "query": "채용 방사선사 2027.01.15 병원 영상의학과"
+        },
+        {
+          "query": "채용 방사선사 2027.01.20 병원 영상의학과"
+        },
+        {
+          "query": "2027.01 방사선사 채용 12월 29일 30일"
+        },
+        {
+          "query": "삼성서울병원 서울아산병원 세브란스 방사선사 채용 2027년 1월"
+        },
+        {
+          "query": "초음파 심초음파 검사 채용 2027.01.15"
+        },
+        {
+          "query": "2027.01.31 초음파 초음파사 채용"
+        },
+        {
+          "query": "비파괴검사 2027.01.31 채용"
+        },
+        {
+          "query": "2027.01.20 비파괴검사원 채용"
+        },
+        {
+          "query": "2027년 1월 원자력 채용 인허가 경력"
+        },
+        {
+          "query": "2027.01 채용 방사선취급감독자 방사선안전관리 RI"
+        },
+        {
+          "query": "2027.01 연구개발 방사선 가속기 공고 채용"
+        },
+        {
+          "query": "2026.12.30 2027.01 채용 병원 방사선사 초음파"
+        },
+        {
+          "query": "\"2027.01\" \"초음파사\" 채용 2026 12 병원 복부 심장"
+        },
+        {
+          "query": "\"2027\" \"초음파\" \"채용\" 심장 혈관 방사선사 12월 30일 병원"
+        },
+        {
+          "query": "\"2026HAC10039\" 삼성서울병원 영상의학검사실 2026HAC10035 재공고"
+        },
+        {
+          "query": "\"50588705\" 예일헬스케어 초음파 서울 자격 급여"
+        },
+        {
+          "query": "\"원자로 계통 및 안전해석·인허가 엔지니어\" 알엑스 채용"
+        },
+        {
+          "query": "\"2027년 1월\" \"방사선학과\" 교수 초빙 모집 2026 12월 29일 30일"
+        },
+        {
+          "query": "\"2027.01\" 가속기 채용 포항가속기연구소 IBS 빔라인"
+        },
+        {
+          "query": "\"2027.01\" \"계측제어\" \"채용\" 원전 12월"
+        },
+        {
+          "query": "\"포천우리병원\" \"심장초음파사 선생님\" 사람인"
+        },
+        {
+          "query": "\"대청종합병원\" \"심장초음파사\" 채용"
+        },
+        {
+          "query": "\"판교메디피움\" \"초음파팀\" 정규 계약직 소노그래퍼"
+        },
+        {
+          "query": "\"세란병원\" \"종합검진센터 정규직 초음파 검사\""
+        },
+        {
+          "query": "\"안산 사랑의병원\" \"심장초음파실 소노그래퍼 모집\""
+        },
+        {
+          "query": "\"삼산병원\" \"초음파사(소노그래퍼) 채용\""
+        },
+        {
+          "query": "목포과학대학교 2027학년도 1학기 전임교원 초빙 방사선 2026.12.28 목포과학대학교 공식 게시판"
+        },
+        {
+          "query": "사람인 rec_idx 55768865 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55483782 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55941699 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55842334 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55896580 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55890560 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55832431 초음파 채용"
+        },
+        {
+          "query": "사람인 rec_idx 55909784 초음파 채용"
+        }
+      ],
+      "sourceObservations": [
+        "삼성서울병원·목포과학대학교 공식 상세, 고용24 삼산병원 및 사람인·잡코리아 고용주 상세 일부 확인.",
+        "호진산업기연 SRI는 기존 링크·마감과 일치. IBS 지하실험연구단 2개 직무는 기존 원문과 동일.",
+        "알엑스 원자로 계통·인허가 통합 공고는 기존 계통·인허가 별도 공고와 중복 가능성이 있고 플랫폼 간 마감도 달라 새로 합산하지 않음.",
+        "모든내과외과의원은 검색요약에 노출되나 사람인 상세에서 12/18 조기마감 확인."
+      ],
+      "sourceUrlsAttempted": [
+        "https://fluence0115.github.io/jobs.json",
+        "https://fluence0115.github.io/",
+        "https://m.jobkorea.co.kr/Recruit/GI_Read/50543260?sc=621",
+        "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55897018&referNonce=&t_category=domestic&t_content=generic",
+        "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10039&cPage=1",
+        "https://www.jobkorea.co.kr/Recruit/GI_Read/50588705",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55735850&referNonce=d75e83e4f69542513994&t_category=domestic&t_content=SRI_M_050_2LV-ARA_MIX_RCT_NONMEM",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55892914&referNonce=edcfbdee6ad8cf76665b&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+        "https://career.innoforest.co.kr/jobs/11392",
+        "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55903259&referNonce=&t_category=job_recruit&t_content=generic",
+        "https://www.jinhakpro.com/recruit/52179",
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun&wantedAuthNo=55802950",
+        "https://chief.incruit.com/hh_info/jobpost.asp?job=2612150002021",
+        "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55691132&referNonce=&t_category=domestic&t_content=generic",
+        "https://nisp.kr/rcrutPbanc/dtl.do?rcrutPbancIdx=40&rcrutPbancPrgrsHstryIdx=39",
+        "https://jobs.ac.kr/recruit-detail/2017389",
+        "https://m.pal.postech.ac.kr/ko/info/ablemanEmpmn.do",
+        "https://www.saramin.co.kr/zf_user/search?searchword=%EC%8B%AC%EC%9E%A5%EC%B4%88%EC%9D%8C%ED%8C%8C%EC%82%AC",
+        "https://career.rememberapp.co.kr/job/posting/330199?campaign=google_jobs_apply&channel=jdpage_related_list&jdViewSource=jdpage_related_list&postQuerySessionId=c931e6b4-7bed-4700-a91c-79bca88105ea",
+        "https://m.jobkorea.co.kr/Recruit/GI_Read/50588705",
+        "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55768865",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55483782",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55941699",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55842334",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55896580",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55890560",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55832431",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55909784",
+        "https://www.msu.ac.kr/base/board/read?boardManagementNo=1315&boardNo=6015&menuLevel=3&menuNo=252&page=1&searchCategory=&searchType=&searchWord=",
+        "https://www.msu.ac.kr/base/board/read?boardManagementNo=1315&boardNo=6018&menuLevel=3&menuNo=252&page=1&searchCategory=&searchType=&searchWord=",
+        "https://www.dchp.or.kr/board/recruit",
+        "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55842334&referNonce=&t_category=domestic&t_content=generic",
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K152412612220010",
+        "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55804732&referNonce=&t_category=job_recruit&t_content=generic",
+        "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55721122&referNonce=&t_category=job_recruit&t_content=generic",
+        "https://m.saramin.co.kr/job-search/view?rec_idx=55874572&referNonce=7b103c6976d320f35e96&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+        "https://jobs.ac.kr/recruit-detail/2017493",
+        "https://www.saramin.co.kr/zf_user/jobs/relay/view?location=ts&paid_fl=n&rec_idx=55768865&searchType=search&search_uuid=0d5d7046-88c3-41ee-ba7c-b1552593e568&searchword=%EC%8B%AC%EC%9E%A5%EC%B4%88%EC%9D%8C%ED%8C%8C%EC%82%AC&view_type=search"
+      ],
+      "verifiedNewIds": [
+        "smc-2026hac10039",
+        "jk-50543260",
+        "sr-55897018",
+        "sr-55903259",
+        "work24-K152412612220010",
+        "sr-55842334",
+        "msu-6015-rad",
+        "msu-6018-rad",
+        "sr-55874572"
+      ],
+      "repostIds": [
+        "sr-55595089",
+        "sr-55190124"
+      ],
+      "recheckedExistingIds": [
+        "hojin-sri-55376769",
+        "ibs-308245-senior",
+        "ibs-308245-postdoc",
+        "sr-55804732",
+        "sr-55721122",
+        "smc-2026hac10037",
+        "sr-55595089",
+        "sr-55190124"
+      ],
+      "mergedIds": [],
+      "closedByRecordedDeadlineIds": [
+        "dumc-117194-rad",
+        "gscop-50551359",
+        "smc-2026hac10037",
+        "kaeri-13239-trainee",
+        "dkc-2009512-rad-teach",
+        "dkc-2009512-rad-full",
+        "jk-50275947"
+      ],
+      "nispPages": [],
+      "coverage": "10개 분야 복합·후속 질의 67개 및 공개 상세 일부 대조.",
+      "limits": [
+        "200개 독립 키워드 전수 검색 미수행",
+        "포항가속기연구소 공식 목록과 원전산업 통합지원 플랫폼 해당 상세 직접 열람 제한",
+        "일부 사람인 상세는 목록 또는 로그인 화면만 제공",
+        "일부 모집 자격·급여 금액 미확인"
       ]
     }
   ],
